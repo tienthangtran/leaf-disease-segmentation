@@ -1,6 +1,6 @@
 # Phân đoạn và phân tích vết bệnh trên lá cây
 ### Kết hợp YOLOv8-seg với các kỹ thuật xử lý ảnh truyền thống
-Tiểu luận cuối kỳ học phần Xử lý ảnh — Giảng viên: TS. Phạm Hoàng Việt
+Tiểu luận cuối kỳ học phần Xử lý ảnh — Giảng viên: Phạm Hoàng Việt
 
 Hệ thống nhận một ảnh lá cây, **phân đoạn vết bệnh** bằng YOLOv8-seg, làm sạch mặt nạ bằng hình thái học,
 **tách vùng lá** bằng chỉ số độ xanh ExG + ngưỡng Otsu, rồi **phân tích**: số vết bệnh, diện tích từng vết,
