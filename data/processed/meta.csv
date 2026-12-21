@@ -1,0 +1,915 @@
+﻿name,split,plant,disease,height,width,mask_ratio,license,url
+grape_leaf_spot_1,train,Grape,grape leaf spot,640,480,0.23804361979166666,CC-BY-NC,http://www.meipian.cn/1njgwjis
+grape_leaf_spot_13,train,Grape,grape leaf spot,431,640,0.03031104988399072,CC-BY-NC,http://www.365sn.cn/Wechat/Index/showDiseasesA/diseId/5552
+grape_leaf_spot_138,train,Grape,grape leaf spot,168,234,0.5831298331298331,CC-BY-NC,http://www.360doc.com/content/20/1009/05/47447775_939508180.shtml
+grape_leaf_spot_141,train,Grape,grape leaf spot,206,499,0.05026557970309551,CC-BY-NC,http://jingyan.baidu.com/article/a948d6515744bf4b2dcd2ec1.html
+grape_leaf_spot_143,train,Grape,grape leaf spot,126,140,0.7775510204081633,CC-BY-NC,http://baike.baidu.com/view/8332743.htm?fromTaglist
+grape_leaf_spot_144,train,Grape,grape leaf spot,168,260,0.1008470695970696,CC-BY-NC,http://news.gdxuan.cn/wenda/382.html
+grape_leaf_spot_146,train,Grape,grape leaf spot,187,268,0.07708117168169847,CC-BY-NC,http://cn.agropages.com/Bcc/Bdetail-1569.htm
+grape_leaf_spot_151,val,Grape,grape leaf spot,300,450,0.21511111111111111,CC-BY-NC,http://xsj.699pic.com/sou/156755.html
+grape_leaf_spot_154,train,Grape,grape leaf spot,262,350,0.3818102508178844,CC-BY-NC,http://baijiahao.baidu.com/s?id=1840297001156715712&wfr=spider&for=pc
+grape_leaf_spot_155,val,Grape,grape leaf spot,321,405,0.01605322872197223,CC-BY-NC,http://www.xlgjjt.com/news/1128.htm?_t=950317b1582360815
+grape_leaf_spot_16,train,Grape,grape leaf spot,351,621,0.30261365043973737,CC-BY-NC,http://www.360doc.com/content/17/0325/11/39856387_639985931.shtml
+grape_leaf_spot_161,train,Grape,grape leaf spot,412,604,0.0604184080241754,CC-BY-NC,http://www.360doc.com/content/19/0326/16/44613598_824296131.shtml
+grape_leaf_spot_167,val,Grape,grape leaf spot,194,277,0.03892962149689233,CC-BY-NC,http://zhuanlan.zhihu.com/p/142243349
+grape_leaf_spot_17,train,Grape,grape leaf spot,480,640,0.030719401041666667,CC-BY-NC,http://www.nongmiao.com/news/81066.html
+grape_leaf_spot_171,train,Grape,grape leaf spot,461,640,0.03218207700650759,CC-BY-NC,http://baijiahao.baidu.com/s?id=1763018973745497502&wfr=spider&for=pc
+grape_leaf_spot_198,train,Grape,grape leaf spot,168,230,0.15874741200828157,CC-BY-NC,http://www.360doc.cn/article/28927026_783686292.html
+grape_leaf_spot_2,train,Grape,grape leaf spot,640,480,0.035247395833333334,CC-BY-NC,http://zhidao.baidu.com/question/182015659622857324.html
+grape_leaf_spot_20,train,Grape,grape leaf spot,640,480,0.417998046875,CC-BY-NC,http://zhidao.baidu.com/question/1575939784971826940.html
+grape_leaf_spot_205,train,Grape,grape leaf spot,300,300,0.4640666666666667,CC-BY-NC,http://xsj.699pic.com/tupian/08u3lv.html
+grape_leaf_spot_207,train,Grape,grape leaf spot,402,537,0.05963200755996553,CC-BY-NC,http://www.360doc.com/content/18/0316/22/33714900_737637179.shtml
+grape_leaf_spot_21,val,Grape,grape leaf spot,413,558,0.07514297864215852,CC-BY-NC,http://www.360doc.com/content/19/0128/21/47966046_811845738.shtml
+grape_leaf_spot_226,train,Grape,grape leaf spot,398,640,0.3480488379396985,CC-BY-NC,http://www.sohu.com/a/315995856_99993524?sec=wd
+grape_leaf_spot_227,train,Grape,grape leaf spot,400,600,0.23728333333333335,CC-BY-NC,http://k.sina.com.cn/article_6427795209_17f205f0900100aq39.html
+grape_leaf_spot_228,train,Grape,grape leaf spot,168,224,0.20902423469387754,CC-BY-NC,http://baike.baidu.com/item/Grapevine%20brown%20leaf%20spot/11254580
+grape_leaf_spot_233,train,Grape,grape leaf spot,410,620,0.01648701809598741,CC-BY-NC,http://zhidao.baidu.com/question/552894456.html
+grape_leaf_spot_24,train,Grape,grape leaf spot,500,551,0.06278039927404719,CC-BY-NC,http://www.guoyetong.com/thread-7974-1-1.html
+grape_leaf_spot_26,train,Grape,grape leaf spot,316,540,0.33744725738396625,CC-BY-NC,http://www.360doc.com/content/21/1015/09/52794690_999840965.shtml
+grape_leaf_spot_27,train,Grape,grape leaf spot,640,480,0.015052083333333334,CC-BY-NC,http://baijiahao.baidu.com/s?id=1706576773754128406&wfr=spider&for=pc
+grape_leaf_spot_281,train,Grape,grape leaf spot,427,640,0.3625658665105386,CC-BY-NC,http://www.sohu.com/a/411277969_419477
+grape_leaf_spot_33,train,Grape,grape leaf spot,500,554,0.3262779783393502,CC-BY-NC,http://www.guoyetong.com/thread-7904-1-1.html
+grape_leaf_spot_36,train,Grape,grape leaf spot,480,640,0.006754557291666667,CC-BY-NC,http://www.sohu.com/a/320105387_698513
+grape_leaf_spot_38,val,Grape,grape leaf spot,414,640,0.580925422705314,CC-BY-NC,http://baijiahao.baidu.com/s?id=1634567287899065548&wfr=spider&for=pc
+grape_leaf_spot_40,train,Grape,grape leaf spot,425,600,0.4843882352941176,CC-BY-NC,http://www.guoyetong.com/forum.php?mod=viewthread&tid=7999&extra=page%3d3
+grape_leaf_spot_41,train,Grape,grape leaf spot,640,640,0.44919677734375,CC-BY-NC,http://xsj.699pic.com/tupian/08u3lv.html
+grape_leaf_spot_42,train,Grape,grape leaf spot,480,640,0.20830729166666667,CC-BY-NC,http://zhuanlan.zhihu.com/p/265628447?utm_id=0
+grape_leaf_spot_43,train,Grape,grape leaf spot,300,300,0.5683666666666667,CC-BY-NC,http://dy.163.com/v2/article/detail/EVT2HFDH05209QEG.html
+grape_leaf_spot_5,train,Grape,grape leaf spot,640,607,0.07326245881383855,CC-BY-NC,http://zhidao.baidu.com/question/268963301927470925.html
+grape_leaf_spot_51,train,Grape,grape leaf spot,392,640,0.14645248724489796,CC-BY-NC,http://zhuanlan.zhihu.com/p/202847643?utm_id=0
+grape_leaf_spot_7,train,Grape,grape leaf spot,422,500,0.6481516587677725,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/asset/9b6dbc57-2209-44df-b44a-7be2274ebe96/6cb4c381-a14f-451d-b2c2-20da08bd0cf3.png
+grape_leaf_spot_75,train,Grape,grape leaf spot,640,480,0.5023502604166666,CC-BY-NC,http://www.360doc.com/content/22/0920/17/39492022_1048680502.shtml
+grape_leaf_spot_8,train,Grape,grape leaf spot,640,480,0.0033268229166666667,CC-BY-NC,http://zhidao.baidu.com/question/205280452990859165.html
+grape_leaf_spot_97,train,Grape,grape leaf spot,640,480,0.09745768229166667,CC-BY-NC,http://www.meipian.cn/57xf9c1l
+grape_leaf_spot_google_0000,train,Grape,grape leaf spot,427,640,0.04615046838407494,CC-BY-NC,https://alchetron.com/cdn/xylophilus-ampelinus-2aee35be-06ea-4a94-9b62-2e4b914ab14-resize-750.jpeg
+grape_leaf_spot_google_0001,train,Grape,grape leaf spot,300,440,0.5956212121212121,CC-BY-NC,https://www.agriculture.gov.au/sites/default/files/images/grapevine-leaf-rust.jpg
+grape_leaf_spot_google_0002,train,Grape,grape leaf spot,408,612,0.5559240035883635,CC-BY-NC,https://cdn.vnfarm.com.vn/hoi-dap/benh-than-thu-tren-cay-nho-(3).webp
+grape_leaf_spot_google_0007,train,Grape,grape leaf spot,300,400,0.2278,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=606860775466522
+grape_leaf_spot_google_0008,train,Grape,grape leaf spot,427,640,0.345769906323185,CC-BY-NC,https://worldofplants.ai/wp-content/uploads/2024/03/word-image-81217-4.jpeg
+grape_leaf_spot_google_0016,train,Grape,grape leaf spot,188,250,0.18229787234042552,CC-BY-NC,https://grapes.extension.org/wp-content/uploads/2019/06/Boron_Spray_Toxicity_1.jpg
+grape_leaf_spot_google_0030,val,Grape,grape leaf spot,427,640,0.028790983606557376,CC-BY-NC,https://source.roboflow.com/qYfveIWZ3pTGzFsfE6tbNyUCmDj2/1vXiXB0WJ6aAPSJVEUsR/original.jpg
+grape_leaf_spot_google_0036,val,Grape,grape leaf spot,427,640,0.12918252341920375,CC-BY-NC,https://www.yates.com.au/media/rfjiluo3/diseases-septoria-leaf-spot.png?rmode=crop&ranchor=center&width=345&height=230&format=webp&quality=60
+grape_leaf_spot_google_0041,train,Grape,grape leaf spot,640,480,0.6642252604166666,CC-BY-NC,https://www.winebusiness.com/content/image/wb/Gennesee_Pinot_noir_RB_pos_late(1).JPG
+grape_leaf_spot_google_0060,train,Grape,grape leaf spot,512,640,0.23868408203125,CC-BY-NC,https://www.yates.com.au/media/products/overview/pr-tn-disease-tomato-blight.jpg
+grape_leaf_spot_google_0070,train,Grape,grape leaf spot,408,612,0.11316961425092913,CC-BY-NC,https://media.gettyimages.com/id/1449201902/photo/tarspot-or-tar-spot-leaf-disease-rhytisma-acerinum-fungus-leaves-sycamore-tree-acer.jpg?s=612x612&w=gi&k=20&c=IANmO8viDKwBYu76n9bctRfwmlbazN95LI4mwF0Ei40=
+grape_leaf_spot_google_0078,train,Grape,grape leaf spot,340,640,0.010514705882352942,CC-BY-NC,https://images-provider.frontiersin.org/api/ipx/w=370&f=webp/https://www.frontiersin.org/files/Articles/542365/fpls-11-01082-HTML/image_m/fpls-11-01082-g002.jpg
+grape_leaf_spot_google_0090,val,Grape,grape leaf spot,360,640,0.20912760416666668,CC-BY-NC,https://giah-pezeshki.ir/wp-content/uploads/2017/11/Anthracnose.jpg
+grape_leaf_spot_google_0154,train,Grape,grape leaf spot,480,640,0.12452799479166667,CC-BY-NC,https://plantvillage-production-new.s3.amazonaws.com/image/99003/file/default-94bf333e8576d47ef0d475e67b5df4d9.jpg
+grape_leaf_spot_google_0156,train,Grape,grape leaf spot,188,250,0.03161702127659574,CC-BY-NC,https://grapes.extension.org/wp-content/uploads/2019/06/Iron_Chlorosis_on_High_pH_soil_in_wet_conditions.jpg
+grape_leaf_spot_google_0161,train,Grape,grape leaf spot,480,640,0.6087923177083333,CC-BY-NC,https://plantvillage-production-new.s3.amazonaws.com/image/100238/file/default-d8d20da91b749be46d01adb431723b23.jpg
+grapevine_leafroll_disease_12,train,Grape,grapevine leafroll disease,640,475,0.04437828947368421,CC-BY-NC,http://zhidao.baidu.com/question/1860839327484489707.html
+grapevine_leafroll_disease_126,train,Grape,grapevine leafroll disease,500,500,0.258312,CC-BY-NC,http://www.winesinfo.com/html/2021/11/142-85064.html
+grapevine_leafroll_disease_2,val,Grape,grapevine leafroll disease,480,640,0.18532877604166667,CC-BY-NC,http://www.sohu.com/a/547629013_120556826
+grapevine_leafroll_disease_28,train,Grape,grapevine leafroll disease,485,640,0.9694007731958763,CC-BY-NC,http://www.360doc.com/content/11/0308/07/4307243_99326296.shtml
+grapevine_leafroll_disease_41,val,Grape,grapevine leafroll disease,444,640,0.9648894988738739,CC-BY-NC,http://www.360doc.com/content/11/0308/07/4307243_99326296.shtml
+grapevine_leafroll_disease_49,val,Grape,grapevine leafroll disease,480,640,0.18553059895833332,CC-BY-NC,http://www.sohu.com/a/213117840_273847
+grapevine_leafroll_disease_59,train,Grape,grapevine leafroll disease,433,640,0.4046117205542725,CC-BY-NC,http://www.sohu.com/a/682252828_120556826
+grapevine_leafroll_disease_8,train,Grape,grapevine leafroll disease,361,640,0.2033067867036011,CC-BY-NC,http://www.sohu.com/a/685171365_120556826
+grapevine_leafroll_disease_86,val,Grape,grapevine leafroll disease,640,480,0.013997395833333334,CC-BY-NC,http://www.360doc.com/content/12/0121/07/1070315399_1070315399.shtml
+grapevine_leafroll_disease_google_0002,train,Grape,grapevine leafroll disease,360,640,0.24259548611111112,CC-BY-NC,https://csemegesz%C5%91l%C5%91k.hu/wp-content/uploads/2021/07/k%C3%A9p-9.jpg
+grapevine_leafroll_disease_google_0003,train,Grape,grapevine leafroll disease,541,500,0.486,CC-BY-NC,https://o.quizlet.com/KQFKU7-iShPwM5Ze.j.14A.jpg
+grapevine_leafroll_disease_google_0006,train,Grape,grapevine leafroll disease,300,400,0.5298666666666667,CC-BY-NC,https://content.peat-cloud.com/w200/grapevine-leafroll-grape-1580126562.jpg
+grapevine_leafroll_disease_google_0007,train,Grape,grapevine leafroll disease,249,640,0.44019201807228914,CC-BY-NC,https://www.wineaustralia.com/getmedia/0745e567-f2d5-41f5-b29d-12cd15ce7e4f/grapevine-leafroll-associated-viruses-770_1.jpg
+grapevine_leafroll_disease_google_0008,train,Grape,grapevine leafroll disease,360,640,0.4633550347222222,CC-BY-NC,https://images.squarespace-cdn.com/content/v1/54ad6140e4b0ab38fef9e6a1/1420684741319-Z35D26QWQXGHYYT58A75/Leaf+Roll+3.jpg?format=1000w
+grapevine_leafroll_disease_google_0033,train,Grape,grapevine leafroll disease,283,378,0.7685886290126572,CC-BY-NC,https://vinehealth.com.au/wp-content/uploads/2018/01/LR1.jpg
+grapevine_leafroll_disease_google_0046,train,Grape,grapevine leafroll disease,600,545,0.4662354740061162,CC-BY-NC,https://content.ces.ncsu.edu/media/images/GRBD-red-cultivar-1200px.apng
+grapevine_leafroll_disease_google_0049,val,Grape,grapevine leafroll disease,604,640,0.21597423427152318,CC-BY-NC,https://www.naturepl.com/search?s=leaf-curling
+grapevine_leafroll_disease_google_0058,train,Grape,grapevine leafroll disease,426,640,0.22478726525821596,CC-BY-NC,https://campussuite-storage.s3.amazonaws.com/prod/1558746/1d4af5d8-7654-11e9-b7a3-12e0f3664752/2138002/3ac9c0a2-d65d-11ea-9ee2-0ab5cf863051/optimizations/512
+grapevine_leafroll_disease_google_0077,train,Grape,grapevine leafroll disease,300,400,0.7568333333333334,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=569327240242000
+grapevine_leafroll_disease_google_0078,train,Grape,grapevine leafroll disease,300,400,0.5181833333333333,CC-BY-NC,https://asgosam.com/wp-content/uploads/%D8%A7%D9%86%DA%AF%D9%88%D8%B1-17.jpg
+grapevine_leafroll_disease_google_0080,train,Grape,grapevine leafroll disease,508,600,0.25799540682414696,CC-BY-NC,https://www.researchgate.net/publication/309313631_Red_Leaves_in_the_Vineyard_Biotic_and_Biotic_Causes
+grapevine_leafroll_disease_google_0094,train,Grape,grapevine leafroll disease,172,174,0.5568364073777065,CC-BY-NC,https://www.mdpi.com/sensors/sensors-24-06211/article_deploy/html/images/sensors-24-06211-g011.png
+grapevine_leafroll_disease_google_0100,train,Grape,grapevine leafroll disease,500,500,0.587172,CC-BY-NC,https://cdn-de.agrilife.org/extension/departments/plpm/plpm-pu-076/publications/images/recognizing-and-managing-common-grapevine-virus-diseases-in-texas-vineyards-0.jpg
+grapevine_leafroll_disease_google_0109,train,Grape,grapevine leafroll disease,480,640,0.36419270833333334,CC-BY-NC,https://set.adelaide.edu.au/sites/default/files/media/images/2021-07/shiraz-disease-viti-Nagahatenna.jpg
+grapevine_leafroll_disease_google_0114,train,Grape,grapevine leafroll disease,175,295,0.6890847457627118,CC-BY-NC,https://integrape.eu/wp-content/uploads/2022/03/Gayane.pdf
+grapevine_leafroll_disease_google_0184,train,Grape,grapevine leafroll disease,90,120,0.26314814814814813,CC-BY-NC,https://teara.govt.nz/sites/default/files/styles/teara_resource_thumb/public/258133p18322pcth.jpg?itok=wGs9Jn-W
+grapevine_leafroll_disease_google_0216,train,Grape,grapevine leafroll disease,345,613,0.8221906991039554,CC-BY-NC,https://www.bookarivertrip.com/cdn-cgi/imagedelivery/n5mYzorbrVTtlp88NNpBvw/af96f919-79b4-4253-3c7a-9a6f79825201/preview
+potato_early_blight_1,train,Potato,potato early blight,480,640,0.11391276041666666,CC-BY-NC,http://baijiahao.baidu.com/s?id=1721383031572568804&wfr=spider&for=pc
+potato_early_blight_100,train,Potato,potato early blight,358,620,0.09175076590376645,CC-BY-NC,http://baijiahao.baidu.com/s?id=1833489220540345208&wfr=spider&for=pc
+potato_early_blight_11,train,Potato,potato early blight,400,600,0.17400416666666665,CC-BY-NC,http://dy.163.com/article/E3IUOPL80512TG2M.html
+potato_early_blight_13,train,Potato,potato early blight,356,475,0.059733885274985216,CC-BY-NC,http://b.niaojidi.com/zz/3363.html
+potato_early_blight_14,train,Potato,potato early blight,640,512,0.091473388671875,CC-BY-NC,http://baijiahao.baidu.com/s?id=1729801507537681004&wfr=spider&for=pc
+potato_early_blight_16,train,Potato,potato early blight,640,379,0.25461329155672824,CC-BY-NC,http://www.sohu.com/a/243596250_734701?_trans_=000019_wzwza
+potato_early_blight_21,train,Potato,potato early blight,404,603,0.08319376713790783,CC-BY-NC,http://www.my478.com/question/20210305/51896.html
+potato_early_blight_23,train,Potato,potato early blight,179,197,0.06712418115304994,CC-BY-NC,http://foodmate.net/4images/plant/78803.html
+potato_early_blight_3,val,Potato,potato early blight,435,640,0.04320043103448276,CC-BY-NC,http://www.sohu.com/a/271363157_734701
+potato_early_blight_30,train,Potato,potato early blight,466,491,0.23307081108012903,CC-BY-NC,http://www.my478.com/question/20201226/4752.html
+potato_early_blight_31,train,Potato,potato early blight,358,620,0.22794197152640117,CC-BY-NC,http://baijiahao.baidu.com/s?id=1833489220540345208&wfr=spider&for=pc
+potato_early_blight_37,train,Potato,potato early blight,432,640,0.04544270833333333,CC-BY-NC,http://mt.sohu.com/mil/d20170612/148104293_733533.shtml
+potato_early_blight_38,train,Potato,potato early blight,301,500,0.08829235880398671,CC-BY-NC,http://www.sohu.com/a/207987563_734701
+potato_early_blight_41,val,Potato,potato early blight,480,640,0.02607421875,CC-BY-NC,http://baijiahao.baidu.com/s?id=1623417953707214362&wfr=spider&for=pc
+potato_early_blight_44,train,Potato,potato early blight,610,640,0.01699282786885246,CC-BY-NC,http://baijiahao.baidu.com/s?id=1803931286067657144&wfr=spider&for=pc
+potato_early_blight_45,train,Potato,potato early blight,640,480,0.07818359375,CC-BY-NC,http://www.sohu.com/a/253332603_734701
+potato_early_blight_5,train,Potato,potato early blight,516,640,0.03764837693798449,CC-BY-NC,http://www.360doc.com/content/21/0308/10/29313467_965753342.shtml
+potato_early_blight_51,train,Potato,potato early blight,640,524,0.016289957061068703,CC-BY-NC,http://www.sohu.com/a/243596250_734701
+potato_early_blight_55,train,Potato,potato early blight,360,640,0.042222222222222223,CC-BY-NC,http://baijiahao.baidu.com/s?id=1804792367633021646&wfr=spider&for=pc
+potato_early_blight_56,train,Potato,potato early blight,338,470,0.042930882538083845,CC-BY-NC,http://m.sohu.com/a/149211635_208669
+potato_early_blight_60,train,Potato,potato early blight,511,640,0.05212512230919765,CC-BY-NC,http://m.sohu.com/a/241012743_734701/
+potato_early_blight_64,train,Potato,potato early blight,402,500,0.046965174129353235,CC-BY-NC,http://m.sohu.com/a/161179964_99915849/?pvid=000115_3w_a
+potato_early_blight_68,train,Potato,potato early blight,303,500,0.18947194719471946,CC-BY-NC,http://dy.163.com/article/FLMQ70RL0532B2LX.html
+potato_early_blight_69,train,Potato,potato early blight,500,640,0.02750625,CC-BY-NC,http://www.191.cn/m/read.php?tid=236859
+potato_early_blight_75,train,Potato,potato early blight,360,640,0.37005208333333334,CC-BY-NC,http://www.my478.com/question/20210129/22094.html
+potato_early_blight_78,train,Potato,potato early blight,408,640,0.13854166666666667,CC-BY-NC,http://www.sohu.com/a/241051111_208669
+potato_early_blight_9,val,Potato,potato early blight,380,600,0.001530701754385965,CC-BY-NC,http://www.my478.com/question/20210505/136600.html
+potato_early_blight_google_0001,train,Potato,potato early blight,428,640,0.012846816588785047,CC-BY-NC,https://cdn.mos.cms.futurecdn.net/TsyGT4hDW9QTjPNwbSESEN-1200-80.jpg
+potato_early_blight_google_0002,train,Potato,potato early blight,386,576,0.042997985031663785,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=240901207548686
+potato_early_blight_google_0005,train,Potato,potato early blight,200,300,0.2544,CC-BY-NC,https://agrobiznes.md/wp-content/uploads/2024/07/simptome-ale-alternariozei-la-tomate.jpg
+potato_early_blight_google_0006,val,Potato,potato early blight,427,640,0.6835955796252927,CC-BY-NC,https://i0.wp.com/www.potatonewstoday.com/wp-content/uploads/2022/06/Alternaria-leaf-infection-spotting-early-stages.jpg?fit=900%2C600&ssl=1
+potato_early_blight_google_0007,train,Potato,potato early blight,360,640,0.03324652777777778,CC-BY-NC,https://i.ytimg.com/vi/6i5_sLY_pWc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD87YW5VWtwIvjb8w1inCC7hwkt9Q
+potato_early_blight_google_0008,train,Potato,potato early blight,419,640,0.075,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2324931534480797
+potato_early_blight_google_0011,val,Potato,potato early blight,416,640,0.26062575120192305,CC-BY-NC,https://tami.bg/wp-content/uploads/2025/06/strupqsvane-po-domatite-696x469.webp
+potato_early_blight_google_0012,train,Potato,potato early blight,600,640,0.014419270833333333,CC-BY-NC,https://i0.wp.com/blog.pestprophet.com/wp-content/uploads/2023/08/Early-Blight-Potato-whole-leaf-2_7-7-17_0962-CROP.jpg?fit=1920%2C1800&ssl=1
+potato_early_blight_google_0013,train,Potato,potato early blight,347,489,0.15826570723054165,CC-BY-NC,https://cropipm.omafra.gov.on.ca/image-library/Diseases/potato-early-blight-04-zoom.x46095325.jpg?h=735&w=500&q=100&f=webp
+potato_early_blight_google_0015,train,Potato,potato early blight,332,640,0.22086314006024096,CC-BY-NC,https://www.mdpi.com/applsci/applsci-13-01487/article_deploy/html/images/applsci-13-01487-g001.png
+potato_early_blight_google_0048,val,Potato,potato early blight,369,551,0.011661477776302264,CC-BY-NC,https://www.syngenta.es/sites/g/files/kgtney1561/files/media/image/2023/11/18/alternaria-en-tomate.jpg
+potato_early_blight_google_0054,train,Potato,potato early blight,447,640,0.12771252796420582,CC-BY-NC,https://media.sciencephoto.com/b2/60/01/19/b2600119-800px-wm.jpg
+potato_early_blight_google_0055,train,Potato,potato early blight,425,640,0.02052205882352941,CC-BY-NC,https://extension.usu.edu/planthealth/uppdl/images/uploads/current-pests/Early-Blight.jpg
+potato_early_blight_google_0071,train,Potato,potato early blight,512,640,0.0492156982421875,CC-BY-NC,https://www.yates.com.au/media/products/overview/pr-tn-disease-tomato-blight.jpg
+potato_early_blight_google_0079,train,Potato,potato early blight,640,631,0.10561608557844691,CC-BY-NC,https://apps.lucidcentral.org/ppp_v9/images/entities/tomato_early_blight_211/asolani_jkami.jpg
+potato_early_blight_google_0081,train,Potato,potato early blight,215,244,0.3440526115135341,CC-BY-NC,https://cms.htwettoe.com/cmshtwettoe/upload/image/education/2019/20190101/IMG111820190108095522482.png
+potato_early_blight_google_0089,train,Potato,potato early blight,480,640,0.14890299479166666,CC-BY-NC,https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-030-84760-9_54/MediaObjects/504034_1_En_54_Fig6_HTML.png
+potato_early_blight_google_0100,val,Potato,potato early blight,427,640,0.23118413348946135,CC-BY-NC,https://www.nature-and-garden.com/wp-content/uploads/sites/4/2022/06/tomato-early-blight-alternaria.jpg
+potato_early_blight_google_0116,train,Potato,potato early blight,450,300,0.45155555555555554,CC-BY-NC,https://www.slideshare.net/slideshow/fungal-diseases-of-potato-plant-pathology-pptx/266348724
+potato_early_blight_google_0119,train,Potato,potato early blight,196,640,0.5582110969387755,CC-BY-NC,https://www.melindamyers.com/application/files/6815/2709/3961/062518_Early_Blight_on_Tomatoes.jpg
+potato_early_blight_google_0126,train,Potato,potato early blight,400,640,0.03424609375,CC-BY-NC,http://static.agrostar.in/static/20200522_Tip_Of_The_Day_GJ_1_Eraly_Bilght_Tomato.jpg
+potato_early_blight_google_0145,train,Potato,potato early blight,325,490,0.11032339089481946,CC-BY-NC,https://www.gencziraat.com/images/stories/bilgi_bankasi/domateshast/image006.jpg
+potato_early_blight_google_0156,train,Potato,potato early blight,480,640,0.6193196614583333,CC-BY-NC,https://www.thescottishfarmer.co.uk/resources/images/6376262/?type=responsive-gallery-fullscreen
+potato_early_blight_google_0168,train,Potato,potato early blight,196,288,0.2739512471655329,CC-BY-NC,https://www.gov.mb.ca/agriculture/crops/plant-diseases/images/fac25s00.gif
+potato_early_blight_google_0183,train,Potato,potato early blight,400,614,0.02625814332247557,CC-BY-NC,https://earthwiseagriculture.net/wp-content/uploads/2017/06/5359093-Early-blight-e1497904717729.jpg
+potato_early_blight_google_0185,train,Potato,potato early blight,300,601,0.05298391569606212,CC-BY-NC,https://cropalerts.org/wp-content/uploads/sites/2/2020/04/foliar_late_blight_1-601x300.png
+potato_early_blight_google_0197,val,Potato,potato early blight,406,640,0.047440732758620686,CC-BY-NC,https://www.researchgate.net/publication/348688329/figure/fig4/AS:982815634124803@1611332915716/Potato-Late-Blight.png
+potato_early_blight_google_0200,train,Potato,potato early blight,427,640,0.1470213700234192,CC-BY-NC,https://i0.wp.com/onvegetables.com/wp-content/uploads/2015/07/dscn6052c.jpg
+potato_early_blight_google_0215,train,Potato,potato early blight,640,480,0.12928385416666666,CC-BY-NC,https://thebeatsheet.com.au/wp-content/uploads/HaloBlishtMungbean-LKelly-w-768x1024.jpg
+potato_early_blight_google_0284,train,Potato,potato early blight,215,244,0.07849790316431567,CC-BY-NC,https://agritech.tnau.ac.in/ta/crop_protection/images/potato_diseases/1.2.lateblight_2.jpg
+potato_early_blight_google_0345,val,Potato,potato early blight,175,223,0.062088404868673924,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=341564088621091
+potato_early_blight_google_0366,train,Potato,potato early blight,375,500,0.18300266666666667,CC-BY-NC,https://researchoutput.csu.edu.au/files/239652281/239620510_Published_article.pdf
+potato_late_blight_1,train,Potato,potato late blight,500,519,0.11876685934489403,CC-BY-NC,http://baijiahao.baidu.com/s?id=1640180920466528876&wfr=spider&for=pc
+potato_late_blight_10,train,Potato,potato late blight,360,640,0.050303819444444446,CC-BY-NC,http://baijiahao.baidu.com/s?id=1804792367633021646&wfr=spider&for=pc
+potato_late_blight_105,train,Potato,potato late blight,360,640,0.023125,CC-BY-NC,http://m.bilibili.com/video/av712151774
+potato_late_blight_12,train,Potato,potato late blight,480,640,0.06096354166666667,CC-BY-NC,http://www.sohu.com/a/471699674_121123790
+potato_late_blight_13,train,Potato,potato late blight,640,478,0.20975091527196651,CC-BY-NC,http://baike.baidu.com/item/%E9%A9%AC%E9%93%83%E8%96%AF%E6%99%9A%E7%96%AB/9929483
+potato_late_blight_18,train,Potato,potato late blight,640,480,0.009912109375,CC-BY-NC,http://zhidao.baidu.com/question/1674639336809156187.html
+potato_late_blight_2,train,Potato,potato late blight,480,640,0.098115234375,CC-BY-NC,http://www.sohu.com/a/471699674_121123790
+potato_late_blight_20,val,Potato,potato late blight,400,500,0.038165,CC-BY-NC,http://www.sohu.com/a/329684649_99995850
+potato_late_blight_23,train,Potato,potato late blight,640,480,0.010963541666666667,CC-BY-NC,http://zhidao.baidu.com/question/1674639336809156187.html
+potato_late_blight_25,val,Potato,potato late blight,317,500,0.11529968454258675,CC-BY-NC,http://baijiahao.baidu.com/s?id=1825475374083946691&wfr=spider&for=pc
+potato_late_blight_3,train,Potato,potato late blight,439,640,0.17396070615034168,CC-BY-NC,http://baijiahao.baidu.com/s?id=1803974883290430074&wfr=spider&for=pc
+potato_late_blight_35,train,Potato,potato late blight,640,480,0.079091796875,CC-BY-NC,http://www.sohu.com/a/471699674_121123790
+potato_late_blight_37,train,Potato,potato late blight,294,501,0.11927166076011243,CC-BY-NC,http://view.inews.qq.com/a/20220802A0AH0C00
+potato_late_blight_38,train,Potato,potato late blight,214,330,0.03929481733220051,CC-BY-NC,http://baijiahao.baidu.com/s?id=1769953640194224431&wfr=spider&for=pc
+potato_late_blight_39,val,Potato,potato late blight,375,500,0.03808,CC-BY-NC,http://baijiahao.baidu.com/s?id=1775460398308799926&wfr=spider&for=pc
+potato_late_blight_4,train,Potato,potato late blight,480,640,0.11198893229166666,CC-BY-NC,http://www.sohu.com/a/471699674_121123790
+potato_late_blight_41,train,Potato,potato late blight,640,445,0.09699087078651686,CC-BY-NC,http://baijiahao.baidu.com/s?id=1757004564167973458&wfr=spider&for=pc
+potato_late_blight_44,train,Potato,potato late blight,323,500,0.12355417956656346,CC-BY-NC,http://www.360doc.cn/article/69039128_902582417.html
+potato_late_blight_5,train,Potato,potato late blight,479,640,0.0479384133611691,CC-BY-NC,http://baijiahao.baidu.com/s?id=1800017824585919346&wfr=spider&for=pc
+potato_late_blight_58,train,Potato,potato late blight,380,600,0.1342543859649123,CC-BY-NC,http://www.my478.com/question/20210731/271549.html
+potato_late_blight_67,train,Potato,potato late blight,640,480,0.006318359375,CC-BY-NC,http://zhidao.baidu.com/question/758079485345142884.html
+potato_late_blight_7,train,Potato,potato late blight,388,640,0.1240173969072165,CC-BY-NC,http://www.sohu.com/picture/311833060
+potato_late_blight_78,train,Potato,potato late blight,397,317,0.07923781674864322,CC-BY-NC,http://www.360doc.com/content/21/0413/10/74732315_972076274.shtml
+potato_late_blight_79,train,Potato,potato late blight,403,500,0.05696774193548387,CC-BY-NC,http://www.sohu.com/a/323905098_100135478
+potato_late_blight_87,train,Potato,potato late blight,480,640,0.005240885416666666,CC-BY-NC,http://www.liuzhi.gov.cn/newsite/zwgk_5753282/zdlyxxgk/nync_5753546/xccyfz_5753552/202202/t20220227_72747860.html
+potato_late_blight_93,train,Potato,potato late blight,426,640,0.09600938967136151,CC-BY-NC,http://mt.sohu.com/a/627262933_121123790
+potato_late_blight_google_0000,train,Potato,potato late blight,480,640,0.043375651041666664,CC-BY-NC,https://deavita.com/wp-content/uploads/2023/06/wie-man-die-krautfaeule-an-kartoffeln-bekaempfen-kann.webp
+potato_late_blight_google_0006,train,Potato,potato late blight,480,640,0.07820638020833333,CC-BY-NC,https://res.cloudinary.com/da1cs3mxr/image/upload/v1757931079/wix_images/b7ryzpu5k4wwluekxmmx.jpg
+potato_late_blight_google_0011,train,Potato,potato late blight,412,640,0.38495524878640774,CC-BY-NC,https://spudsmart.com/wp-content/uploads/2022/06/Potato-Field-Guide.pdf
+potato_late_blight_google_0013,train,Potato,potato late blight,427,640,0.016924033957845433,CC-BY-NC,https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12571-021-01141-3/MediaObjects/12571_2021_1141_Fig1_HTML.jpg
+potato_late_blight_google_0021,train,Potato,potato late blight,480,640,0.18492838541666667,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/asset/d1107760-e26a-4a64-834b-593d6aee04c7/late-blight-of-irish-potato-global-1.jpg
+potato_late_blight_google_0022,train,Potato,potato late blight,360,640,0.35206597222222225,CC-BY-NC,https://cals.ncsu.edu/wp-content/uploads/2023/04/mkristainoplosonetreeoflife1500-scaled-1-e1681144458825.jpg
+potato_late_blight_google_0029,val,Potato,potato late blight,216,288,0.06341628086419752,CC-BY-NC,http://extension.umaine.edu/publications/wp-content/uploads/sites/52/2010/04/lateblight8.jpg
+potato_late_blight_google_0030,train,Potato,potato late blight,640,541,0.11604089648798521,CC-BY-NC,https://cfgrower.com/wp-content/uploads/sites/10/2017/07/lateblightsporulation_11.jpg
+potato_late_blight_google_0033,train,Potato,potato late blight,440,640,0.26453835227272726,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/10.1079/pwkb.20157801442/asset/6459c34a-addd-4ab2-9699-ae38e0c40252/assets/graphic/1a66888e-cb44-49a2-ba33-1846715b1ed3.png
+potato_late_blight_google_0035,train,Potato,potato late blight,215,244,0.07173084254670226,CC-BY-NC,https://agritech.tnau.ac.in/ta/crop_protection/images/potato_diseases/1.2.lateblight_2.jpg
+potato_late_blight_google_0036,train,Potato,potato late blight,480,640,0.06244140625,CC-BY-NC,https://image.slidesharecdn.com/lateblightofpotato-161213060947/75/Late-blight-of-potato-7-2048.jpg
+potato_late_blight_google_0038,train,Potato,potato late blight,640,479,0.04648682150313153,CC-BY-NC,https://source.roboflow.com/FsrEz3Xw4zeMwKSNNii2GdZUOc23/1k1CvUUw5upG7CSoepUP/original.jpg
+potato_late_blight_google_0039,train,Potato,potato late blight,277,400,0.04184115523465704,CC-BY-NC,https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2021-03/hgic_veg_disease_LateBlight_leaf_400.jpg?itok=98hYNuIk
+potato_late_blight_google_0042,train,Potato,potato late blight,480,640,0.06996419270833333,CC-BY-NC,https://spudsmart.com/wp-content/uploads/2021/03/Late-blight-2-scaled.jpg
+potato_late_blight_google_0043,train,Potato,potato late blight,640,360,0.05565972222222222,CC-BY-NC,https://content.peat-cloud.com/w400/potato-late-blight-3.jpg
+potato_late_blight_google_0049,train,Potato,potato late blight,429,640,0.2986378205128205,CC-BY-NC,https://e-namtila.com/wp-content/uploads/2024/03/Phytophthora_infestans_potato.jpg
+potato_late_blight_google_0050,train,Potato,potato late blight,621,358,0.10538957709227323,CC-BY-NC,https://cdnintech.com/media/chapter/58251/1512345123/media/F1.png
+potato_late_blight_google_0063,train,Potato,potato late blight,357,510,0.2164552095347943,CC-BY-NC,https://www.villacrop.co.za/wp-content/uploads/2025/08/Inficarb-1.jpg
+potato_late_blight_google_0068,val,Potato,potato late blight,427,640,0.06550790398126463,CC-BY-NC,https://cdn2.botanichka.ru/wp-content/uploads/2024/05/test-znaete-li-vi-cartofel-4.jpg
+potato_late_blight_google_0079,val,Potato,potato late blight,427,640,0.04110070257611241,CC-BY-NC,https://permakultur-plattform.b-cdn.net/wp-content/uploads/2025/04/fruchtfolge-bei-kartoffeln-faeule.webp
+potato_late_blight_google_0085,val,Potato,potato late blight,640,623,0.20265599919743177,CC-BY-NC,https://media.sciencephoto.com/image/b2650062/225
+potato_late_blight_google_0086,train,Potato,potato late blight,427,640,0.10986533957845433,CC-BY-NC,https://cdn.agroklub.com/upload/images/text/depositphotos-358066540-l-2015-1-1.jpg
+potato_late_blight_google_0105,train,Potato,potato late blight,464,640,0.05919989224137931,CC-BY-NC,https://i0.wp.com/www.potatonewstoday.com/wp-content/uploads/2021/05/Late-blight-James-Hutton-1.jpg?fit=731%2C530&ssl=1
+potato_late_blight_google_0114,train,Potato,potato late blight,451,602,0.0323054710462538,CC-BY-NC,https://knowledge.agro-scout.com/hubfs/image-png-Apr-19-2021-12-31-36-90-PM.png
+potato_late_blight_google_0118,train,Potato,potato late blight,389,640,0.050694890745501285,CC-BY-NC,https://greenwaymyanmar.com/uploads/image/January2018/uy5254yV64kHz0KjAsAAkAy76DYngaB13xA7JN2Z.jpg
+potato_late_blight_google_0121,train,Potato,potato late blight,451,602,0.013211689048331136,CC-BY-NC,https://knowledge.agro-scout.com/hubfs/image-png-Apr-19-2021-12-29-27-61-PM.png
+potato_late_blight_google_0130,train,Potato,potato late blight,257,392,0.19388747716985627,CC-BY-NC,https://www.nature.com/articles/npre.2011.6400.1.pdf
+potato_late_blight_google_0136,train,Potato,potato late blight,365,640,0.0991138698630137,CC-BY-NC,https://i0.wp.com/onvegetables.com/wp-content/uploads/2014/06/spraycoveragedemo.jpg?resize=941%2C537&ssl=1
+potato_late_blight_google_0137,train,Potato,potato late blight,640,557,0.04971106373429084,CC-BY-NC,https://s3-eu-west-1.amazonaws.com/ifj/WEBFILES/000/703/721/1841124-703721.jpg
+potato_late_blight_google_0154,train,Potato,potato late blight,198,198,0.20008162432404858,CC-BY-NC,https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight1-300x300.jpg
+potato_late_blight_google_0155,train,Potato,potato late blight,135,188,0.06178092986603625,CC-BY-NC,https://www.saskatchewan.ca/-/media/images/agriculture/crops/crop-protection/disease/blight-potato-tomato-fig1.jpg?h=135&w=188&hash=0CB69A0A2C5F877941740163DB8BD62A
+potato_late_blight_google_0160,train,Potato,potato late blight,426,640,0.22841842723004696,CC-BY-NC,https://www.fas.scot/wp-content/uploads/2019/06/Potato-blight-on-leaf-750x499.png
+potato_late_blight_google_0175,train,Potato,potato late blight,640,559,0.22390988372093024,CC-BY-NC,https://www.farmersjournal.ie/WEBFILES/000/211/752/450541-211752.jpg
+potato_late_blight_google_0178,train,Potato,potato late blight,400,640,0.0211953125,CC-BY-NC,https://www.farminguk.com/images/News/45035_1.jpg
+tomato_bacterial_leaf_spot_1,train,Tomato,tomato bacterial leaf spot,640,483,0.018413561076604554,CC-BY-NC,http://m.sohu.com/a/192268446_658393
+tomato_bacterial_leaf_spot_10,train,Tomato,tomato bacterial leaf spot,480,640,0.619345703125,CC-BY-NC,http://www.163.com/dy/article/DHEATJK30518NGFS.html
+tomato_bacterial_leaf_spot_102,train,Tomato,tomato bacterial leaf spot,462,620,0.5234918307498952,CC-BY-NC,http://www.lysnks.org/html/?2200.html
+tomato_bacterial_leaf_spot_104,train,Tomato,tomato bacterial leaf spot,640,480,0.21565755208333334,CC-BY-NC,http://www.360doc.com/content/20/0820/20/52796053_931340205.shtml
+tomato_bacterial_leaf_spot_11,train,Tomato,tomato bacterial leaf spot,248,327,0.273096083653941,CC-BY-NC,http://www.my478.com/question/20210622/211131.html
+tomato_bacterial_leaf_spot_122,train,Tomato,tomato bacterial leaf spot,402,595,0.03753083322881391,CC-BY-NC,http://c.m.163.com/news/a/EDU9RT6V05384CSX.html
+tomato_bacterial_leaf_spot_127,train,Tomato,tomato bacterial leaf spot,640,480,0.006624348958333333,CC-BY-NC,http://www.163.com/dy/article/DJ82FB010518NGFS.html
+tomato_bacterial_leaf_spot_128,train,Tomato,tomato bacterial leaf spot,600,269,0.3151920693928129,CC-BY-NC,http://eb.nkb.com.cn/nykjb/20221108/mhtml/page_04_content_20221108005001.htm
+tomato_bacterial_leaf_spot_147,train,Tomato,tomato bacterial leaf spot,640,640,0.01851806640625,CC-BY-NC,http://baijiahao.baidu.com/s?id=1682964013868630111&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_15,train,Tomato,tomato bacterial leaf spot,640,488,0.2838691086065574,CC-BY-NC,http://www.360doc.cn/article/35961723_686657376.html
+tomato_bacterial_leaf_spot_153,train,Tomato,tomato bacterial leaf spot,473,630,0.028813047417698582,CC-BY-NC,https://news.sohu.com/a/825230864_121123712
+tomato_bacterial_leaf_spot_16,train,Tomato,tomato bacterial leaf spot,480,640,0.11927083333333334,CC-BY-NC,http://dy.163.com/article/DJ82FB010518NGFS.html
+tomato_bacterial_leaf_spot_168,train,Tomato,tomato bacterial leaf spot,270,360,0.3454218106995885,CC-BY-NC,http://m.sohu.com/a/339447640_120064990/?pvid=000115_3w_a
+tomato_bacterial_leaf_spot_169,train,Tomato,tomato bacterial leaf spot,277,417,0.11758391121038188,CC-BY-NC,http://www.sohu.com/a/387714684_279663
+tomato_bacterial_leaf_spot_17,train,Tomato,tomato bacterial leaf spot,317,500,0.27425867507886437,CC-BY-NC,http://m.my478.com/question/20210403/87570.html
+tomato_bacterial_leaf_spot_175,train,Tomato,tomato bacterial leaf spot,280,320,0.38690848214285717,CC-BY-NC,http://www.360doc.cn/article/68385780_933761863.html
+tomato_bacterial_leaf_spot_176,train,Tomato,tomato bacterial leaf spot,318,479,0.5414844868108349,CC-BY-NC,http://www.360doc.com/content/16/1219/21/317027_616113757.shtml
+tomato_bacterial_leaf_spot_177,val,Tomato,tomato bacterial leaf spot,316,556,0.1489163099899827,CC-BY-NC,http://www.360doc.com/content/22/0525/16/39947883_1033096041.shtml
+tomato_bacterial_leaf_spot_18,train,Tomato,tomato bacterial leaf spot,465,620,0.04456468955948665,CC-BY-NC,http://www.gengzhongbang.com/article-999581-1.html
+tomato_bacterial_leaf_spot_184,train,Tomato,tomato bacterial leaf spot,418,562,0.0550366939672053,CC-BY-NC,http://www.sohu.com/a/322602702_120064990
+tomato_bacterial_leaf_spot_185,train,Tomato,tomato bacterial leaf spot,225,360,0.4131358024691358,CC-BY-NC,http://www.163.com/dy/article/ELLOR2BG0525D1BM.html
+tomato_bacterial_leaf_spot_198,train,Tomato,tomato bacterial leaf spot,480,640,0.23504557291666667,CC-BY-NC,http://zhidao.baidu.com/question/425075435.html
+tomato_bacterial_leaf_spot_20,val,Tomato,tomato bacterial leaf spot,138,232,0.17931659170414793,CC-BY-NC,http://baijiahao.baidu.com/s?id=1803460355690306934&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_22,val,Tomato,tomato bacterial leaf spot,465,620,0.024332292750607006,CC-BY-NC,http://www.360doc.cn/article/837810_817670452.html
+tomato_bacterial_leaf_spot_24,train,Tomato,tomato bacterial leaf spot,640,480,0.38947265625,CC-BY-NC,http://www.sohu.com/a/254173336_734360
+tomato_bacterial_leaf_spot_28,val,Tomato,tomato bacterial leaf spot,411,638,0.11514083701347734,CC-BY-NC,http://wenwen.sogou.com/z/q898236200.htm
+tomato_bacterial_leaf_spot_3,val,Tomato,tomato bacterial leaf spot,640,360,0.3691276041666667,CC-BY-NC,http://www.sohu.com/a/423975264_120051687
+tomato_bacterial_leaf_spot_30,val,Tomato,tomato bacterial leaf spot,640,640,0.16416748046875,CC-BY-NC,http://www.163.com/dy/article/F881JTTQ05326YDD.html
+tomato_bacterial_leaf_spot_32,train,Tomato,tomato bacterial leaf spot,364,640,0.12089629120879121,CC-BY-NC,http://baijiahao.baidu.com/s?id=1788592691813947598&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_33,train,Tomato,tomato bacterial leaf spot,400,600,0.007166666666666667,CC-BY-NC,http://baijiahao.baidu.com/s?id=1682964013868630111&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_36,train,Tomato,tomato bacterial leaf spot,640,501,0.12880800898203593,CC-BY-NC,http://www.360doc.com/content/19/0215/18/52916115_815176452.shtml
+tomato_bacterial_leaf_spot_4,train,Tomato,tomato bacterial leaf spot,480,640,0.4384407552083333,CC-BY-NC,http://zhuanlan.zhihu.com/p/104561514?utm_id=0
+tomato_bacterial_leaf_spot_42,train,Tomato,tomato bacterial leaf spot,438,364,0.4755381604696673,CC-BY-NC,http://baijiahao.baidu.com/s?id=1822619361981031594&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_44,train,Tomato,tomato bacterial leaf spot,523,640,0.2409237571701721,CC-BY-NC,https://news.sohu.com/a/825230864_121123712
+tomato_bacterial_leaf_spot_5,train,Tomato,tomato bacterial leaf spot,480,640,0.13748372395833333,CC-BY-NC,http://www.sohu.com/a/316600701_120064990
+tomato_bacterial_leaf_spot_51,train,Tomato,tomato bacterial leaf spot,323,499,0.11417882204036556,CC-BY-NC,http://www.360doc.com/content/20/0526/05/39492022_914564852.shtml
+tomato_bacterial_leaf_spot_57,train,Tomato,tomato bacterial leaf spot,301,493,0.024691191633028513,CC-BY-NC,http://www.sohu.com/na/431108468_120717513
+tomato_bacterial_leaf_spot_6,train,Tomato,tomato bacterial leaf spot,245,335,0.2284861407249467,CC-BY-NC,http://www.163.com/dy/article/E4C9JJA10518NGFS.html
+tomato_bacterial_leaf_spot_64,train,Tomato,tomato bacterial leaf spot,480,640,0.084853515625,CC-BY-NC,http://www.51wendang.com/doc/9bd8098411b92b5ff9cc5ffd/18
+tomato_bacterial_leaf_spot_65,train,Tomato,tomato bacterial leaf spot,380,600,0.023789473684210527,CC-BY-NC,http://www.my478.com/question/20210612/196298.html
+tomato_bacterial_leaf_spot_7,train,Tomato,tomato bacterial leaf spot,338,500,0.42357396449704143,CC-BY-NC,http://m.sohu.com/a/339447640_120064990/?pvid=000115_3w_a
+tomato_bacterial_leaf_spot_76,train,Tomato,tomato bacterial leaf spot,480,640,0.006572265625,CC-BY-NC,http://www.360doc.com/content/22/0510/20/52794690_1030706387.shtml
+tomato_bacterial_leaf_spot_77,train,Tomato,tomato bacterial leaf spot,640,480,0.24727213541666668,CC-BY-NC,http://www.360doc.com/content/20/0820/20/52796053_931340205.shtml
+tomato_bacterial_leaf_spot_79,val,Tomato,tomato bacterial leaf spot,640,640,0.051259765625,CC-BY-NC,http://www.163.com/dy/article/ISOGCJ770512DBLR.html
+tomato_bacterial_leaf_spot_8,train,Tomato,tomato bacterial leaf spot,640,480,0.009762369791666666,CC-BY-NC,http://www.meipian.cn/1hl9srzz?from=groupmessage
+tomato_bacterial_leaf_spot_80,train,Tomato,tomato bacterial leaf spot,510,640,0.01766544117647059,CC-BY-NC,http://baijiahao.baidu.com/s?id=1837843508147476005&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_81,train,Tomato,tomato bacterial leaf spot,380,600,0.010842105263157894,CC-BY-NC,http://www.my478.com/html/20191011/249236.html
+tomato_bacterial_leaf_spot_97,train,Tomato,tomato bacterial leaf spot,480,640,0.11574869791666667,CC-BY-NC,http://www.360doc.cn/article/25857128_689480842.html
+tomato_bacterial_leaf_spot_google_0000,train,Tomato,tomato bacterial leaf spot,425,640,0.25746323529411763,CC-BY-NC,https://apps.lucidcentral.org/ppp_v9/images/entities/tomato_bacterial_spot_081/fs81_bacterial_spot_page_1_image_0002.jpg
+tomato_bacterial_leaf_spot_google_0004,train,Tomato,tomato bacterial leaf spot,533,400,0.3183677298311445,CC-BY-NC,https://media.licdn.com/dms/image/v2/D4D22AQEWAYxi9naW2Q/feedshare-shrink_480/B4DZiOlFEpHwAY-/0/1754738748948?e=2147483647&v=beta&t=xc7Q8OZuGbloHunc8qRzJGdr7ME1vidKlvbM41oht9M
+tomato_bacterial_leaf_spot_google_0017,train,Tomato,tomato bacterial leaf spot,360,640,0.032803819444444444,CC-BY-NC,https://i.ytimg.com/vi/jONPVKSvFW0/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGDcgZSgPMA8=&rs=AOn4CLCI0hAJ5cQsBymAvGwxc1IXvYZ6Ow
+tomato_bacterial_leaf_spot_google_0021,train,Tomato,tomato bacterial leaf spot,320,640,0.254443359375,CC-BY-NC,https://vegetablegrowersnews.com/wp-content/uploads/2022/04/bacterial-leaf-spot-on-tomato-Rutgers.jpg
+tomato_bacterial_leaf_spot_google_0033,train,Tomato,tomato bacterial leaf spot,394,326,0.08452710909034288,CC-BY-NC,https://hort.extension.wisc.edu/files/2017/03/Bacterial-spot-tomato.jpg
+tomato_bacterial_leaf_spot_google_0034,train,Tomato,tomato bacterial leaf spot,640,473,0.2316926532769556,CC-BY-NC,https://www.ontario.ca/files/2022-01/omafra-bacterial-diseases-of-tomato-figure-1-en-840x1136-2021-12-09-v1.jpg
+tomato_bacterial_leaf_spot_google_0036,train,Tomato,tomato bacterial leaf spot,505,640,0.022534034653465346,CC-BY-NC,https://es.extension.umn.edu/sites/extension.umn.edu/files/bacterial%20spot%20cheryl%20truman.jpg
+tomato_bacterial_leaf_spot_google_0037,train,Tomato,tomato bacterial leaf spot,331,600,0.17887713997985902,CC-BY-NC,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJfvN2OquC_pklbB-FWmq242IxRGPQZzuoN9GqpORVpczgnBy2xlpYNpec0JucwJXwDZa6W-S6WyNt0FCo3i23h3pThrAA6yoRw0o97RW19l3GIJ2GW2oHuQm4Towu7m6sMGgOuItvKCwM/s400/3.jpg
+tomato_bacterial_leaf_spot_google_0040,train,Tomato,tomato bacterial leaf spot,350,350,0.1966857142857143,CC-BY-NC,https://i.pinimg.com/474x/d6/ed/97/d6ed970537c3cc4b58473d59dedbbdc3.jpg
+tomato_bacterial_leaf_spot_google_0050,train,Tomato,tomato bacterial leaf spot,268,322,0.2765365717993882,CC-BY-NC,https://www.manejebem.com.br/uploads/galerias/28/1492128846.jpg
+tomato_bacterial_leaf_spot_google_0051,train,Tomato,tomato bacterial leaf spot,495,640,0.7724936868686869,CC-BY-NC,https://veggiescout.mgcafe.uky.edu/sites/veggiescout.ca.uky.edu/files/inline-images/51a%20bact%20spot%20IMG_2616%20%28Seebold%29%20Zoom_0.jpg
+tomato_bacterial_leaf_spot_google_0060,train,Tomato,tomato bacterial leaf spot,640,640,0.13470703125,CC-BY-NC,https://agricultureegypt.com/uploads/DiseaseDetails/336b7b5128304df291a7b4fe6c65e8de_%D8%A7%D9%84%D8%AA%D8%A8%D9%82%D8%B9%20%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%82%20(%D8%A7%D9%84%D8%AA%D9%84%D8%B7%D8%AE%20%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A)12.jpg
+tomato_bacterial_leaf_spot_google_0061,train,Tomato,tomato bacterial leaf spot,426,640,0.37462221244131455,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2020/09/Bacterial-Spot-on-Tomato-Plant.jpg
+tomato_bacterial_leaf_spot_google_0066,val,Tomato,tomato bacterial leaf spot,480,640,0.17063802083333332,CC-BY-NC,https://cdn.commercev3.net/cdn.arbico-organics.com/images/category/Xanthomonas-bacterial-disease-category-300x300.jpg
+tomato_bacterial_leaf_spot_google_0091,train,Tomato,tomato bacterial leaf spot,427,640,0.5149516978922717,CC-BY-NC,https://www.cabidigitallibrary.org/cms/10.1079/cabicompendium.108936/asset/73c0d5a1-a493-408b-8d21-cc90cd16289c/assets/graphic/108936_02.jpg
+tomato_bacterial_leaf_spot_google_0111,train,Tomato,tomato bacterial leaf spot,277,640,0.1638312274368231,CC-BY-NC,https://www.researchgate.net/publication/349425483/figure/fig4/AS:992795636531217@1613712333424/Differences-between-the-two-leaf-diseases-a-Septoria-Leaf-Spot-b-Bacterial-Spot.png
+tomato_bacterial_leaf_spot_google_0113,train,Tomato,tomato bacterial leaf spot,305,312,0.15536990332072298,CC-BY-NC,https://www.uaex.uada.edu/yard-garden/plant-health-clinic/disease-notes/images/tomato-bacterial-speck-leaves.jpg
+tomato_bacterial_leaf_spot_google_0144,train,Tomato,tomato bacterial leaf spot,408,640,0.21667432598039216,CC-BY-NC,https://www.researchgate.net/publication/323127209/figure/fig1/AS:593257377587201@1518454989724/Three-diseased-tomato-leaves-with-disease-symptoms-a-Late-blight-b-Target-c.png
+tomato_bacterial_leaf_spot_google_0150,train,Tomato,tomato bacterial leaf spot,427,640,0.0524077868852459,CC-BY-NC,https://geekygreenhouse.com/wp-content/uploads/2023/08/Brown-spots-with-yellow-halo-on-tomato-leaf.jpeg
+tomato_bacterial_leaf_spot_google_0188,val,Tomato,tomato bacterial leaf spot,358,400,0.8030446927374302,CC-BY-NC,https://cdn.prod.website-files.com/61177bff37db7dd194ff451f/61261963299dc8d781c55a95_Picture-3.png
+tomato_bacterial_leaf_spot_google_0254,train,Tomato,tomato bacterial leaf spot,474,640,0.25199103375527426,CC-BY-NC,https://extension.okstate.edu/fact-sheets/images/common-diseases-of-tomatoes-part-ii-diseases-caused-by-bacteria-viruses-and-nematodes/figure-3-7.jpg
+tomato_bacterial_leaf_spot_google_0315,train,Tomato,tomato bacterial leaf spot,250,355,0.41972957746478873,CC-BY-NC,https://data.landcareresearch.co.nz/Image/2SZN/cisweblarge
+tomato_bacterial_leaf_spot_google_0324,train,Tomato,tomato bacterial leaf spot,234,350,0.27608058608058605,CC-BY-NC,https://o.quizlet.com/nezrzVnbdO8h-jRmOwAZOw.jpg
+tomato_bacterial_leaf_spot_google_0338,train,Tomato,tomato bacterial leaf spot,399,600,0.1931996658312448,CC-BY-NC,https://www.sunflowernsa.com/uploads/121/BLSFigure1.JPG
+tomato_bacterial_leaf_spot_google_0411,train,Tomato,tomato bacterial leaf spot,480,640,0.3219986979166667,CC-BY-NC,https://www.ontario.ca/files/2022-01/omafra-bacterial-diseases-of-tomato-figure-2-en-1024x768-2021-12-09-v1.jpg
+tomato_early_blight_1,val,Tomato,tomato early blight,477,640,0.03913784067085954,CC-BY-NC,http://baijiahao.baidu.com/s?id=1696476515350605241&wfr=spider&for=pc
+tomato_early_blight_12,train,Tomato,tomato early blight,473,640,0.20759447674418605,CC-BY-NC,http://mbd.baidu.com/newspage/data/dtlandingsuper?nid=dt_4429492497392943312
+tomato_early_blight_120,train,Tomato,tomato early blight,251,245,0.10454508496625742,CC-BY-NC,http://www.sohu.com/a/217176160_100069867
+tomato_early_blight_121,train,Tomato,tomato early blight,323,500,0.4353622291021672,CC-BY-NC,http://m.sohu.com/a/281529068_99998917
+tomato_early_blight_127,train,Tomato,tomato early blight,410,620,0.05435483870967742,CC-BY-NC,http://www.sohu.com/na/419848276_99931491
+tomato_early_blight_13,train,Tomato,tomato early blight,640,480,0.09088541666666666,CC-BY-NC,http://zhidao.baidu.com/question/1994319681232805787.html
+tomato_early_blight_130,train,Tomato,tomato early blight,281,640,0.017904804270462635,CC-BY-NC,http://www.51wendang.com/doc/d96b47b5c98a0233901f90b8/7
+tomato_early_blight_137,train,Tomato,tomato early blight,414,640,0.3091259057971015,CC-BY-NC,http://dy.163.com/v2/article/detail/E4AL601F0526LSBN.html
+tomato_early_blight_140,train,Tomato,tomato early blight,462,640,0.06250676406926407,CC-BY-NC,http://www.360doc.com/content/13/1218/00/13275270_338057489.shtml
+tomato_early_blight_143,val,Tomato,tomato early blight,480,640,0.08569661458333333,CC-BY-NC,http://www.sohu.com/a/295019307_120064990
+tomato_early_blight_165,train,Tomato,tomato early blight,372,500,0.0808978494623656,CC-BY-NC,http://baijiahao.baidu.com/s?id=1672264281059436917&wfr=spider&for=pc
+tomato_early_blight_177,val,Tomato,tomato early blight,400,603,0.043611111111111114,CC-BY-NC,http://www.sohu.com/a/372458327_718124
+tomato_early_blight_178,train,Tomato,tomato early blight,302,640,0.08551324503311258,CC-BY-NC,http://www.360doc.com/content/20/0527/11/62103052_914816884.shtml
+tomato_early_blight_179,train,Tomato,tomato early blight,542,528,0.007359107681985911,CC-BY-NC,http://www.sohu.com/a/210491562_99941619
+tomato_early_blight_182,train,Tomato,tomato early blight,400,600,0.1071875,CC-BY-NC,http://baijiahao.baidu.com/s?id=1628123552392887658&wfr=spider&for=pc
+tomato_early_blight_183,train,Tomato,tomato early blight,408,500,0.09181862745098039,CC-BY-NC,http://www.sohu.com/a/398643181_120064990
+tomato_early_blight_186,train,Tomato,tomato early blight,215,304,0.11199510403916768,CC-BY-NC,http://www.360doc.com/content/17/0722/12/42201808_673280148.shtml
+tomato_early_blight_189,train,Tomato,tomato early blight,402,640,0.04493547885572139,CC-BY-NC,http://www.sohu.com/a/307367320_651437
+tomato_early_blight_19,train,Tomato,tomato early blight,426,640,0.08979606807511738,CC-BY-NC,http://www.360doc.com/content/21/0302/07/52796053_964680962.shtml
+tomato_early_blight_193,train,Tomato,tomato early blight,463,640,0.03185070194384449,CC-BY-NC,http://dy.163.com/v2/article/detail/EFFVPANK0514BNMT.html
+tomato_early_blight_2,train,Tomato,tomato early blight,640,480,0.006292317708333333,CC-BY-NC,http://zhidao.baidu.com/question/1994319681232805787.html
+tomato_early_blight_21,train,Tomato,tomato early blight,480,640,0.0121875,CC-BY-NC,http://zhidao.baidu.com/question/694271482912303684.html
+tomato_early_blight_210,train,Tomato,tomato early blight,432,640,0.03802445023148148,CC-BY-NC,http://dy.163.com/article/GQ3EEIFC0552GFBZ.html
+tomato_early_blight_212,train,Tomato,tomato early blight,405,640,0.13934413580246913,CC-BY-NC,http://www.sohu.com/a/347403907_120064990
+tomato_early_blight_216,train,Tomato,tomato early blight,405,640,0.02130787037037037,CC-BY-NC,http://baijiahao.baidu.com/s?id=1773992883172827156&wfr=spider&for=pc
+tomato_early_blight_219,train,Tomato,tomato early blight,480,640,0.0452734375,CC-BY-NC,http://mt.sohu.com/a/634749968_120064990
+tomato_early_blight_221,train,Tomato,tomato early blight,578,640,0.44274437716262977,CC-BY-NC,http://www.sohu.com/picture/207626085
+tomato_early_blight_227,train,Tomato,tomato early blight,337,450,0.0333135509396637,CC-BY-NC,http://www.360doc.cn/mip/872168107.html
+tomato_early_blight_242,train,Tomato,tomato early blight,385,640,0.04525568181818182,CC-BY-NC,http://www.sohu.com/a/472184923_100185705
+tomato_early_blight_246,train,Tomato,tomato early blight,480,640,0.024996744791666668,CC-BY-NC,http://baijiahao.baidu.com/s?id=1623417953707214362&wfr=spider&for=pc
+tomato_early_blight_25,train,Tomato,tomato early blight,243,168,0.14491475602586715,CC-BY-NC,http://www.360doc.com/content/21/0807/15/39947883_990012025.shtml
+tomato_early_blight_251,train,Tomato,tomato early blight,480,640,0.02880859375,CC-BY-NC,http://zhidao.baidu.com/question/1994319681232805787.html
+tomato_early_blight_28,val,Tomato,tomato early blight,296,467,0.08097980207187916,CC-BY-NC,http://baijiahao.baidu.com/s?id=1639838421729421687&wfr=spider&for=pc
+tomato_early_blight_29,train,Tomato,tomato early blight,443,602,0.03723480047696542,CC-BY-NC,http://baijiahao.baidu.com/s?id=1628123552392887658&wfr=spider&for=pc
+tomato_early_blight_3,val,Tomato,tomato early blight,640,480,0.013626302083333333,CC-BY-NC,http://zhidao.baidu.com/question/1994319681232805787.html
+tomato_early_blight_316,train,Tomato,tomato early blight,422,640,0.07569609004739336,CC-BY-NC,http://www.163.com/dy/article/EJNLF81S05375RMS.html
+tomato_early_blight_39,train,Tomato,tomato early blight,385,590,0.11907550077041602,CC-BY-NC,http://www.360doc.cn/article/52794690_747750958.html
+tomato_early_blight_43,train,Tomato,tomato early blight,640,511,0.21732509784735812,CC-BY-NC,http://www.sohu.com/a/347403907_120064990
+tomato_early_blight_47,val,Tomato,tomato early blight,362,500,0.05842541436464088,CC-BY-NC,http://dy.163.com/v2/article/detail/EFFVPANK0514BNMT.html
+tomato_early_blight_55,train,Tomato,tomato early blight,380,604,0.5338271174625305,CC-BY-NC,http://www.sohu.com/a/308174045_158363
+tomato_early_blight_6,train,Tomato,tomato early blight,480,640,0.018958333333333334,CC-BY-NC,http://zhidao.baidu.com/question/1994319681232805787.html
+tomato_early_blight_66,train,Tomato,tomato early blight,414,640,0.0787854770531401,CC-BY-NC,http://mt.sohu.com/a/562027183_100084295
+tomato_early_blight_67,train,Tomato,tomato early blight,487,640,0.07785228439425051,CC-BY-NC,http://www.360doc.com/content/23/0301/09/1069931610_1069931610.shtml
+tomato_early_blight_7,train,Tomato,tomato early blight,640,403,0.03182769851116625,CC-BY-NC,http://www.zsbeike.com/tp/7397141.html
+tomato_early_blight_86,train,Tomato,tomato early blight,371,473,0.036163047132770694,CC-BY-NC,http://mt.sohu.com/a/514002892_120064990
+tomato_early_blight_89,val,Tomato,tomato early blight,431,640,0.18806191995359628,CC-BY-NC,http://baijiahao.baidu.com/s?id=1795119984901002587&wfr=spider&for=pc
+tomato_early_blight_93,train,Tomato,tomato early blight,319,640,0.28494318181818185,CC-BY-NC,http://dy.163.com/v2/article/detail/D6QFIQVM0511CCT0.html
+tomato_early_blight_google_0003,train,Tomato,tomato early blight,605,640,0.05887138429752066,CC-BY-NC,https://images.news18.com/static-guju/uploads/2024/04/1713859811_HYP_4348445_Ru_Ch_4373_Haz_6.jpg
+tomato_early_blight_google_0005,val,Tomato,tomato early blight,640,427,0.01753146955503513,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2020/05/How-to-Prevent-and-Treat-Early-Blight-on-Tomatoes-683x1024.jpg
+tomato_early_blight_google_0007,train,Tomato,tomato early blight,640,411,0.2507603406326034,CC-BY-NC,https://apps.lucidcentral.org/pppw_v11/images/entities/tomato_early_blight_211/alternariasol1.jpg
+tomato_early_blight_google_0013,train,Tomato,tomato early blight,409,640,0.06390968826405868,CC-BY-NC,https://telegraf.news/file/2024/05/Kart-4-Suhaya-pyatnistost-gardenerspath.com_result.jpg
+tomato_early_blight_google_0014,train,Tomato,tomato early blight,336,640,0.04300595238095238,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3153971408054793
+tomato_early_blight_google_0015,train,Tomato,tomato early blight,480,640,0.17685872395833332,CC-BY-NC,https://dug.org/wp-content/uploads/2025/03/Early_Blight_of_Tomato1687.jpeg
+tomato_early_blight_google_0018,train,Tomato,tomato early blight,335,640,0.27924906716417913,CC-BY-NC,https://blog.kakaocdn.net/dna/bo1OA1/btsrNyQ3LyL/AAAAAAAAAAAAAAAAAAAAAMW2KP9kVB2pcEL1Nwi_Seqwh7I9slcop4vQ2iUjOEq7/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1761922799&allow_ip=&allow_referer=&signature=rs9FTn8%2FRuN0ehhdJ3Mi7ZrQ2RI%3D
+tomato_early_blight_google_0020,train,Tomato,tomato early blight,416,640,0.16370943509615385,CC-BY-NC,https://omo-oss-image.thefastimg.com/portal-saas/pg2024041911260041575/cms/image/d54d0ff2-5b86-4737-8c41-6ba3b8783082.jpg
+tomato_early_blight_google_0021,train,Tomato,tomato early blight,426,640,0.12207306338028169,CC-BY-NC,https://sayedzahurahmed.com/wp-content/uploads/2024/11/Tomato-with-Early-Blight.jpg
+tomato_early_blight_google_0024,train,Tomato,tomato early blight,334,500,0.1560359281437126,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=249160365260902
+tomato_early_blight_google_0032,train,Tomato,tomato early blight,195,260,0.09209072978303748,CC-BY-NC,https://greenway.sgp1.digitaloceanspaces.com/post_covers/db52d631d9b45b46b881019ad1e6dab3.jpeg
+tomato_early_blight_google_0033,train,Tomato,tomato early blight,426,640,0.14762690727699532,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2020/05/Early-Blight-in-Advanced-Stage-on-Tomato-Leaves.jpg
+tomato_early_blight_google_0036,train,Tomato,tomato early blight,427,640,0.07175424473067915,CC-BY-NC,https://doorcountypulse.com/wp-content/uploads/2017/02/Early-blight-222x148.jpg
+tomato_early_blight_google_0040,train,Tomato,tomato early blight,360,640,0.04296006944444444,CC-BY-NC,https://www.epicgardening.com/wp-content/uploads/2023/05/Early-Blight-in-Tomatoes-1200x667.jpeg
+tomato_early_blight_google_0042,train,Tomato,tomato early blight,480,640,0.18339192708333332,CC-BY-NC,https://www.giardinaggio.it/ortofrutta/pomodori_NG7.jpg
+tomato_early_blight_google_0043,train,Tomato,tomato early blight,600,450,0.009751851851851852,CC-BY-NC,https://content.ces.ncsu.edu/media/images/Shoemaker_7068.JPG
+tomato_early_blight_google_0044,train,Tomato,tomato early blight,200,300,0.21163333333333334,CC-BY-NC,https://agrobiznes.md/wp-content/uploads/2024/07/simptome-ale-alternariozei-la-tomate.jpg
+tomato_early_blight_google_0047,train,Tomato,tomato early blight,519,640,0.05699361753371869,CC-BY-NC,https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-981-16-0831-5_4/MediaObjects/500473_1_En_4_Fig1_HTML.jpg
+tomato_early_blight_google_0048,val,Tomato,tomato early blight,425,640,0.043709558823529414,CC-BY-NC,https://mlnuwspowxh3.i.optimole.com/w:382/h:254/q:mauto/https://www.gardensline.com/wp-content/uploads/2022/01/Tomato-fungal-disease.jpg
+tomato_early_blight_google_0052,val,Tomato,tomato early blight,311,500,0.04468167202572347,CC-BY-NC,https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2021-03/hgic_veg_disease_early%20blight%20lesions%20with%20yellow%20haloes_500.jpg?itok=Zi6A64YP
+tomato_early_blight_google_0053,train,Tomato,tomato early blight,453,640,0.14368791390728478,CC-BY-NC,https://www.syngenta.ru/sites/g/files/kgtney371/files/styles/syn_full_width_scale/public/media/image/2022/08/11/alternarioz_-_na_listyah_obrazuyutsya_okruglye_pyatna_razmerom_do_15_sm_.jpg?itok=_73_pSTL
+tomato_early_blight_google_0055,train,Tomato,tomato early blight,427,640,0.07443647540983607,CC-BY-NC,https://www.mofga.org/wp-content/uploads/2022/06/early-blight-potato-2-scaled.jpg
+tomato_early_blight_google_0071,train,Tomato,tomato early blight,523,386,0.12364893648639277,CC-BY-NC,https://extension.okstate.edu/programs/digital-diagnostics/plant-diseases/site-files/early-blight-on-tomatoes/earlyblight.jpg
+tomato_early_blight_google_0073,train,Tomato,tomato early blight,640,283,0.018761042402826854,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2020/05/How-to-Prevent-and-Treat-Early-Blight-of-Tomatoes-Pin2-453x1024.jpg
+tomato_early_blight_google_0076,train,Tomato,tomato early blight,428,640,0.015515478971962617,CC-BY-NC,https://www.syngenta.es/sites/g/files/kgtney1561/files/media/image/2023/11/18/alternaria-en-tomate.jpg
+tomato_early_blight_google_0077,train,Tomato,tomato early blight,530,640,0.06166568396226415,CC-BY-NC,https://http2.mlstatic.com/D_NQ_NP_853819-MLM74688558051_022024-O.webp
+tomato_early_blight_google_0081,train,Tomato,tomato early blight,360,640,0.03560329861111111,CC-BY-NC,https://www.pinterest.com/pin/185492078379290156/
+tomato_early_blight_google_0088,val,Tomato,tomato early blight,640,558,0.10062443996415771,CC-BY-NC,https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs42161-019-00304-8/MediaObjects/42161_2019_304_Fig1_HTML.jpg
+tomato_early_blight_google_0093,train,Tomato,tomato early blight,299,421,0.16145663692911447,CC-BY-NC,https://cropipm.omafra.gov.on.ca/image-library/Diseases/potato-early-blight-04-zoom.x46095325.jpg?h=735&w=500&q=100&f=webp
+tomato_early_blight_google_0098,train,Tomato,tomato early blight,254,253,0.08342410755967757,CC-BY-NC,https://beechtreenews.com/sites/default/files/styles/dv-630x/public/field/image/2_24.jpg?itok=fvDnIVaK
+tomato_early_blight_google_0099,train,Tomato,tomato early blight,410,640,0.09853658536585366,CC-BY-NC,http://www.ces.ncsu.edu/wp-content/uploads/2014/06/early-blight-closeup-NCSU.jpg
+tomato_early_blight_google_0101,train,Tomato,tomato early blight,184,190,0.23712814645308924,CC-BY-NC,https://extension.wvu.edu/files/af7ee468-2a73-43cc-ad35-6488dab65c7d/190x184?cb=9314ff839c259ebd7868e45f36613df2
+tomato_early_blight_google_0103,train,Tomato,tomato early blight,303,640,0.07234426567656765,CC-BY-NC,https://s3.us-west-2.amazonaws.com/assets.eastidahonews.com/wp-content/uploads/2021/08/15172016/blight-leaves.jpg
+tomato_early_blight_google_0117,train,Tomato,tomato early blight,427,640,0.018501170960187354,CC-BY-NC,https://geekygreenhouse.com/wp-content/uploads/2023/08/Early-blight-brown-lesion-on-tomato-leaf.jpeg
+tomato_early_blight_google_0120,train,Tomato,tomato early blight,425,640,0.026058823529411766,CC-BY-NC,https://extension.usu.edu/planthealth/uppdl/images/uploads/current-pests/Early-Blight.jpg
+tomato_early_blight_google_0123,train,Tomato,tomato early blight,426,640,0.13273914319248825,CC-BY-NC,https://i0.wp.com/agrozon.com.do/wp-content/uploads/2022/09/alternaria-en-tomates.jpg?fit=1200%2C798&ssl=1
+tomato_early_blight_google_0130,train,Tomato,tomato early blight,530,640,0.012915683962264151,CC-BY-NC,https://cropaia.com/wp-content/uploads/Tiz%C3%B3n-temprano-s%C3%ADntomas-tempranos.jpg
+tomato_early_blight_google_0139,train,Tomato,tomato early blight,480,640,0.08458984375,CC-BY-NC,https://apps.lucidcentral.org/pppw_v10/images/entities/tomato_early_blight_211/alternaria_solani3jkami.jpg
+tomato_early_blight_google_0140,train,Tomato,tomato early blight,215,244,0.03322531452535265,CC-BY-NC,https://agritech.tnau.ac.in/crop_protection/tomato_ph_diseases/4.earlyblight.jpg
+tomato_early_blight_google_0143,train,Tomato,tomato early blight,267,400,0.11703183520599252,CC-BY-NC,https://www.mofga.org/wp-content/uploads/2021/01/early-blight-close-copy.jpg
+tomato_early_blight_google_0145,train,Tomato,tomato early blight,332,499,0.1439384793683753,CC-BY-NC,https://source.roboflow.com/LCE0nyv6CRZXemhZHIknz4h0lfw2/0HANJbsw6HYO2HY0EzB2/original.jpg
+tomato_early_blight_google_0146,train,Tomato,tomato early blight,480,640,0.017083333333333332,CC-BY-NC,https://b1038623.smushcdn.com/1038623/wp-content/uploads/2021/04/leaf-blight-2.jpg?lossy=1&strip=1&webp=1
+tomato_early_blight_google_0149,train,Tomato,tomato early blight,325,433,0.08844199680227394,CC-BY-NC,"https://plantwiseplusknowledgebank.org/cms/10.1079/pwkb.species.4528/asset/dde8c71d-d56e-4a67-bc32-91fa2cb86d2d/assets/graphic/early%20blight%20of%20tomato%202%20-%20alternaria%20solani%20-%20james%20muema,%20moalfd.jpg"
+tomato_early_blight_google_0160,val,Tomato,tomato early blight,421,640,0.03279765439429929,CC-BY-NC,https://joegardener.com/wp-content/uploads/2021/07/common-diseases-for-tomato-plants-blight.jpeg
+tomato_early_blight_google_0173,train,Tomato,tomato early blight,480,640,0.05092122395833333,CC-BY-NC,https://nivabg.com/wp-content/uploads/2014/11/kartofena-mana-po-domatite4.jpg
+tomato_early_blight_google_0178,train,Tomato,tomato early blight,173,246,0.14582452182903333,CC-BY-NC,https://pestsofbhutan.nppc.gov.bt/wp-content/uploads/2017/03/blight-symptom-on-leaves.jpg
+tomato_early_blight_google_0179,train,Tomato,tomato early blight,640,612,0.09736519607843137,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10233091150693556
+tomato_early_blight_google_0181,train,Tomato,tomato early blight,480,640,0.02908203125,CC-BY-NC,https://source.roboflow.com/phOrjd19nhWEMOOw0kMFzHOpZgK2/1mZBpSid5BIeZTw8vJYv/original.jpg
+tomato_early_blight_google_0183,train,Tomato,tomato early blight,240,320,0.035846354166666664,CC-BY-NC,https://image.slidesharecdn.com/earlyblightoftomato-201201143918/85/Early-blight-of-tomato-2-320.jpg
+tomato_early_blight_google_0200,train,Tomato,tomato early blight,340,640,0.09493106617647058,CC-BY-NC,https://image.geo.de/32511918/t/jj/v4/w960/r1.7778/-/duerrfleckenkrankheit--a163378712.jpg
+tomato_early_blight_google_0211,train,Tomato,tomato early blight,640,480,0.06293619791666667,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1325228592497335
+tomato_early_blight_google_0219,train,Tomato,tomato early blight,400,300,0.0901,CC-BY-NC,http://www.waldeneffect.org/20100816earlyblight.jpg
+tomato_early_blight_google_0223,train,Tomato,tomato early blight,427,640,0.013067183840749414,CC-BY-NC,https://source.roboflow.com/qYfveIWZ3pTGzFsfE6tbNyUCmDj2/1vXiXB0WJ6aAPSJVEUsR/original.jpg
+tomato_early_blight_google_0224,train,Tomato,tomato early blight,441,640,0.14804421768707482,CC-BY-NC,https://www.mofga.org/wp-content/uploads/2022/06/Early-Blight-1024x706.jpg
+tomato_early_blight_google_0230,val,Tomato,tomato early blight,508,640,0.13696481299212598,CC-BY-NC,https://agromoris.com/wp-content/uploads/2022/05/blight-5.jpg
+tomato_early_blight_google_0246,train,Tomato,tomato early blight,640,480,0.041083984375,CC-BY-NC,https://www.nzherald.co.nz/resizer/ta_cJCiICbttRohNEH2ItnU6Q9k=/300x0/arc-anglerfish-syd-prod-nzme/public/3NRDB25OHSZNXSXIGSYUIKIPNM.jpg
+tomato_early_blight_google_0258,train,Tomato,tomato early blight,411,628,0.06711531606924233,CC-BY-NC,https://www.agronet.co.il/wp-content/uploads/2016/11/7.jpg
+tomato_early_blight_google_0259,train,Tomato,tomato early blight,395,400,0.021037974683544305,CC-BY-NC,http://www.waldeneffect.org/20110718earlyblight.jpg
+tomato_early_blight_google_0260,train,Tomato,tomato early blight,265,600,0.04228930817610063,CC-BY-NC,https://www.edenkert.hu//upload/2/article/4096/korai-ragyasodas.jpg
+tomato_early_blight_google_0271,train,Tomato,tomato early blight,450,300,0.21185185185185185,CC-BY-NC,https://cache2.24chasa.bg/Images/cache/235/Image_6255235_811_0.jpg
+tomato_early_blight_google_0290,val,Tomato,tomato early blight,360,640,0.09685763888888889,CC-BY-NC,https://i.ytimg.com/vi/2GYD7aVBFtg/maxresdefault.jpg
+tomato_early_blight_google_0305,train,Tomato,tomato early blight,300,400,0.140325,CC-BY-NC,https://leereich.com/wp-content/uploads/2021/08/Tomato-early-blight-400x300.jpg
+tomato_early_blight_google_0322,train,Tomato,tomato early blight,320,480,0.11690755208333334,CC-BY-NC,https://vatan.bio/assets/images/0/septoria-leaf-spot-tomato-02-ghqe5rcdjf1taeb.webp
+tomato_early_blight_google_0343,train,Tomato,tomato early blight,427,640,0.14065427400468383,CC-BY-NC,https://i0.wp.com/onvegetables.com/wp-content/uploads/2015/07/dscn6052c.jpg
+tomato_early_blight_google_0347,train,Tomato,tomato early blight,168,126,0.14805366591080876,CC-BY-NC,https://cdn.shopify.com/s/files/1/0736/5693/files/Early_Blight_2_medium.jpg?v=1472349918
+tomato_early_blight_google_0349,train,Tomato,tomato early blight,477,328,0.17091067137086466,CC-BY-NC,https://source.roboflow.com/9qhUxxhElUxjxgtrxlYq/eUTCIzk5HS0D2j8k3caw/thumb.jpg
+tomato_early_blight_google_0353,train,Tomato,tomato early blight,393,567,0.13043068513806427,CC-BY-NC,https://source.roboflow.com/sKOur5qnMshMZYI3l2obT3R6xEe2/27RVassIGDhtg0OKs8ZX/thumb.jpg
+tomato_early_blight_google_0358,train,Tomato,tomato early blight,356,640,0.025452071629213483,CC-BY-NC,https://i0.wp.com/youshouldgrow.com/wp-content/uploads/Early-blight.jpg?resize=810%2C450&ssl=1
+tomato_early_blight_google_0383,val,Tomato,tomato early blight,640,429,0.0788607226107226,CC-BY-NC,https://backgarden.org/wp-content/uploads/2018/07/early-blight-tomato-fruit.jpg
+tomato_early_blight_google_0386,train,Tomato,tomato early blight,640,478,0.09066749476987447,CC-BY-NC,https://eu-images.contentstack.com/v3/assets/bltdd43779342bd9107/bltc76f4fac6f1fe78f/6391a5571546140890c22c7d/tomato-spray-program-changes_0.jpg?width=700&auto=webp&quality=80&disable=upscale
+tomato_early_blight_google_0397,train,Tomato,tomato early blight,200,300,0.025583333333333333,CC-BY-NC,https://plant-pest-advisory.rutgers.edu/wp-content/uploads/2013/07/Early-blight-lesion1-300x200.jpg
+tomato_early_blight_google_0406,val,Tomato,tomato early blight,178,205,0.2604823239243628,CC-BY-NC,https://www.thegardenwebsite.com/uploads/8/4/5/5/84557242/published/tomato-early-blight.jpg?1532547188
+tomato_late_blight_100,train,Tomato,tomato late blight,300,400,0.458975,CC-BY-NC,http://www.sohu.com/a/481493015_121124452
+tomato_late_blight_104,val,Tomato,tomato late blight,332,477,0.03282943093127226,CC-BY-NC,http://m.sohu.com/a/419848276_99931491
+tomato_late_blight_107,train,Tomato,tomato late blight,480,640,0.04951171875,CC-BY-NC,http://mt.sohu.com/20171030/n520832845.shtml
+tomato_late_blight_122,train,Tomato,tomato late blight,640,480,0.008317057291666667,CC-BY-NC,http://www.meipian.cn/dz97wna?from=groupmessage
+tomato_late_blight_127,train,Tomato,tomato late blight,640,480,0.07125325520833334,CC-BY-NC,http://www.meipian.cn/dz97wna?from=groupmessage
+tomato_late_blight_13,train,Tomato,tomato late blight,640,480,0.06444010416666666,CC-BY-NC,http://www.360doc.cn/article/78656365_1137073177.html
+tomato_late_blight_130,train,Tomato,tomato late blight,208,242,0.09738556897647807,CC-BY-NC,http://www.360doc.com/content/18/0509/08/55381235_752349802.shtml
+tomato_late_blight_135,train,Tomato,tomato late blight,480,640,0.0408203125,CC-BY-NC,http://www.sohu.com/a/307367320_651437
+tomato_late_blight_159,train,Tomato,tomato late blight,237,371,0.36487085878057934,CC-BY-NC,http://www.haowenshi.com/show.asp?id=2340
+tomato_late_blight_16,train,Tomato,tomato late blight,480,640,0.15541341145833334,CC-BY-NC,http://www.163.com/dy/article/DJD52A8C0518NGFS.html
+tomato_late_blight_162,train,Tomato,tomato late blight,265,640,0.21900353773584905,CC-BY-NC,http://www.360doc.cn/article/25857128_689480842.html
+tomato_late_blight_163,train,Tomato,tomato late blight,328,640,0.12018864329268293,CC-BY-NC,http://www.sohu.com/a/279441226_717269
+tomato_late_blight_166,train,Tomato,tomato late blight,327,500,0.04485626911314985,CC-BY-NC,http://www.360doc.com/content/20/1130/16/70275454_948732847.shtml
+tomato_late_blight_168,train,Tomato,tomato late blight,392,640,0.44567123724489793,CC-BY-NC,http://www.163.com/dy/article/FET2ORFP05324F1J.html
+tomato_late_blight_170,train,Tomato,tomato late blight,323,497,0.20474550086899104,CC-BY-NC,http://baijiahao.baidu.com/s?id=1676630917322890833&wfr=spider&for=pc
+tomato_late_blight_171,train,Tomato,tomato late blight,480,640,0.0592578125,CC-BY-NC,http://dy.163.com/v2/article/detail/DJD52A8C0518NGFS.html
+tomato_late_blight_173,train,Tomato,tomato late blight,397,640,0.3349693010075567,CC-BY-NC,http://www.360doc.com/content/18/0404/11/4738008_742773754.shtml
+tomato_late_blight_175,train,Tomato,tomato late blight,287,393,0.1735244833364364,CC-BY-NC,http://www.360doc.com/content/22/0716/16/65431518_1040089634.shtml
+tomato_late_blight_179,train,Tomato,tomato late blight,462,640,0.17058306277056276,CC-BY-NC,http://www.163.com/dy/article/FET2ORFP05324F1J.html
+tomato_late_blight_18,train,Tomato,tomato late blight,640,480,0.10414713541666666,CC-BY-NC,http://www.sohu.com/na/426988168_100248097
+tomato_late_blight_186,train,Tomato,tomato late blight,448,640,0.07972935267857142,CC-BY-NC,http://www.360doc.com/content/21/0604/03/39947883_980367761.shtml
+tomato_late_blight_189,train,Tomato,tomato late blight,410,640,0.24140625,CC-BY-NC,http://dy.163.com/v2/article/detail/F9POTMNC0511BUCR.html
+tomato_late_blight_190,train,Tomato,tomato late blight,480,640,0.023349609375,CC-BY-NC,http://mt.sohu.com/20171030/n520832845.shtml
+tomato_late_blight_198,train,Tomato,tomato late blight,480,640,0.14562174479166667,CC-BY-NC,http://www.360doc.com/content/18/0214/09/4738008_729900806.shtml
+tomato_late_blight_203,train,Tomato,tomato late blight,427,640,0.037800058548009365,CC-BY-NC,http://baijiahao.baidu.com/s?id=1584584406104153435&wfr=spider&for=pc
+tomato_late_blight_216,train,Tomato,tomato late blight,640,480,0.061510416666666665,CC-BY-NC,http://baijiahao.baidu.com/s?id=1833977949692452939&wfr=spider&for=pc
+tomato_late_blight_217,train,Tomato,tomato late blight,313,445,0.529611946727932,CC-BY-NC,http://www.360doc.com/content/21/0723/09/39947883_987826323.shtml
+tomato_late_blight_220,train,Tomato,tomato late blight,375,499,0.37877354709418837,CC-BY-NC,http://www.360doc.com/content/18/0319/10/36274037_738347224.shtml
+tomato_late_blight_223,train,Tomato,tomato late blight,602,517,0.05138577404782254,CC-BY-NC,http://k.sina.com.cn/article_2961498615_b084e1f7020005i6b.html?cre=tianyi&mod=pcpager_focus&loc=13&r=9&doct=0&rfunc=100&tj=none&tr=9
+tomato_late_blight_234,train,Tomato,tomato late blight,201,268,0.4742518749535903,CC-BY-NC,http://baike.baidu.com/item/%E7%95%AA%E8%8C%84%E6%99%9A%E7%96%AB%E7%97%85/3579390
+tomato_late_blight_238,train,Tomato,tomato late blight,165,220,0.1922589531680441,CC-BY-NC,http://www.360doc.cn/article/25857128_689480842.html
+tomato_late_blight_24,train,Tomato,tomato late blight,546,640,0.22372653388278388,CC-BY-NC,http://baijiahao.baidu.com/s?id=1835241084171331373&wfr=spider&for=pc
+tomato_late_blight_246,train,Tomato,tomato late blight,282,427,0.33735279950836283,CC-BY-NC,http://www.sohu.com/a/274517876_761821
+tomato_late_blight_3,train,Tomato,tomato late blight,480,640,0.04617838541666667,CC-BY-NC,http://sns.yszn.net.cn/thread/90cc64d6345146cabd3efc553338faca
+tomato_late_blight_30,train,Tomato,tomato late blight,480,640,0.20927734375,CC-BY-NC,http://baijiahao.baidu.com/s?id=1841312516892055689&wfr=spider&for=pc
+tomato_late_blight_31,train,Tomato,tomato late blight,458,640,0.17809770742358078,CC-BY-NC,http://www.sohu.com/a/471924809_120064990
+tomato_late_blight_33,val,Tomato,tomato late blight,640,360,0.13891493055555557,CC-BY-NC,http://baijiahao.baidu.com/s?id=1738659722904119354&wfr=spider&for=pc
+tomato_late_blight_36,train,Tomato,tomato late blight,640,480,0.0795703125,CC-BY-NC,http://www.sohu.com/a/313457138_675552?sec=wd
+tomato_late_blight_39,train,Tomato,tomato late blight,442,640,0.09996818438914028,CC-BY-NC,http://baijiahao.baidu.com/s?id=1649655960733383185&wfr=spider&for=pc
+tomato_late_blight_4,train,Tomato,tomato late blight,640,480,0.040081380208333336,CC-BY-NC,http://zhidao.baidu.com/question/988791272548014139.html
+tomato_late_blight_41,val,Tomato,tomato late blight,468,640,0.2072482638888889,CC-BY-NC,http://www.sohu.com/a/471924809_120064990
+tomato_late_blight_44,train,Tomato,tomato late blight,427,640,0.08447745901639345,CC-BY-NC,http://baijiahao.baidu.com/s?id=1689659780435328792&wfr=spider&for=pc
+tomato_late_blight_5,train,Tomato,tomato late blight,500,447,0.03463087248322148,CC-BY-NC,http://www.163.com/dy/article/IP9DHUBB05561JHH.html
+tomato_late_blight_50,train,Tomato,tomato late blight,462,640,0.12595035173160174,CC-BY-NC,http://zhuanlan.zhihu.com/p/437511707
+tomato_late_blight_51,train,Tomato,tomato late blight,472,640,0.1701271186440678,CC-BY-NC,http://baijiahao.baidu.com/s?id=1756709870453622880&wfr=spider&for=pc
+tomato_late_blight_56,train,Tomato,tomato late blight,640,509,0.05045432220039293,CC-BY-NC,http://www.360doc.com/content/20/0527/11/62103052_914816834.shtml
+tomato_late_blight_57,train,Tomato,tomato late blight,480,640,0.058681640625,CC-BY-NC,http://m.sohu.com/a/235442240_768972/?pvid=000115_3w_a
+tomato_late_blight_6,train,Tomato,tomato late blight,640,480,0.01822265625,CC-BY-NC,http://zhidao.baidu.com/question/988791272548014139.html
+tomato_late_blight_66,train,Tomato,tomato late blight,480,640,0.06860026041666667,CC-BY-NC,https://www.workshop.bunnings.com.au/t5/Garden/How-to-treat-tomato-leaves-turning-yellow/td-p/183798
+tomato_late_blight_69,val,Tomato,tomato late blight,384,640,0.20730794270833333,CC-BY-NC,http://ishare.ifeng.com/c/s/v002G-_bcZGGXM0rgeYV4z76dzoCGAN-_c1vKk6HXfCI60piY__
+tomato_late_blight_7,train,Tomato,tomato late blight,640,480,0.035830078125,CC-BY-NC,http://zhuanlan.zhihu.com/p/601449595?utm_id=0
+tomato_late_blight_75,train,Tomato,tomato late blight,479,640,0.10000652400835074,CC-BY-NC,http://www.360doc.com/content/17/0921/19/28927026_689012346.shtml
+tomato_late_blight_78,train,Tomato,tomato late blight,419,640,0.16666542362768497,CC-BY-NC,http://www.sohu.com/a/243074646_99893801
+tomato_late_blight_79,val,Tomato,tomato late blight,306,400,0.2323611111111111,CC-BY-NC,http://zhidao.baidu.com/question/750333474290573372.html
+tomato_late_blight_81,train,Tomato,tomato late blight,313,447,0.06129610966971861,CC-BY-NC,http://www.sohu.com/a/274517876_761821
+tomato_late_blight_83,train,Tomato,tomato late blight,480,640,0.148505859375,CC-BY-NC,http://baijiahao.baidu.com/s?id=1704429774605241917&wfr=spider&for=pc
+tomato_late_blight_google_0000,train,Tomato,tomato late blight,363,640,0.398583849862259,CC-BY-NC,"https://m.media-amazon.com/images/I/61ANFZS2iGL._UF1000,1000_QL80_.jpg"
+tomato_late_blight_google_0005,train,Tomato,tomato late blight,532,400,0.11152725563909774,CC-BY-NC,https://ijokota.com/wp-content/uploads/2024/11/tomato-late-blight-tomato-1556463954-1.jpg
+tomato_late_blight_google_0007,val,Tomato,tomato late blight,640,427,0.23069745316159251,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2021/07/Identify-and-Prevent-Late-Blight-Tomatoes-Pin.jpg
+tomato_late_blight_google_0012,train,Tomato,tomato late blight,480,640,0.41607096354166667,CC-BY-NC,https://scms.machteamsoft.ro/uploads/photos/225x169/225x169_088568-cum-combati-mana-tomatelor-phytophthora-infestans.jpg
+tomato_late_blight_google_0013,train,Tomato,tomato late blight,360,480,0.07532407407407407,CC-BY-NC,https://i.ytimg.com/vi/aA4PuEKaQpY/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGGAgTihlMA8=&rs=AOn4CLBcXXOyDXNRUKTqB3pzsjhehCA3eg
+tomato_late_blight_google_0015,train,Tomato,tomato late blight,360,640,0.02764322916666667,CC-BY-NC,https://deavita.fr/wp-content/uploads/2023/06/prevenir-le-mildiou-de-la-tomate-comment.jpg
+tomato_late_blight_google_0016,train,Tomato,tomato late blight,402,640,0.039758240049751245,CC-BY-NC,https://chemarkrom.ro/wp-content/uploads/2022/04/Late_blight_on_potato_leaf_2.jpg
+tomato_late_blight_google_0021,train,Tomato,tomato late blight,427,640,0.10591334894613583,CC-BY-NC,https://www.ruralsprout.com/wp-content/uploads/2021/04/tomato-blight-late-leaf-1024x683.jpg
+tomato_late_blight_google_0043,train,Tomato,tomato late blight,263,350,0.09507876154263988,CC-BY-NC,https://bugwoodcloud.org/images/384x256/5505710.jpg
+tomato_late_blight_google_0044,train,Tomato,tomato late blight,480,640,0.25679361979166665,CC-BY-NC,https://spudsmart.com/wp-content/uploads/2025/08/Blight-on-Tomato-Fruit-427x320.jpg
+tomato_late_blight_google_0048,val,Tomato,tomato late blight,640,480,0.21577473958333335,CC-BY-NC,https://cdn.shopify.com/s/files/1/0554/8068/0536/files/late_lbFruit-LB_9013x1200_c00d046a-9bd7-4b3d-b2bf-5d47f61c9edb_240x240.jpg?v=1687530169
+tomato_late_blight_google_0058,train,Tomato,tomato late blight,358,480,0.2655551675977654,CC-BY-NC,https://mblogthumb-phinf.pstatic.net/MjAyNTAxMjJfMjI5/MDAxNzM3NTU1NjI2NzQ2.SptuAfbW9zTCrZmO8J9M3VLx5DcvXHIkVFqmAPY1ZEMg.FODbMKbSodMfkc-8znjc2Gbb23DYNT0e2A9rx47putcg.PNG/image.PNG?type=w800
+tomato_late_blight_google_0066,train,Tomato,tomato late blight,356,640,0.08942679073033707,CC-BY-NC,https://www.epicgardening.com/wp-content/uploads/2023/06/Tomatoes-affected-by-late-blight.jpeg
+tomato_late_blight_google_0077,train,Tomato,tomato late blight,480,640,0.063935546875,CC-BY-NC,https://cdn.mos.cms.futurecdn.net/ZiEtkXULbyr5xZfQ79jzp6-1536-80.jpg
+tomato_late_blight_google_0083,train,Tomato,tomato late blight,356,640,0.19755530196629215,CC-BY-NC,https://static.manitobacooperator.ca/wp-content/uploads/2017/03/blight-vbisht.jpg
+tomato_late_blight_google_0085,train,Tomato,tomato late blight,426,640,0.17565654342723006,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2021/07/Tomatoes-with-Late-Blight.jpg
+tomato_late_blight_google_0087,val,Tomato,tomato late blight,323,640,0.3844862616099071,CC-BY-NC,https://plafert.com/images/domates_mildiyosu_(Phytophthora_infestans)_b_2.jpg
+tomato_late_blight_google_0091,train,Tomato,tomato late blight,438,600,0.23701674277016743,CC-BY-NC,https://source.roboflow.com/uphecyDSHJelr1QG9EBQvXCraIv1/0AYjeFchZqX7rYzbPTC2/original.jpg
+tomato_late_blight_google_0092,train,Tomato,tomato late blight,360,640,0.3031510416666667,CC-BY-NC,https://images.finegardening.com/app/uploads/2022/03/14102453/FG205pmdLate-Blight-Fruit-5606116-SMPT_crtsyG.J.-Holmes.jpg
+tomato_late_blight_google_0100,val,Tomato,tomato late blight,447,640,0.15699454697986578,CC-BY-NC,https://www.ferma-gradina.ro/img/0/0/fit/wysiwyg/tomato-plant-is-infected-with-late-blight-1567737473.jpg
+tomato_late_blight_google_0101,train,Tomato,tomato late blight,498,600,0.4349631860776439,CC-BY-NC,https://www.therecordlive.com/IMG/0I4TZWcMQISPPU-UFzcqglSNWfZSd/XPATH/home/cms_data/dfault/photos/stories/id/1/1/31711/s_bottomXEXT1542x34905is.jpg
+tomato_late_blight_google_0110,train,Tomato,tomato late blight,640,467,0.13291287473233404,CC-BY-NC,https://www.wisfarmer.com/gcdn/-mm-/ca15aaba891785db85344256690e257d6d403e08/c=0-11-1183-1588/local/-/media/2017/07/28/WIGroup/GreenBay/636368370170178948-late-blight-2-.jpg?width=1183&height=1577&fit=crop&format=pjpg&auto=webp
+tomato_late_blight_google_0116,train,Tomato,tomato late blight,238,300,0.026946778711484595,CC-BY-NC,https://www.bitesizedgardening.co.uk/wp-content/uploads/2021/08/959B8947-962F-4F87-A6A4-CAD6B479DAA2-300x238.jpeg
+tomato_late_blight_google_0120,val,Tomato,tomato late blight,225,300,0.10087407407407407,CC-BY-NC,https://eu-images.contentstack.com/v3/assets/bltdd43779342bd9107/blt36bfa00e12cb041f/6391aa697f2b510fab5589e4/potato-famine-photo_0.gif
+tomato_late_blight_google_0124,val,Tomato,tomato late blight,640,426,0.1630024941314554,CC-BY-NC,https://images.fineartamerica.com/images-medium-large-5/tomatoes-infected-with-late-blight-dr-jeremy-burgess.jpg
+tomato_late_blight_google_0134,train,Tomato,tomato late blight,427,640,0.05970433255269321,CC-BY-NC,https://plantura.garden/uk/wp-content/uploads/sites/2/2022/09/tomato-late-blight-leaf-1024x683.jpg?x54327
+tomato_late_blight_google_0140,val,Tomato,tomato late blight,427,640,0.058101580796252925,CC-BY-NC,https://dam.production.vlm.nmheagle.sk/api/image/640x426/f00/f00db1dc-3b00-43da-b8da-044bff166bce.webp
+tomato_late_blight_google_0142,train,Tomato,tomato late blight,240,320,0.145390625,CC-BY-NC,https://image.slidesharecdn.com/diseasesoftomatonew-200728083816-230216150318-acbba0ac/75/diseasesoftomatonew-200728083816-pdf-22-2048.jpg
+tomato_late_blight_google_0150,val,Tomato,tomato late blight,481,574,0.0841561207414866,CC-BY-NC,https://bio-potager.com/wp-content/uploads/2019/12/Mildiou-feuille.png
+tomato_late_blight_google_0157,train,Tomato,tomato late blight,640,532,0.027188087406015037,CC-BY-NC,http://www.sciencephoto.com/image/c0362712/800wm
+tomato_late_blight_google_0188,train,Tomato,tomato late blight,419,631,0.03795921918082825,CC-BY-NC,https://i0.wp.com/onvegetables.com/wp-content/uploads/2018/06/DSC_1209.jpg
+tomato_late_blight_google_0189,train,Tomato,tomato late blight,148,187,0.0897528544587368,CC-BY-NC,https://assets.zdravopedia.sk/images/%C5%A1kodcovia/_imageMedium/703319/plesen1.jpg
+tomato_late_blight_google_0194,train,Tomato,tomato late blight,445,496,0.039343965204784344,CC-BY-NC,https://fortticonderoga.org/wp-content/uploads/2020/06/late-blight-300x269.jpg
+tomato_late_blight_google_0205,train,Tomato,tomato late blight,225,300,0.1213925925925926,CC-BY-NC,https://gardeningwithjason.com/wp-content/uploads/2021/09/tomato_blight3-300x225.jpg
+tomato_late_blight_google_0206,train,Tomato,tomato late blight,350,640,0.06821428571428571,CC-BY-NC,https://i0.wp.com/fesada.ru/wp-content/uploads/2024/05/fitoftora-smertelnyj-vrag-tomata.jpg?resize=855%2C400&ssl=1
+tomato_late_blight_google_0220,train,Tomato,tomato late blight,523,640,0.3127210803059273,CC-BY-NC,https://njaes.rutgers.edu/fs547/FS547-7-big.jpg
+tomato_late_blight_google_0235,train,Tomato,tomato late blight,231,300,0.06372294372294372,CC-BY-NC,https://www.ctahr.hawaii.edu/uhmg/faq/FAQ-img/late-blight-WN2.jpg
+tomato_late_blight_google_0240,val,Tomato,tomato late blight,450,600,0.08114814814814815,CC-BY-NC,https://content.ces.ncsu.edu/media/images/IMG_0019.jpg
+tomato_late_blight_google_0244,train,Tomato,tomato late blight,426,640,0.09305677816901409,CC-BY-NC,https://cdn2.botanichka.ru/wp-content/uploads/2025/08/soyuzniki-iz-pochvy-kak-pobedit-fitoftoru-bez-himii-2.jpg
+tomato_late_blight_google_0262,train,Tomato,tomato late blight,517,640,0.45927828820116057,CC-BY-NC,https://njaes.rutgers.edu/fs547/FS547-6-big.jpg
+tomato_late_blight_google_0263,train,Tomato,tomato late blight,640,480,0.07451171875,CC-BY-NC,https://source.roboflow.com/rghfkPGyVpqYQQwnl1BK/0vFhoRj49DJEghwp7ZlC/original.jpg
+tomato_late_blight_google_0271,train,Tomato,tomato late blight,640,480,0.11131510416666666,CC-BY-NC,https://worldofplants.ai/wp-content/uploads/2024/03/word-image-80985-4.jpeg
+tomato_leaf_mold_13,train,Tomato,tomato leaf mold,640,485,0.30978092783505157,CC-BY-NC,http://bcch.ahnw.cn/CropContent.aspx?id=1699
+tomato_leaf_mold_136,train,Tomato,tomato leaf mold,250,250,0.057296,CC-BY-NC,http://zhidao.baidu.com/question/1866328747422076667.html
+tomato_leaf_mold_137,train,Tomato,tomato leaf mold,479,640,0.0921875,CC-BY-NC,http://www.360doc.com/content/18/0110/01/51559835_720766939.shtml
+tomato_leaf_mold_14,train,Tomato,tomato leaf mold,311,640,0.0702019694533762,CC-BY-NC,http://www.360doc.com/content/21/0115/16/10240337_957130249.shtml
+tomato_leaf_mold_140,train,Tomato,tomato leaf mold,385,640,0.05029220779220779,CC-BY-NC,http://ishare.ifeng.com/c/s/v002G-_bcZGGXM0rgeYV4z76dzoCGAN-_c1vKk6HXfCI60piY__
+tomato_leaf_mold_143,train,Tomato,tomato leaf mold,445,639,0.16340138207522287,CC-BY-NC,http://www.gengzhongbang.com/article-1356838-1.html
+tomato_leaf_mold_152,train,Tomato,tomato leaf mold,338,615,0.1434550440178958,CC-BY-NC,http://www.360doc.com/content/19/0128/20/50282877_811836145.shtml
+tomato_leaf_mold_154,train,Tomato,tomato leaf mold,150,200,0.14476666666666665,CC-BY-NC,http://www.360doc.com/content/11/0301/08/6065966_97264229.shtml
+tomato_leaf_mold_155,train,Tomato,tomato leaf mold,280,370,0.1312162162162162,CC-BY-NC,http://zhidao.baidu.com/question/1866328747422076667.html
+tomato_leaf_mold_160,train,Tomato,tomato leaf mold,371,640,0.12796074797843665,CC-BY-NC,http://baijiahao.baidu.com/s?id=1765294468247665139&wfr=spider&for=pc
+tomato_leaf_mold_161,train,Tomato,tomato leaf mold,341,550,0.1973447080778459,CC-BY-NC,http://zhidao.baidu.com/question/2119909347428998787.html
+tomato_leaf_mold_166,train,Tomato,tomato leaf mold,480,640,0.07830729166666667,CC-BY-NC,http://www.sohu.com/a/241480207_764919
+tomato_leaf_mold_167,val,Tomato,tomato leaf mold,396,627,0.18526976302095918,CC-BY-NC,http://www.360doc.com/content/19/0528/01/63470208_838739886.shtml
+tomato_leaf_mold_169,train,Tomato,tomato leaf mold,385,520,0.10417082917082918,CC-BY-NC,http://baijiahao.baidu.com/s?id=1726364918936836767
+tomato_leaf_mold_17,train,Tomato,tomato leaf mold,573,500,0.46095287958115183,CC-BY-NC,http://bcch.ahnw.cn/CropContent.aspx?id=1699
+tomato_leaf_mold_170,train,Tomato,tomato leaf mold,369,468,0.49832070970282355,CC-BY-NC,http://www.sohu.com/a/202481868_761821
+tomato_leaf_mold_171,train,Tomato,tomato leaf mold,445,597,0.09401313684527507,CC-BY-NC,http://baijiahao.baidu.com/s?id=1760502891985307416&wfr=spider&for=pc
+tomato_leaf_mold_172,train,Tomato,tomato leaf mold,300,400,0.22289166666666665,CC-BY-NC,http://www.360doc.com/content/22/0716/16/65431518_1040089634.shtml
+tomato_leaf_mold_173,train,Tomato,tomato leaf mold,480,640,0.2649967447916667,CC-BY-NC,https://static.catalog.farmis.lt/problems/3/3f/3f2/3f256828-1145-4c0e-ba73-ec2467d3b6b5.jpg
+tomato_leaf_mold_174,train,Tomato,tomato leaf mold,480,640,0.03930013020833333,CC-BY-NC,https://i2.kknews.cc/8LuKacZeSD3eEsV0GaqhPGU2HoyLUfRuBZbsOlM/0.jpg
+tomato_leaf_mold_18,train,Tomato,tomato leaf mold,397,600,0.10988245172124265,CC-BY-NC,http://www.sohu.com/a/241480207_764919
+tomato_leaf_mold_180,train,Tomato,tomato leaf mold,505,640,0.07543316831683168,CC-BY-NC,http://www.360doc.com/content/19/0201/04/35416336_812466963.shtml
+tomato_leaf_mold_181,train,Tomato,tomato leaf mold,505,640,0.06209777227722772,CC-BY-NC,http://baijiahao.baidu.com/s?id=1824719956003881387&wfr=spider&for=pc
+tomato_leaf_mold_183,val,Tomato,tomato leaf mold,361,640,0.04098424515235457,CC-BY-NC,http://www.163.com/dy/article/EOVVGF5905420T24.html
+tomato_leaf_mold_184,train,Tomato,tomato leaf mold,440,550,0.48907438016528926,CC-BY-NC,http://www.sohu.com/a/197386340_656462
+tomato_leaf_mold_19,val,Tomato,tomato leaf mold,480,640,0.14804361979166666,CC-BY-NC,http://www.haowenshi.com/jishu/201806211522.html
+tomato_leaf_mold_195,train,Tomato,tomato leaf mold,317,500,0.1688328075709779,CC-BY-NC,http://baijiahao.baidu.com/s?id=1824720112901876166&wfr=spider&for=pc
+tomato_leaf_mold_20,train,Tomato,tomato leaf mold,318,499,0.19740739340315852,CC-BY-NC,http://www.sipuwo.com/baike/236.html
+tomato_leaf_mold_204,train,Tomato,tomato leaf mold,237,640,0.07375395569620254,CC-BY-NC,http://baijiahao.baidu.com/s?id=1782771497098040885&wfr=spider&for=pc
+tomato_leaf_mold_207,train,Tomato,tomato leaf mold,334,500,0.04539520958083832,CC-BY-NC,http://baijiahao.baidu.com/s?id=1641077184183212165&wfr=spider&for=pc
+tomato_leaf_mold_209,train,Tomato,tomato leaf mold,388,500,0.11838144329896907,CC-BY-NC,http://m.sohu.com/a/203842962_282415
+tomato_leaf_mold_21,train,Tomato,tomato leaf mold,480,640,0.300654296875,CC-BY-NC,http://www.haowenshi.com/jishu/201901061774.html
+tomato_leaf_mold_210,train,Tomato,tomato leaf mold,367,490,0.02289384418617583,CC-BY-NC,http://www.360doc.com/content/19/0807/18/52794690_853541014.shtml
+tomato_leaf_mold_211,train,Tomato,tomato leaf mold,465,620,0.0913978494623656,CC-BY-NC,http://www.gengzhongbang.com/portal.php?mod=view&aid=7674&page=1
+tomato_leaf_mold_215,train,Tomato,tomato leaf mold,640,480,0.007770182291666667,CC-BY-NC,http://zhidao.baidu.com/question/430705723390349652.html
+tomato_leaf_mold_216,train,Tomato,tomato leaf mold,340,500,0.16631764705882354,CC-BY-NC,http://www.ke82.com/view/605s37865u0.html
+tomato_leaf_mold_217,train,Tomato,tomato leaf mold,440,550,0.10897520661157024,CC-BY-NC,http://www.360doc.com/content/18/0110/01/51559835_720766939.shtml
+tomato_leaf_mold_219,train,Tomato,tomato leaf mold,444,640,0.09532657657657657,CC-BY-NC,http://bcch.ahnw.cn/CropContent.aspx?id=1699
+tomato_leaf_mold_22,train,Tomato,tomato leaf mold,505,640,0.06090346534653465,CC-BY-NC,http://baijiahao.baidu.com/s?id=1760502891985307416&wfr=spider&for=pc
+tomato_leaf_mold_224,train,Tomato,tomato leaf mold,380,600,0.18342543859649124,CC-BY-NC,http://baijiahao.baidu.com/s?id=1788592691813947598&wfr=spider&for=pc
+tomato_leaf_mold_227,train,Tomato,tomato leaf mold,384,576,0.2071216724537037,CC-BY-NC,http://baijiahao.baidu.com/s?id=1700817351524610565&wfr=spider&for=pc
+tomato_leaf_mold_23,train,Tomato,tomato leaf mold,505,640,0.29641398514851486,CC-BY-NC,http://www.360doc.com/content/21/0321/18/49655052_968149892.shtml
+tomato_leaf_mold_236,train,Tomato,tomato leaf mold,349,640,0.21299247851002864,CC-BY-NC,http://www.360doc.com/content/21/0321/18/49655052_968149892.shtml
+tomato_leaf_mold_24,train,Tomato,tomato leaf mold,427,640,0.2166715456674473,CC-BY-NC,http://www.360doc.com/content/21/0321/18/49655052_968149892.shtml
+tomato_leaf_mold_240,train,Tomato,tomato leaf mold,432,584,0.305361333079655,CC-BY-NC,http://news.sohu.com/a/654981209_121647359
+tomato_leaf_mold_248,train,Tomato,tomato leaf mold,311,500,0.13706752411575562,CC-BY-NC,http://www.163.com/dy/article/DH1I4C3N0511BUCR.html
+tomato_leaf_mold_262,train,Tomato,tomato leaf mold,381,568,0.06953070126797531,CC-BY-NC,http://www.sohu.com/a/258341343_714060
+tomato_leaf_mold_266,train,Tomato,tomato leaf mold,368,597,0.1628386497705921,CC-BY-NC,http://www.gengzhongbang.com/portal.php?mod=view&aid=7674&page=1
+tomato_leaf_mold_278,val,Tomato,tomato leaf mold,330,500,0.1156060606060606,CC-BY-NC,http://baijiahao.baidu.com/s?id=1726364918936836767
+tomato_leaf_mold_28,val,Tomato,tomato leaf mold,639,500,0.3228231611893584,CC-BY-NC,http://bcch.ahnw.cn/CropContent.aspx?id=1699
+tomato_leaf_mold_281,train,Tomato,tomato leaf mold,480,640,0.059654947916666666,CC-BY-NC,http://m.sohu.com/a/220689373_658393/?pvid=000115_3w_a
+tomato_leaf_mold_282,train,Tomato,tomato leaf mold,400,600,0.06849166666666667,CC-BY-NC,http://baijiahao.baidu.com/s?id=1708971409802844890&wfr=spider&for=pc
+tomato_leaf_mold_30,train,Tomato,tomato leaf mold,640,480,0.12472330729166667,CC-BY-NC,http://www.zsbeike.com/tp/7397140.html
+tomato_leaf_mold_34,val,Tomato,tomato leaf mold,427,640,0.1561036299765808,CC-BY-NC,http://baijiahao.baidu.com/s?id=1843280024764405122&wfr=spider&for=pc
+tomato_leaf_mold_35,train,Tomato,tomato leaf mold,500,561,0.0868698752228164,CC-BY-NC,http://www.zsbeike.com/tp/7413026.html
+tomato_leaf_mold_38,train,Tomato,tomato leaf mold,386,640,0.051323672279792745,CC-BY-NC,http://baijiahao.baidu.com/s?id=1805513999612207571&wfr=spider&for=pc
+tomato_leaf_mold_41,train,Tomato,tomato leaf mold,640,436,0.12490323967889909,CC-BY-NC,http://zhuanlan.zhihu.com/p/444486691?utm_id=0
+tomato_leaf_mold_45,train,Tomato,tomato leaf mold,505,640,0.22518564356435644,CC-BY-NC,http://news.sohu.com/a/654981209_121647359
+tomato_leaf_mold_46,val,Tomato,tomato leaf mold,386,640,0.043636658031088085,CC-BY-NC,http://www.jzwqy.cn/Article/d/d2/202103/714.html
+tomato_leaf_mold_47,train,Tomato,tomato leaf mold,640,480,0.273427734375,CC-BY-NC,http://zhidao.baidu.com/question/438207182816488004.html
+tomato_leaf_mold_48,train,Tomato,tomato leaf mold,359,538,0.0962452496090959,CC-BY-NC,http://mt.sohu.com/a/694610788_121124452
+tomato_leaf_mold_5,train,Tomato,tomato leaf mold,640,480,0.140390625,CC-BY-NC,http://zhidao.baidu.com/question/630144281317771164.html
+tomato_leaf_mold_60,train,Tomato,tomato leaf mold,481,640,0.023622661122661124,CC-BY-NC,http://www.sohu.com/a/258341343_714060
+tomato_leaf_mold_63,train,Tomato,tomato leaf mold,451,640,0.4388442350332594,CC-BY-NC,http://baijiahao.baidu.com/s?id=1817585209830884493&wfr=spider&for=pc
+tomato_leaf_mold_66,val,Tomato,tomato leaf mold,227,300,0.17722466960352423,CC-BY-NC,http://www.sohu.com/a/442859172_120717513
+tomato_leaf_mold_71,train,Tomato,tomato leaf mold,640,480,0.11092122395833333,CC-BY-NC,http://m.sohu.com/a/366706874_120051687/
+tomato_leaf_mold_77,train,Tomato,tomato leaf mold,384,576,0.14919252748842593,CC-BY-NC,http://baijiahao.baidu.com/s?id=1700817351524610565&wfr=spider&for=pc
+tomato_leaf_mold_87,val,Tomato,tomato leaf mold,400,640,0.1395546875,CC-BY-NC,http://www.360doc.com/content/23/0302/08/1070072384_1070072384.shtml
+tomato_leaf_mold_88,train,Tomato,tomato leaf mold,363,640,0.0946840564738292,CC-BY-NC,http://baijiahao.baidu.com/s?id=1802448586204835253&wfr=spider&for=pc
+tomato_leaf_mold_89,train,Tomato,tomato leaf mold,640,480,0.015950520833333332,CC-BY-NC,http://wenda.so.com/q/1535409626218350
+tomato_leaf_mold_94,train,Tomato,tomato leaf mold,380,600,0.19014035087719297,CC-BY-NC,http://www.my478.com/question/20211208/464537.html
+tomato_leaf_mold_google_0001,val,Tomato,tomato leaf mold,533,300,0.176447779862414,CC-BY-NC,https://content.peat-cloud.com/thumbnails/leaf-mold-of-tomato-1.jpg
+tomato_leaf_mold_google_0006,train,Tomato,tomato leaf mold,360,640,0.344296875,CC-BY-NC,https://i.ytimg.com/vi/Y2C7nqWVYAE/mqdefault.jpg
+tomato_leaf_mold_google_0017,val,Tomato,tomato leaf mold,640,480,0.066142578125,CC-BY-NC,http://bolezni.ogorod.ru/uploads/simplecatalog/products/92/leaf_mold_tomato3x1200_800x600.jpg
+tomato_leaf_mold_google_0032,train,Tomato,tomato leaf mold,456,600,0.11620979532163743,CC-BY-NC,https://www.kalliergo.gr/en/wp-content/uploads/2013/07/eae7d4573859ffdc8ca5488d3eca7403.jpg
+tomato_leaf_mold_google_0038,val,Tomato,tomato leaf mold,266,400,0.13221804511278196,CC-BY-NC,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjq5PIunZkTEzX48-T9T5pkgCusTiep8EP6z5_sIicsUAh5BHfjoiqY2o7UeiluVxTPQkzjY0_hrLYIjq8oSjF5UliSVtN_QNAgou5knEvdVtSNfjF75IMCEiyJcQjsAA-_x1azy_L1Seeu/w400-h266/Mildew3Powdery.jpg
+tomato_leaf_mold_google_0054,train,Tomato,tomato leaf mold,480,640,0.38806315104166667,CC-BY-NC,https://nhvegfruitnews.wordpress.com/wp-content/uploads/2015/07/dscn6690.jpg
+tomato_leaf_mold_google_0083,train,Tomato,tomato leaf mold,427,640,0.07892637587822014,CC-BY-NC,https://res.cloudinary.com/da1cs3mxr/image/upload/v1758017980/wix_images/x1c3tc6arpfphlo5l2a6.jpg
+tomato_leaf_mold_google_0122,train,Tomato,tomato leaf mold,393,567,0.13143144356036637,CC-BY-NC,https://source.roboflow.com/taEdroydwlUJv88HjGGpi53NKk93/027U7OeaE2tYtFErknEB/thumb.jpg
+tomato_leaf_mold_google_0129,train,Tomato,tomato leaf mold,225,300,0.21444444444444444,CC-BY-NC,https://extension.umaine.edu/ipm/wp-content/uploads/sites/44/2010/12/leafmold4-300x225.jpg
+tomato_leaf_mold_google_0246,val,Tomato,tomato leaf mold,165,220,0.051845730027548206,CC0,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/TomateBlattUnterseiteSamtfleckenCladosporiumfulvum.jpg/330px-TomateBlattUnterseiteSamtfleckenCladosporiumfulvum.jpg
+tomato_leaf_mold_google_0260,train,Tomato,tomato leaf mold,305,490,0.17323519571763132,CC-BY-NC,https://source.roboflow.com/IT8ASHb5aXZj3Smn2MooABMxrY22/0aayIXM8OsqoElkzANOk/original.jpg
+tomato_leaf_mold_google_0277,train,Tomato,tomato leaf mold,360,640,0.0839453125,CC-BY-NC,https://i.ytimg.com/vi/b7g53Ur_aMc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB6KmTnYWnYp4_rf1lpDD6Hl287Og
+tomato_leaf_mold_google_0282,train,Tomato,tomato leaf mold,640,480,0.335888671875,CC-BY-NC,https://bitkim.net/wp-content/uploads/2021/02/Yaprak-k%C3%BCf-hastal%C4%B1%C4%9F%C4%B1-7.png
+tomato_mosaic_virus_1,val,Tomato,tomato mosaic virus,640,360,0.10184895833333334,CC-BY-NC,http://www.sohu.com/a/210491562_99941619
+tomato_mosaic_virus_112,train,Tomato,tomato mosaic virus,288,352,0.09445036300505051,CC-BY-NC,http://www.360doc.com/content/18/0427/07/51653909_749077656.shtml
+tomato_mosaic_virus_117,train,Tomato,tomato mosaic virus,150,443,0.02218209179834462,CC-BY-NC,http://mt.sohu.com/20170812/n506454998.shtml
+tomato_mosaic_virus_125,train,Tomato,tomato mosaic virus,341,550,0.024532124766728874,CC-BY-NC,http://www.360doc.com/content/16/0715/15/28788882_575723197.shtml
+tomato_mosaic_virus_13,train,Tomato,tomato mosaic virus,480,640,0.03935221354166667,CC-BY-NC,http://baijiahao.baidu.com/s?id=1807157697057406721&wfr=spider&for=pc
+tomato_mosaic_virus_132,train,Tomato,tomato mosaic virus,380,600,0.12112719298245614,CC-BY-NC,http://www.my478.com/html/201902/186454.html
+tomato_mosaic_virus_147,train,Tomato,tomato mosaic virus,427,640,0.007490485948477752,CC-BY-NC,http://www.my478.com/html/201904/197253.html
+tomato_mosaic_virus_152,train,Tomato,tomato mosaic virus,365,640,0.04952482876712329,CC-BY-NC,http://www.sooshong.com/qingyenongye/news-show-3696278.html
+tomato_mosaic_virus_154,train,Tomato,tomato mosaic virus,405,512,0.2814766589506173,CC-BY-NC,http://baijiahao.baidu.com/s?id=1817563640858737058&wfr=spider&for=pc
+tomato_mosaic_virus_173,train,Tomato,tomato mosaic virus,443,640,0.11423180022573363,CC-BY-NC,http://www.360doc.com/content/16/1005/21/4581386_596026965.shtml
+tomato_mosaic_virus_184,train,Tomato,tomato mosaic virus,460,640,0.33377717391304346,CC-BY-NC,http://www.sohu.com/a/246680741_718124
+tomato_mosaic_virus_19,val,Tomato,tomato mosaic virus,640,480,0.027822265625,CC-BY-NC,http://www.douyin.com/note/7234145045631307020
+tomato_mosaic_virus_2,train,Tomato,tomato mosaic virus,480,640,0.017568359375,CC-BY-NC,http://m.my478.com/html/20190518/212266.html
+tomato_mosaic_virus_228,train,Tomato,tomato mosaic virus,364,515,0.22425584124613251,CC-BY-NC,http://www.360doc.com/content/17/1205/23/31311890_710316603.shtml
+tomato_mosaic_virus_23,train,Tomato,tomato mosaic virus,278,483,0.5245840594605061,CC-BY-NC,http://www.360doc.com/content/18/0427/07/51653909_749077656.shtml
+tomato_mosaic_virus_230,train,Tomato,tomato mosaic virus,340,550,0.16988235294117648,CC-BY-NC,http://m.sohu.com/a/247354572_273847
+tomato_mosaic_virus_24,train,Tomato,tomato mosaic virus,380,600,0.22558771929824561,CC-BY-NC,http://www.my478.com/question/20210328/77759.html
+tomato_mosaic_virus_249,train,Tomato,tomato mosaic virus,387,500,0.29775710594315247,CC-BY-NC,http://www.yunnanlong.com/c/1215511.html
+tomato_mosaic_virus_28,train,Tomato,tomato mosaic virus,390,455,0.040518455903071286,CC-BY-NC,http://www.360doc.com/content/19/1007/06/52794690_865252481.shtml
+tomato_mosaic_virus_3,val,Tomato,tomato mosaic virus,428,640,0.03726270443925234,CC-BY-NC,http://baijiahao.baidu.com/s?id=1765577134990659113&wfr=spider&for=pc
+tomato_mosaic_virus_32,train,Tomato,tomato mosaic virus,640,474,0.12705366561181436,CC-BY-NC,http://news.sohu.com/a/803462533_100084295
+tomato_mosaic_virus_35,train,Tomato,tomato mosaic virus,456,640,0.01890076754385965,CC-BY-NC,http://www.360doc.com/content/20/1128/21/52794690_948448907.shtml
+tomato_mosaic_virus_4,train,Tomato,tomato mosaic virus,640,474,0.021479430379746835,CC-BY-NC,http://www.tz1288.com/supply_view_550360862.html
+tomato_mosaic_virus_5,train,Tomato,tomato mosaic virus,640,480,0.20166341145833333,CC-BY-NC,http://www.douyin.com/note/7235447755701898554
+tomato_mosaic_virus_google_0009,train,Tomato,tomato mosaic virus,342,640,0.03651772660818713,CC-BY-NC,https://i0.wp.com/www.sciencenews.org/wp-content/uploads/2016/08/081116_lh_plantvirus_free_rev.jpg
+tomato_mosaic_virus_google_0020,val,Tomato,tomato mosaic virus,400,600,0.029825,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/10.1079/pwkb.species.54063/asset/9a0be556-503e-4b66-9b4e-a1e6dea84df0/assets/graphic/msiri36.jpg
+tomato_mosaic_virus_google_0022,train,Tomato,tomato mosaic virus,393,567,0.37755518756366935,CC-BY-NC,http://www.plantdoctor.eastwestseed.com/sites/default/files/styles/diagnosis/public/tobacco%20mosaic_PEP%20%284%29.jpg?itok=sS5qd7l3
+tomato_mosaic_virus_google_0046,train,Tomato,tomato mosaic virus,485,640,0.06824420103092783,CC-BY-NC,https://previews.123rf.com/images/yarvet/yarvet1307/yarvet130700026/21086932-ill-tomato-of-tomato-mosaic-virus-tomv.jpg
+tomato_mosaic_virus_google_0063,train,Tomato,tomato mosaic virus,427,640,0.20920301522248244,CC-BY-NC,https://dengarden.com/gardening/tomato-yellow-leaf-curl-virus
+tomato_mosaic_virus_google_0073,train,Tomato,tomato mosaic virus,523,640,0.13874282982791586,CC-BY-NC,https://thegardeningcook.com/tomato-plant-problems/
+tomato_mosaic_virus_google_0092,train,Tomato,tomato mosaic virus,240,320,0.024908854166666668,CC-BY-NC,https://image.slidesharecdn.com/a-190414192817/85/Tomato-mosaic-disease-6-320.jpg
+tomato_mosaic_virus_google_0093,train,Tomato,tomato mosaic virus,400,375,0.34904666666666667,CC-BY-NC,https://www.cabidigitallibrary.org/cms/10.1079/cabicompendium.54062/asset/eb26b4a7-1ea5-4fa4-8fcf-ce49f76bfcc4/assets/graphic/tgmvnb.jpg
+tomato_mosaic_virus_google_0106,train,Tomato,tomato mosaic virus,472,640,0.039595471398305083,CC-BY-NC,https://www.hort.purdue.edu/plant-id-pal/Vegetables/tomato.html
+tomato_mosaic_virus_google_0204,val,Tomato,tomato mosaic virus,288,384,0.04725477430555555,CC-BY-NC,https://agroflora.ru/wp-content/uploads/2014/07/Tomato-mosaic-tobamovirus-5.jpg
+tomato_septoria_leaf_spot_1,val,Tomato,tomato septoria leaf spot,448,640,0.2456996372767857,CC-BY-NC,http://www.zsbeike.com/tp/7413025.html
+tomato_septoria_leaf_spot_13,train,Tomato,tomato septoria leaf spot,336,313,0.16633386581469647,CC-BY-NC,http://zhidao.baidu.com/question/985155722512291939.html
+tomato_septoria_leaf_spot_148,val,Tomato,tomato septoria leaf spot,240,293,0.3117463026166098,CC-BY-NC,http://www.360doc.com/content/18/0910/15/40097521_785420956.shtml
+tomato_septoria_leaf_spot_155,train,Tomato,tomato septoria leaf spot,241,322,0.14784412772866679,CC-BY-NC,http://baijiahao.baidu.com/s?id=1648226733740646147&wfr=spider&for=pc
+tomato_septoria_leaf_spot_16,train,Tomato,tomato septoria leaf spot,640,480,0.04565104166666667,CC-BY-NC,http://www.meipian.cn/1elrp6gf
+tomato_septoria_leaf_spot_162,val,Tomato,tomato septoria leaf spot,300,400,0.10650833333333333,CC-BY-NC,http://baijiahao.baidu.com/s?id=1832523177613177977&wfr=spider&for=pc
+tomato_septoria_leaf_spot_17,train,Tomato,tomato septoria leaf spot,467,597,0.007977073088497448,CC-BY-NC,http://m.sohu.com/a/312921581_655755/?pvid=000115_3w_a
+tomato_septoria_leaf_spot_174,train,Tomato,tomato septoria leaf spot,480,640,0.07765950520833333,CC-BY-NC,http://www.360doc.com/content/18/1214/20/44197863_801840047.shtml
+tomato_septoria_leaf_spot_195,val,Tomato,tomato septoria leaf spot,501,640,0.11446170159680638,CC-BY-NC,http://baike.baidu.com/item/%E7%95%AA%E8%8C%84%E6%96%91%E6%9E%AF%E7%97%85/9761041
+tomato_septoria_leaf_spot_196,val,Tomato,tomato septoria leaf spot,480,640,0.21375,CC-BY-NC,http://baijiahao.baidu.com/s?id=1641077184183212165&wfr=spider&for=pc
+tomato_septoria_leaf_spot_2,train,Tomato,tomato septoria leaf spot,244,165,0.6309736711376056,CC-BY-NC,http://baijiahao.baidu.com/s?id=1841889484111542076&wfr=spider&for=pc
+tomato_septoria_leaf_spot_205,train,Tomato,tomato septoria leaf spot,310,500,0.02778064516129032,CC-BY-NC,http://m.ke82.com/view/103s225201u0.html
+tomato_septoria_leaf_spot_24,train,Tomato,tomato septoria leaf spot,326,491,0.07993577649219696,CC-BY-NC,http://www.ke82.com/view/103s276700u0.html
+tomato_septoria_leaf_spot_241,train,Tomato,tomato septoria leaf spot,532,519,0.025573326379532645,CC-BY-NC,http://www.360doc.com/content/23/0519/19/1081353527_1081353527.shtml
+tomato_septoria_leaf_spot_25,train,Tomato,tomato septoria leaf spot,640,480,0.12054361979166667,CC-BY-NC,http://www.meipian.cn/1elrp6gf?from=callapp
+tomato_septoria_leaf_spot_26,train,Tomato,tomato septoria leaf spot,422,599,0.48261320209828384,CC-BY-NC,http://www.360doc.cn/article/52794690_749490677.html
+tomato_septoria_leaf_spot_28,train,Tomato,tomato septoria leaf spot,328,425,0.12013629842180774,CC-BY-NC,http://www.360doc.com/content/18/0607/06/39157393_760301089.shtml
+tomato_septoria_leaf_spot_32,train,Tomato,tomato septoria leaf spot,480,640,0.014772135416666667,CC-BY-NC,http://zhidao.baidu.com/question/1546063861370851907.html
+tomato_septoria_leaf_spot_34,train,Tomato,tomato septoria leaf spot,600,450,0.4028851851851852,CC-BY-NC,http://zhidao.baidu.com/question/1610255416102309827.html
+tomato_septoria_leaf_spot_37,train,Tomato,tomato septoria leaf spot,316,500,0.036037974683544305,CC-BY-NC,http://www.sohu.com/a/569375588_121124452
+tomato_septoria_leaf_spot_4,train,Tomato,tomato septoria leaf spot,640,360,0.020872395833333335,CC-BY-NC,http://zhidao.baidu.com/question/1836040665660365220.html
+tomato_septoria_leaf_spot_49,train,Tomato,tomato septoria leaf spot,382,640,0.5098494764397906,CC-BY-NC,http://www.360doc.com/content/20/0527/11/62103052_914814499.shtml
+tomato_septoria_leaf_spot_5,train,Tomato,tomato septoria leaf spot,640,360,0.016575520833333333,CC-BY-NC,http://zhidao.baidu.com/question/1836040665660365220.html
+tomato_septoria_leaf_spot_6,train,Tomato,tomato septoria leaf spot,411,638,0.16259753335011326,CC-BY-NC,http://wenwen.sogou.com/z/q898236200.htm
+tomato_septoria_leaf_spot_64,val,Tomato,tomato septoria leaf spot,310,500,0.4304193548387097,CC-BY-NC,http://baijiahao.baidu.com/s?id=1708971409802844890&wfr=spider&for=pc
+tomato_septoria_leaf_spot_66,train,Tomato,tomato septoria leaf spot,400,600,0.3922333333333333,CC-BY-NC,http://baijiahao.baidu.com/s?id=1827670698739282403&wfr=spider&for=pc
+tomato_septoria_leaf_spot_7,train,Tomato,tomato septoria leaf spot,310,500,0.5803806451612903,CC-BY-NC,http://www.100ye.cn/g79347852.html
+tomato_septoria_leaf_spot_77,train,Tomato,tomato septoria leaf spot,442,640,0.36803591628959276,CC-BY-NC,http://www.sohu.com/a/456166183_120051494
+tomato_septoria_leaf_spot_88,train,Tomato,tomato septoria leaf spot,640,480,0.17288736979166666,CC-BY-NC,http://www.360doc.com/content/18/1214/20/44197863_801840047.shtml
+tomato_septoria_leaf_spot_google_0000,train,Tomato,tomato septoria leaf spot,430,640,0.2799672965116279,CC-BY-NC,https://cdn.mos.cms.futurecdn.net/FetkYJQL4n7taBqjiHSiQ9-1536-80.jpg
+tomato_septoria_leaf_spot_google_0001,train,Tomato,tomato septoria leaf spot,427,640,0.6605203454332552,CC-BY-NC,https://vatan.bio/assets/images/y/septoria-leaf-spot-tomato-02-5d7wj4safcmaas4.webp
+tomato_septoria_leaf_spot_google_0003,val,Tomato,tomato septoria leaf spot,427,640,0.055748682669789225,CC-BY-NC,https://www.thespruce.com/thmb/MxqoJwl2cufixRA6ThSsw9sbT3o=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/identifying-and-controlling-septoria-leaf-spot-of-tomato-1402974-03-29225e8340f4410696e9ee46801166b5.jpg
+tomato_septoria_leaf_spot_google_0004,train,Tomato,tomato septoria leaf spot,384,640,0.1784912109375,CC-BY-NC,https://future4200.com/uploads/default/original/3X/d/3/d3d030aa9805297666941a01576030515357242e.jpeg
+tomato_septoria_leaf_spot_google_0005,train,Tomato,tomato septoria leaf spot,426,640,0.45028975938967136,CC-BY-NC,https://i.pinimg.com/originals/e8/fb/75/e8fb756d41c63618535cb93c9720ea86.jpg
+tomato_septoria_leaf_spot_google_0007,train,Tomato,tomato septoria leaf spot,640,510,0.14088541666666668,CC-BY-NC,https://extension.umaine.edu/ipm/wp-content/uploads/sites/44/2019/08/5088-fig-2.jpg
+tomato_septoria_leaf_spot_google_0010,train,Tomato,tomato septoria leaf spot,451,600,0.7380635624538063,CC-BY-NC,https://agroteh-garant.ru/upload/iblock/d18/mt1h3ka321xt4srflwgoc0tn24oc5xk6.jpg
+tomato_septoria_leaf_spot_google_0012,train,Tomato,tomato septoria leaf spot,640,521,0.17009656909788867,CC-BY-NC,https://ocdn.eu/pulscms-transforms/1/Z7pk9kpTURBXy80NTJmNzlhMTg3YTFiNDI1NDhjZjA5MzU5YjZkZDk0MC5qcGeSlQLNBLAAwsOVAgDNAu7Cw94AA6EwAaExAaEzww
+tomato_septoria_leaf_spot_google_0014,train,Tomato,tomato septoria leaf spot,480,640,0.42337890625,CC-BY-NC,http://www.missouribotanicalgarden.org/Portals/0/Gardening/Gardening%20Help/images/Pests/Septoria_Leaf_Spot_of_Tomato187.jpg
+tomato_septoria_leaf_spot_google_0020,train,Tomato,tomato septoria leaf spot,305,300,0.2747650273224044,CC-BY-NC,https://www.reddit.com/r/tomatoes/comments/1dlvfoi/whats_going_on_with_my_tomato_plants/
+tomato_septoria_leaf_spot_google_0029,val,Tomato,tomato septoria leaf spot,480,640,0.5465266927083333,CC-BY-NC,https://fermer.blog/media/res/1/0/2/4/0/10240.pfm2mo.850.jpg
+tomato_septoria_leaf_spot_google_0030,train,Tomato,tomato septoria leaf spot,480,640,0.38470377604166667,CC-BY-NC,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhibusDbk-OzJkFK1_t5JWZbu84YSGo-pgrPXPQSdgZ82cWkirVFFBrCPLXtdAPFe_QUHTg8iVImES7RoHJzmXQXbmrqQMvIvXy2gMiGdZz9yEYzRZ0J1kGLDYNJXSAM31BBl8v2ESkboku/s1600/tomato+septoria+leaf+spot5.JPG
+tomato_septoria_leaf_spot_google_0032,val,Tomato,tomato septoria leaf spot,579,300,0.3300460564191134,CC-BY-NC,https://extension.okstate.edu/programs/digital-diagnostics/plant-diseases/site-files/septoria-leaf-spot/septorialeafspot2.jpg
+tomato_septoria_leaf_spot_google_0036,train,Tomato,tomato septoria leaf spot,500,337,0.23045697329376855,CC-BY-NC,https://s3.dela.media/delamedia/files/https%3A/test.dela.media/_articles/_to412/166475/septorioz_tomatov_3.webp-optimized.jpeg
+tomato_septoria_leaf_spot_google_0037,train,Tomato,tomato septoria leaf spot,468,624,0.18807185513916283,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=573519406702005
+tomato_septoria_leaf_spot_google_0038,train,Tomato,tomato septoria leaf spot,362,640,0.2972289364640884,CC-BY-NC,https://www.indystar.com/gcdn/-mm-/98e9eb0055148d8550b3a7d264f19fd6462e6062/c=0-213-4288-2636/local/-/media/2017/07/11/INGroup/Indianapolis/636353862055825226-DSC-0503.JPG?width=660&height=373&fit=crop&format=pjpg&auto=webp
+tomato_septoria_leaf_spot_google_0039,train,Tomato,tomato septoria leaf spot,482,640,0.1535431794605809,CC-BY-NC,https://dupontcommunitygarden.org/wp-content/uploads/2023/03/Leaf-spot-2.png
+tomato_septoria_leaf_spot_google_0042,train,Tomato,tomato septoria leaf spot,362,640,0.3186118784530387,CC-BY-NC,https://www.newsleader.com/gcdn/-mm-/1cc54b7dcd7a83743e57495cc08b93b6e4381ea6/c=0-131-1497-977/local/-/media/2017/02/15/Staunton/Staunton/636227737977191231-septoria-leaf-spot-VT.jpg
+tomato_septoria_leaf_spot_google_0043,train,Tomato,tomato septoria leaf spot,423,640,0.2721446513002364,CC-BY-NC,https://cdn.forumcomm.com/dims4/default/5366901/2147483647/strip/false/crop/3000x1985+0+0/resize/1486x983!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F64%2F76%2Fce6b2ecb4f598c5ddcf0992112ab%2F20150614-amx-athome-diseasefree-tomatoes-2-pg.JPG.jpg
+tomato_septoria_leaf_spot_google_0044,train,Tomato,tomato septoria leaf spot,509,640,0.34284135559921414,CC-BY-NC,https://i0.wp.com/onvegetables.com/wp-content/uploads/2015/07/septoria-leafspot-on-tomato-leaf-rp-c.jpg
+tomato_septoria_leaf_spot_google_0050,train,Tomato,tomato septoria leaf spot,150,245,0.09175510204081633,CC-BY-NC,https://agritech.tnau.ac.in/crop_protection/Symptoms%20on%20leaves01.jpg
+tomato_septoria_leaf_spot_google_0052,train,Tomato,tomato septoria leaf spot,526,640,0.05761644486692015,CC-BY-NC,https://fermilon.ru/wp-content/uploads/2022/12/6-5.png
+tomato_septoria_leaf_spot_google_0058,train,Tomato,tomato septoria leaf spot,442,640,0.17732253959276018,CC-BY-NC,https://fermilon.ru/wp-content/uploads/2021/03/3-14-640x442.jpg
+tomato_septoria_leaf_spot_google_0059,train,Tomato,tomato septoria leaf spot,640,427,0.17760538641686183,CC-BY-NC,https://i0.wp.com/savvygardening.com/wp-content/uploads/2018/01/tomato_plant_disease_septoria_leaf_spot.jpg?resize=600%2C900
+tomato_septoria_leaf_spot_google_0060,val,Tomato,tomato septoria leaf spot,379,312,0.4305527366213382,CC-BY-NC,https://www.uaex.uada.edu/yard-garden/plant-health-clinic/disease-notes/images/tomato-septoria-leaf-spot-yellowed.jpg
+tomato_septoria_leaf_spot_google_0065,train,Tomato,tomato septoria leaf spot,428,640,0.07667567172897197,CC-BY-NC,https://builderhub.techinfus.com/images/article/thumb/718-0/2020/12/vse-ob-askohitoze-4.jpg
+tomato_septoria_leaf_spot_google_0068,train,Tomato,tomato septoria leaf spot,427,640,0.04309133489461359,CC-BY-NC,https://geekygreenhouse.com/wp-content/uploads/2023/08/Early-blight-on-tomato-leaf.jpeg
+tomato_septoria_leaf_spot_google_0069,train,Tomato,tomato septoria leaf spot,426,640,0.12919600938967135,CC-BY-NC,https://miro.medium.com/v2/resize:fit:1358/format:webp/0*jr9eAm3Mphwc29oF.jpg
+tomato_septoria_leaf_spot_google_0078,train,Tomato,tomato septoria leaf spot,400,600,0.3047166666666667,CC-BY-NC,https://extension.okstate.edu/fact-sheets/foliar-diseases-of-soybeans.html
+tomato_septoria_leaf_spot_google_0084,train,Tomato,tomato septoria leaf spot,332,590,0.06136410046967531,CC-BY-NC,https://i.ytimg.com/vi/46BGj7WVkLI/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD--1HkxM5d_tKhQyrYhmn5Ib_4Ig
+tomato_septoria_leaf_spot_google_0091,train,Tomato,tomato septoria leaf spot,450,600,0.7769555555555555,CC-BY-NC,https://images1.farms.com/farms-production-images/Portals/0/septoria-300-2_1.png
+tomato_septoria_leaf_spot_google_0093,train,Tomato,tomato septoria leaf spot,630,441,0.13097217723068064,CC-BY-NC,"https://www.timesonline.com/gcdn/authoring/authoring-images/2025/07/20/NBCT/85301098007-septoria-leaf-spot-is-a-common-sight-for-many-tomato-growers-photo-by-bruce-watt-university-of-maine-bugwoodorg.jpg?crop=503,672,x0,y47"
+tomato_septoria_leaf_spot_google_0097,train,Tomato,tomato septoria leaf spot,215,313,0.7809049706516086,CC-BY-NC,https://www.syngenta.bg/sites/g/files/kgtney461/files/media/image/2018/02/12/088_tomato_septoria_lycopersici_53861.jpg
+tomato_septoria_leaf_spot_google_0098,train,Tomato,tomato septoria leaf spot,432,640,0.6762369791666667,CC-BY-NC,https://source.roboflow.com/2KxALZRQ7gNKXUJKOjVmwlOebXz1/18b9SdTF4XSHSatGi38M/original.jpg
+tomato_septoria_leaf_spot_google_0113,train,Tomato,tomato septoria leaf spot,360,640,0.05346788194444444,CC-BY-NC,https://i.ytimg.com/vi/jONPVKSvFW0/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGDcgZSgPMA8=&rs=AOn4CLCI0hAJ5cQsBymAvGwxc1IXvYZ6Ow
+tomato_septoria_leaf_spot_google_0115,val,Tomato,tomato septoria leaf spot,480,640,0.101044921875,CC-BY-NC,https://lh7-us.googleusercontent.com/JARLvmlQgD_KoG3WfK1fphpHadHHpHw_yOSnn53k-ZH0H4zfQxgCjCkNpUhkKSUmEUNu8cFRVOiw6Guq2qnacXzW7jk4KpyjHgm1qCqCtjAcZE_o7aDp3l0imSx8I2OD-AC37Dnqrjm3ICGYJYhbT7o
+tomato_septoria_leaf_spot_google_0132,train,Tomato,tomato septoria leaf spot,226,300,0.6152949852507374,CC-BY-NC,https://extension.umaine.edu/ipm/wp-content/uploads/sites/44/2013/06/200404612Image01-300x226.jpg
+tomato_septoria_leaf_spot_google_0137,train,Tomato,tomato septoria leaf spot,300,400,0.09865,CC-BY-NC,https://i0.wp.com/marylandgrows.umd.edu/wp-content/uploads/2020/06/9.jpg?resize=400%2C300&ssl=1
+tomato_septoria_leaf_spot_google_0141,train,Tomato,tomato septoria leaf spot,555,555,0.2917133349565782,CC-BY-NC,https://vatan.bio/files/blog/1398/02/tomato-diseases/septoria_leaf_spot_tomato.webp
+tomato_septoria_leaf_spot_google_0149,train,Tomato,tomato septoria leaf spot,480,640,0.5665234375,CC-BY-NC,https://cdn.mos.cms.futurecdn.net/HUNQy44pDSpeJQ9jaTKdLK.jpg
+tomato_septoria_leaf_spot_google_0153,train,Tomato,tomato septoria leaf spot,200,200,0.3027,CC-BY-NC,https://cdn.datasetninja.com/previews/q/ext:jpeg/resize:fill:400:0:0/q:70/plain/supervisely-assets-public/images/original/N/O/rv/rQ929K1H74yoqENUyYZIkqey4bK3G1etfg4XOv2Uk4nbS2fBOgzeslNkb8VjcnxkpWQmDuqMVcB0akKCWx06gyZt38rLHvyqfswigQYOa0GaDSw3zdB7vIka4HJP.jpg
+tomato_septoria_leaf_spot_google_0155,train,Tomato,tomato septoria leaf spot,360,640,0.14789930555555555,CC-BY-NC,https://i.ytimg.com/vi/bDQ0ZEYNTNc/mqdefault.jpg
+tomato_septoria_leaf_spot_google_0156,train,Tomato,tomato septoria leaf spot,485,350,0.06404712812960235,CC-BY-NC,https://www.canr.msu.edu/ipm/uploads/images/Heuchera_leaf_septoria_cropped.jpg
+tomato_septoria_leaf_spot_google_0158,train,Tomato,tomato septoria leaf spot,426,640,0.26806778169014084,CC-BY-NC,https://fermer.blog/media/res/9/6/6/3/9663.pfjtw0.850.jpg
+tomato_septoria_leaf_spot_google_0175,val,Tomato,tomato septoria leaf spot,450,391,0.3526285876669508,CC-BY-NC,https://projects.cos.ncsu.edu/bio181/BIOLAB/EcologyII/EcoII_LabUnit_Final.pdf
+tomato_septoria_leaf_spot_google_0195,train,Tomato,tomato septoria leaf spot,640,625,0.2113475,CC-BY-NC,https://dachnichek.ru/wp-content/uploads/2021/01/fitoftora-na-pomidorah-27-474x486.jpg
+tomato_septoria_leaf_spot_google_0204,train,Tomato,tomato septoria leaf spot,427,640,0.2615632318501171,CC-BY-NC,https://www.cabidigitallibrary.org/cms/10.1079/cabicompendium.108936/asset/73c0d5a1-a493-408b-8d21-cc90cd16289c/assets/graphic/108936_02.jpg
+tomato_septoria_leaf_spot_google_0223,train,Tomato,tomato septoria leaf spot,260,350,0.3313296703296703,CC-BY-NC,https://source.roboflow.com/sno3in21cebey95CZObY/03MPWANRJc6NBCBfu3j4/thumb.jpg
+tomato_septoria_leaf_spot_google_0224,train,Tomato,tomato septoria leaf spot,262,383,0.5550495286309369,CC-BY-NC,https://www.syngenta.bg/sites/g/files/kgtney461/files/media/image/2018/02/12/088_tomato_septoria_lycopersici_53861.jpg
+tomato_septoria_leaf_spot_google_0255,val,Tomato,tomato septoria leaf spot,480,640,0.506162109375,CC-BY-NC,https://i1.wp.com/getrather.com/wp-content/uploads/2021/01/Septoria-Leaf-Spot.jpg?resize=825%2C619&ssl=1
+tomato_yellow_leaf_curl_virus_1,train,Tomato,tomato yellow leaf curl virus,480,640,0.19506184895833334,CC-BY-NC,http://m.my478.com/html/20190518/212266.html
+tomato_yellow_leaf_curl_virus_10,train,Tomato,tomato yellow leaf curl virus,480,640,0.17910481770833334,CC-BY-NC,http://zhidao.baidu.com/question/1949977467216068948.html
+tomato_yellow_leaf_curl_virus_11,train,Tomato,tomato yellow leaf curl virus,640,360,0.12026475694444444,CC-BY-NC,http://baijiahao.baidu.com/s?id=1826285640503763950&wfr=spider&for=pc
+tomato_yellow_leaf_curl_virus_12,train,Tomato,tomato yellow leaf curl virus,480,640,0.19802734375,CC-BY-NC,http://baijiahao.baidu.com/s?id=1765577134990659113&wfr=spider&for=pc
+tomato_yellow_leaf_curl_virus_13,train,Tomato,tomato yellow leaf curl virus,211,528,0.26186629326439753,CC-BY-NC,http://baijiahao.baidu.com/s?id=1843676450379067848&wfr=spider&for=pc
+tomato_yellow_leaf_curl_virus_149,train,Tomato,tomato yellow leaf curl virus,165,220,0.17112947658402203,CC-BY-NC,http://cn.agropages.com/bcc/print-1146.htm
+tomato_yellow_leaf_curl_virus_151,val,Tomato,tomato yellow leaf curl virus,154,220,0.05726092089728453,CC-BY-NC,http://www.360doc.cn/article/33592683_982446023.html
+tomato_yellow_leaf_curl_virus_152,train,Tomato,tomato yellow leaf curl virus,300,400,0.350025,CC-BY-NC,http://sns.yszn.net.cn/thread/bb806dad96fb4acb963943932f04a4d6
+tomato_yellow_leaf_curl_virus_162,train,Tomato,tomato yellow leaf curl virus,342,510,0.252052516913198,CC-BY-NC,http://dy.163.com/v2/article/detail/EV5L8ICT05326YDD.html
+tomato_yellow_leaf_curl_virus_19,train,Tomato,tomato yellow leaf curl virus,480,640,0.38740234375,CC-BY-NC,http://m.sohu.com/a/127012087_254330
+tomato_yellow_leaf_curl_virus_2,train,Tomato,tomato yellow leaf curl virus,479,640,0.17428235908141962,CC-BY-NC,http://baijiahao.baidu.com/s?id=1596195966381966869
+tomato_yellow_leaf_curl_virus_21,train,Tomato,tomato yellow leaf curl virus,640,480,0.080166015625,CC-BY-NC,http://zhidao.baidu.com/question/2272127884361658548.html
+tomato_yellow_leaf_curl_virus_23,train,Tomato,tomato yellow leaf curl virus,405,640,0.1968287037037037,CC-BY-NC,http://www.vegnet.com.cn/Disease/2654.html?cateID=1021
+tomato_yellow_leaf_curl_virus_24,train,Tomato,tomato yellow leaf curl virus,356,640,0.2629784058988764,CC-BY-NC,http://baijiahao.baidu.com/s?id=1674736321127928010&wfr=spider&for=pc
+tomato_yellow_leaf_curl_virus_25,train,Tomato,tomato yellow leaf curl virus,640,483,0.44712409420289856,CC-BY-NC,http://mt.sohu.com/20180102/n527017266.shtml
+tomato_yellow_leaf_curl_virus_27,train,Tomato,tomato yellow leaf curl virus,640,480,0.08859049479166667,CC-BY-NC,http://m.sohu.com/a/162981443_778915/?pvid=000115_3w_a
+tomato_yellow_leaf_curl_virus_28,train,Tomato,tomato yellow leaf curl virus,427,640,0.08513978337236534,CC-BY-NC,http://zhuanlan.zhihu.com/p/225639320
+tomato_yellow_leaf_curl_virus_3,train,Tomato,tomato yellow leaf curl virus,480,640,0.27857096354166666,CC-BY-NC,http://www.163.com/dy/article/IPJEGVAS05561JON.html
+tomato_yellow_leaf_curl_virus_31,train,Tomato,tomato yellow leaf curl virus,480,640,0.13969401041666665,CC-BY-NC,http://zhidao.baidu.com/question/1500409767556310619.html
+tomato_yellow_leaf_curl_virus_37,train,Tomato,tomato yellow leaf curl virus,480,640,0.09708333333333333,CC-BY-NC,http://www.360doc.com/content/18/0519/06/52796053_755115869.shtml
+tomato_yellow_leaf_curl_virus_45,train,Tomato,tomato yellow leaf curl virus,640,360,0.059830729166666666,CC-BY-NC,http://www.sohu.com/a/250863511_661864
+tomato_yellow_leaf_curl_virus_5,train,Tomato,tomato yellow leaf curl virus,427,640,0.10433621194379392,CC-BY-NC,http://www.360doc.cn/article/6065966_572278139.html
+tomato_yellow_leaf_curl_virus_51,train,Tomato,tomato yellow leaf curl virus,640,480,0.29260091145833333,CC-BY-NC,http://www.meipian.cn/emeuba0
+tomato_yellow_leaf_curl_virus_6,val,Tomato,tomato yellow leaf curl virus,480,640,0.29170572916666665,CC-BY-NC,http://m.3456.tv/tupu/1469.html
+tomato_yellow_leaf_curl_virus_68,train,Tomato,tomato yellow leaf curl virus,480,640,0.20656901041666667,CC-BY-NC,http://www.360doc.com/content/23/0521/02/1081503399_1081503399.shtml
+tomato_yellow_leaf_curl_virus_69,train,Tomato,tomato yellow leaf curl virus,427,640,0.2713078161592506,CC-BY-NC,http://www.sohu.com/picture/242021491
+tomato_yellow_leaf_curl_virus_7,train,Tomato,tomato yellow leaf curl virus,374,305,0.25927938984833876,CC-BY-NC,http://www.360doc.com/content/19/1024/10/17164483_868750583.shtml
+tomato_yellow_leaf_curl_virus_78,train,Tomato,tomato yellow leaf curl virus,480,600,0.2460625,CC-BY-NC,http://www.sohu.com/a/158030843_491799
+tomato_yellow_leaf_curl_virus_8,train,Tomato,tomato yellow leaf curl virus,480,640,0.15957356770833334,CC-BY-NC,http://www.360doc.com/content/18/0427/07/51653909_749077626.shtml
+tomato_yellow_leaf_curl_virus_google_0000,train,Tomato,tomato yellow leaf curl virus,250,330,0.32086060606060607,CC-BY-NC,https://agriculture.vic.gov.au/__data/assets/image/0017/531602/IU-TYLCV_img_1.jpg
+tomato_yellow_leaf_curl_virus_google_0001,train,Tomato,tomato yellow leaf curl virus,253,200,0.3107905138339921,CC-BY-NC,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMo3rzEA9VEbK3u8RJSamScA4onzzJ6Do-mSqoa1RZJfkOKUUJdOo_tGInYgCztoH5r3Lcf9mmq6NTDvjkX4WBuZakzKhh2s_U9hWhQtEA_eAuT3pDpK2KILTuO8zgtsfzF8MPXXr9Uapz/s1600/TYLCV4.jpg
+tomato_yellow_leaf_curl_virus_google_0005,train,Tomato,tomato yellow leaf curl virus,450,413,0.2751789077212806,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/asset/091b135d-684e-403e-b872-ecde5b3ce971/12b929ed-131c-4aa7-822c-f0ca69654caa.png
+tomato_yellow_leaf_curl_virus_google_0007,val,Tomato,tomato yellow leaf curl virus,457,640,0.28997196389496716,CC-BY-NC,https://fermilon.ru/wp-content/uploads/2021/03/4-64-640x457.jpg
+tomato_yellow_leaf_curl_virus_google_0012,train,Tomato,tomato yellow leaf curl virus,533,400,0.3803470919324578,CC-BY-NC,https://content.peat-cloud.com/w400/tomato-yellow-leaf-curl-virus-tomato-1575981863.jpg
+tomato_yellow_leaf_curl_virus_google_0013,train,Tomato,tomato yellow leaf curl virus,480,640,0.22880859375,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3502643516711082
+tomato_yellow_leaf_curl_virus_google_0027,train,Tomato,tomato yellow leaf curl virus,240,320,0.12604166666666666,CC-BY-NC,https://cdn.slidesharecdn.com/ss_thumbnails/tylcv-seminar-131124110859-phpapp02-thumbnail.jpg?width=640&height=640&fit=bounds
+tomato_yellow_leaf_curl_virus_google_0048,train,Tomato,tomato yellow leaf curl virus,480,640,0.12635091145833333,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/asset/b43770b5-26c1-4eb2-abaa-ccede18789c1/tomato-yellow-leaf-curl-virus-ghana-1.jpg
+tomato_yellow_leaf_curl_virus_google_0066,train,Tomato,tomato yellow leaf curl virus,393,388,0.15816085622098056,CC-BY-NC,https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11262-009-0384-8/MediaObjects/11262_2009_384_Fig1_HTML.jpg
+tomato_yellow_leaf_curl_virus_google_0068,train,Tomato,tomato yellow leaf curl virus,150,200,0.24166666666666667,CC-BY-NC,https://ipm.ifas.ufl.edu/images/TYLCV.jpg
+tomato_yellow_leaf_curl_virus_google_0075,train,Tomato,tomato yellow leaf curl virus,356,640,0.09790203651685393,CC-BY-NC,https://www.epicgardening.com/wp-content/uploads/2017/12/Insect-damaged-tomato-plant-with-Thysanoptera-presence.jpg
+tomato_yellow_leaf_curl_virus_google_0077,train,Tomato,tomato yellow leaf curl virus,478,640,0.22899450836820084,CC-BY-NC,https://source.roboflow.com/bT3jpnrOKM56zEyMYySv/0w09KXPaVMPZcoFuWmPp/original.jpg
+tomato_yellow_leaf_curl_virus_google_0080,val,Tomato,tomato yellow leaf curl virus,480,640,0.2770540364583333,CC-BY-NC,https://cdn.mos.cms.futurecdn.net/gxZ3hCMBabGsrWNZ2RGqi9.jpg
+tomato_yellow_leaf_curl_virus_google_0095,train,Tomato,tomato yellow leaf curl virus,480,640,0.11874674479166666,CC-BY-NC,https://i.ytimg.com/vi/YNFh1WnPmkg/hqdefault.jpg
+tomato_yellow_leaf_curl_virus_google_0096,train,Tomato,tomato yellow leaf curl virus,480,640,0.0953515625,CC-BY-NC,https://agripick.com/wp-content/uploads/2019/03/38085478412_bc6877c21d_z-640x480.jpg
+tomato_yellow_leaf_curl_virus_google_0139,train,Tomato,tomato yellow leaf curl virus,427,640,0.38318940281030445,CC-BY-NC,https://agri.mynavi.jp/wp-content/uploads/2019/11/e5c7f1adcf67a6cdf328bf73f47e0440.jpg
+tomato_yellow_leaf_curl_virus_google_0147,train,Tomato,tomato yellow leaf curl virus,640,480,0.19090494791666668,CC-BY-NC,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwS7LEekVSuF_13hen7pmxPQuv9aPq_pMn3I9juriWripZZqKpHWmTDPp_RCalLyp6N2cVrHlwqyUMo47zFrlBc230ig-GFqparOyDO6It_TqWF93UlKbtAWLGt7ON4cgbomHsr6vCbJw/s1600/IMG_2687.JPG
+tomato_yellow_leaf_curl_virus_google_0172,train,Tomato,tomato yellow leaf curl virus,500,500,0.356956,CC-BY-NC,https://alchetron.com/cdn/tomato-yellow-leaf-curl-virus-9964fa49-cb2b-4826-9e93-ae9215c5f51-resize-750.jpg
+grape_leaf_spot_101,test,Grape,grape leaf spot,298,640,0.39327810402684565,CC-BY-NC,http://baijiahao.baidu.com/s?id=1829660297183582267&wfr=spider&for=pc
+grape_leaf_spot_11,test,Grape,grape leaf spot,499,600,0.4561790247160989,CC-BY-NC,http://www.guoyetong.com/forum.php?mod=viewthread&tid=7905&extra=page=15
+grape_leaf_spot_142,test,Grape,grape leaf spot,321,500,0.4097196261682243,CC-BY-NC,http://mt.sohu.com/a/499743819_120426226
+grape_leaf_spot_145,test,Grape,grape leaf spot,403,500,0.21763275434243176,CC-BY-NC,http://zhuanlan.zhihu.com/p/147568391?utm_id=0
+grape_leaf_spot_157,test,Grape,grape leaf spot,320,480,0.11733072916666666,CC-BY-NC,http://roll.sohu.com/a/726173902_451953
+grape_leaf_spot_168,test,Grape,grape leaf spot,468,640,0.6243222489316239,CC-BY-NC,http://www.cnyogan.com/index.php?c=article&id=192
+grape_leaf_spot_53,test,Grape,grape leaf spot,378,640,0.34949570105820105,CC-BY-NC,http://www.sohu.com/a/472758932_176956
+grape_leaf_spot_9,test,Grape,grape leaf spot,459,640,0.508912037037037,CC-BY-NC,http://www.163.com/dy/article/FKGGUEKV05324F1J.html
+grape_leaf_spot_google_0046,test,Grape,grape leaf spot,226,301,0.02922412018933937,CC-BY-NC,https://www.jimejinak.cz/wp-content/uploads/2022/07/padli_plisen.jpg
+grape_leaf_spot_google_0098,test,Grape,grape leaf spot,225,300,0.19770370370370371,CC-BY-NC,https://repeynikgarden.ru/wp-content/uploads/2021/ezhevika/166652_metody_lecheniia_gribkovykh_zabolevanii.webp
+grape_leaf_spot_google_0173,test,Grape,grape leaf spot,408,612,0.4598231449442522,CC-BY-NC,https://www.agardina.hu/i/media/Choroba%20listov%20hrozna.jpg
+grapevine_leafroll_disease_20,test,Grape,grapevine leafroll disease,280,320,0.6477120535714286,CC-BY-NC,http://www.sohu.com/a/342467915_99903558
+grapevine_leafroll_disease_google_0001,test,Grape,grapevine leafroll disease,338,450,0.9812163050624589,CC-BY-NC,https://teara.govt.nz/sites/default/files/p18322pc.jpg
+grapevine_leafroll_disease_google_0030,test,Grape,grapevine leafroll disease,267,223,0.28776809257486435,CC-BY-NC,http://forum.vine.com.ua/images/my/virus/virus_leafrolm.jpg
+grapevine_leafroll_disease_google_0050,test,Grape,grapevine leafroll disease,480,640,0.670107421875,CC-BY-NC,https://thegrapevinemagazine.net/wp-content/uploads/2022/09/red-vineyard-DSCN2161-1024x768.jpg
+grapevine_leafroll_disease_google_0181,test,Grape,grapevine leafroll disease,480,640,0.517724609375,CC-BY-NC,https://www.sicilianicreativiincucina.it/wp-content/uploads/2015/01/Immagine-006.jpg
+potato_early_blight_59,test,Potato,potato early blight,481,640,0.06067112785862786,CC-BY-NC,http://baijiahao.baidu.com/s?id=1839026786394060013&wfr=spider&for=pc
+potato_early_blight_6,test,Potato,potato early blight,452,640,0.26419040376106195,CC-BY-NC,http://www.sohu.com/a/271940867_278063
+potato_early_blight_google_0004,test,Potato,potato early blight,431,640,0.03812354988399072,CC-BY-NC,https://www.slideshare.net/slideshow/idm-in-potatopdf/258837884
+potato_early_blight_google_0018,test,Potato,potato early blight,461,350,0.3301952277657267,CC-BY-NC,https://static.catalog.farmis.lt/problems/2/23/235/2350d878-2897-487e-8319-340fe710b72d.jpg
+potato_early_blight_google_0021,test,Potato,potato early blight,383,575,0.03392439550459757,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1006036552871060
+potato_early_blight_google_0063,test,Potato,potato early blight,427,640,0.13184279859484777,CC-BY-NC,https://shahregiah.com/blog/static/%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C%20%D9%84%DA%A9%D9%87%20%D9%85%D9%88%D8%AC%DB%8C%20%D8%B3%DB%8C%D8%A8%20%D8%B2%D9%85%DB%8C%D9%86%DB%8C%201.jpg
+potato_early_blight_google_0077,test,Potato,potato early blight,640,480,0.028046875,CC-BY-NC,https://preview.redd.it/potato-blight-v0-529f3r9928db1.jpg?width=1080&crop=smart&auto=webp&s=ab22b555b41c4b16c33da504698d723fa78057c3
+potato_early_blight_google_0095,test,Potato,potato early blight,375,500,0.095984,CC-BY-NC,https://www.farminguk.com/images/News/20643_1.jpg
+potato_early_blight_google_0147,test,Potato,potato early blight,384,384,0.038994683159722224,CC-BY-NC,https://bugwoodcloud.org/images/1536x1024/1233052.jpg
+potato_late_blight_11,test,Potato,potato late blight,640,480,0.066416015625,CC-BY-NC,http://baike.baidu.com/item/%E9%A9%AC%E9%93%83%E8%96%AF%E6%99%9A%E7%96%AB/9929483
+potato_late_blight_36,test,Potato,potato late blight,114,211,0.5199966741498295,CC-BY-NC,http://baijiahao.baidu.com/s?id=1838126003259691814&wfr=spider&for=pc
+potato_late_blight_43,test,Potato,potato late blight,340,500,0.09183529411764706,CC-BY-NC,http://baijiahao.baidu.com/s?id=1775428891637392826&wfr=spider&for=pc
+potato_late_blight_6,test,Potato,potato late blight,480,640,0.036419270833333336,CC-BY-NC,http://www.sohu.com/a/402332844_509227?_f=index_pagefocus_5&_trans_=000014_bdss_dkmwzacjp3p:cp=
+potato_late_blight_86,test,Potato,potato late blight,331,500,0.13660422960725074,CC-BY-NC,http://www.sohu.com/a/324009189_733533
+potato_late_blight_95,test,Potato,potato late blight,323,500,0.05817956656346749,CC-BY-NC,http://www.360doc.com/content/21/0413/10/74732315_972076274.shtml
+potato_late_blight_96,test,Potato,potato late blight,600,400,0.026054166666666666,CC-BY-NC,http://baijiahao.baidu.com/s?id=1844086081709987872&wfr=spider&for=pc
+potato_late_blight_google_0032,test,Potato,potato late blight,233,350,0.012838749233599019,CC-BY-NC,https://www.agriculture.gov.au/sites/default/files/images/factsheet-potato-late-blight2.png
+potato_late_blight_google_0048,test,Potato,potato late blight,438,640,0.16401612442922375,CC-BY-NC,https://doraagri.com/wp-content/uploads/2021/09/potato-late-blight.jpg
+potato_late_blight_google_0053,test,Potato,potato late blight,299,640,0.0674435618729097,CC-BY-NC,https://basiccropcare.com/wp-content/uploads/2023/05/images-5-300x300.jpg
+potato_late_blight_google_0082,test,Potato,potato late blight,427,640,0.02219701405152225,CC-BY-NC,https://img.freepik.com/foto-premium/peronospora-delle-patate-malattia-della-patata-problema-dei-parassiti-concetto-di-coltivazione-delle-patate_561246-1124.jpg
+potato_late_blight_google_0084,test,Potato,potato late blight,480,640,0.08909505208333333,CC-BY-NC,http://www.asiablight.org/wp-content/uploads/2019/04/f-s-f-f-%C2%AF%C2%A6%C3%AD-%C2%B2%C2%B5-1024x768.jpg
+potato_late_blight_google_0100,test,Potato,potato late blight,427,640,0.044664812646370025,CC-BY-NC,https://www.corteva.ca/content/dam/dpagco/corteva/na/ca/en/images/crops/IMG-blight-symptoms-tanos-1-article-NA_CA_EN_V1.png
+potato_late_blight_google_0102,test,Potato,potato late blight,424,640,0.03189489976415094,CC-BY-NC,https://www.bspp.org.uk/wp-content/uploads/2023/03/Phytophthora-europe-infestans-isolate-Britt-Puidet-scaled.jpg
+potato_late_blight_google_0107,test,Potato,potato late blight,427,640,0.0751646662763466,CC-BY-NC,https://sklepfarmera.pl/media/wysiwyg/zaraza-ziemiaka-na-ziemniaku.jpg
+potato_late_blight_google_0205,test,Potato,potato late blight,480,640,0.05644205729166667,CC-BY-NC,https://dl.acm.org/cms/attachment/html/10.1145/3647649.3647674/assets/html/images/image1.jpeg
+potato_late_blight_google_0225,test,Potato,potato late blight,360,640,0.02844184027777778,CC-BY-NC,https://source.roboflow.com/pq2M6ycwmNdSE7jLU3R9kVhMHS02/06tAoi2Clyegz3COWcIh/original.jpg
+potato_late_blight_google_0234,test,Potato,potato late blight,426,640,0.03718456572769953,CC-BY-NC,https://create.vista.com/photos/phytophthora/
+tomato_bacterial_leaf_spot_120,test,Tomato,tomato bacterial leaf spot,640,640,0.0290869140625,CC-BY-NC,http://www.meipian.cn/122qe4ie
+tomato_bacterial_leaf_spot_14,test,Tomato,tomato bacterial leaf spot,640,485,0.09916237113402061,CC-BY-NC,http://www.sohu.com/a/210491562_99941619
+tomato_bacterial_leaf_spot_2,test,Tomato,tomato bacterial leaf spot,378,500,0.32492063492063494,CC-BY-NC,http://baike.baidu.com/item/%E7%95%AA%E8%8C%84%E7%BB%86%E8%8F%8C%E6%80%A7%E6%96%91%E7%96%B9%E7%97%85/2224979
+tomato_bacterial_leaf_spot_200,test,Tomato,tomato bacterial leaf spot,300,400,0.398325,CC-BY-NC,http://www.zsbeike.com/tp/7412239.html
+tomato_bacterial_leaf_spot_31,test,Tomato,tomato bacterial leaf spot,425,607,0.0365771877119876,CC-BY-NC,http://www.360doc.com/content/22/0716/16/65431518_1040089634.shtml
+tomato_bacterial_leaf_spot_70,test,Tomato,tomato bacterial leaf spot,400,600,0.0322125,CC-BY-NC,http://baijiahao.baidu.com/s?id=1827160856287798421&wfr=spider&for=pc
+tomato_bacterial_leaf_spot_71,test,Tomato,tomato bacterial leaf spot,324,500,0.06554938271604938,CC-BY-NC,http://mt.sohu.com/20180502/n536462328.shtml
+tomato_bacterial_leaf_spot_78,test,Tomato,tomato bacterial leaf spot,480,640,0.044970703125,CC-BY-NC,http://www.360doc.com/content/18/1214/20/44197863_801840047.shtml
+tomato_bacterial_leaf_spot_9,test,Tomato,tomato bacterial leaf spot,640,360,0.1605078125,CC-BY-NC,http://ynykld.com/view/cnIndex/3/49/view/366.html
+tomato_bacterial_leaf_spot_google_0014,test,Tomato,tomato bacterial leaf spot,450,600,0.08861481481481481,CC-BY-NC,https://content.ces.ncsu.edu/media/images/4_ZN8tzDY.jpeg
+tomato_bacterial_leaf_spot_google_0020,test,Tomato,tomato bacterial leaf spot,480,640,0.255458984375,CC-BY-NC,https://blogs.cornell.edu/livegpath/files/2019/06/bacterial-speck-tomato1x2400.jpg
+tomato_bacterial_leaf_spot_google_0087,test,Tomato,tomato bacterial leaf spot,427,640,0.2840237119437939,CC-BY-NC,https://www.yates.com.au/media/rfjiluo3/diseases-septoria-leaf-spot.png?rmode=crop&ranchor=center&width=345&height=230&format=webp&quality=60
+tomato_bacterial_leaf_spot_google_0103,test,Tomato,tomato bacterial leaf spot,248,333,0.6292502179598953,CC-BY-NC,https://www.researchgate.net/figure/Symptoms-of-bacterial-leaf-spot-disease-from-which-bacteria-were-consistently-isolated_fig2_257678565
+tomato_bacterial_leaf_spot_google_0163,test,Tomato,tomato bacterial leaf spot,526,640,0.22306024239543726,CC-BY-NC,https://fermilon.ru/wp-content/uploads/2022/12/6-5.png
+tomato_bacterial_leaf_spot_google_0195,test,Tomato,tomato bacterial leaf spot,480,640,0.7514290364583334,CC-BY-NC,https://i1.wp.com/gryadki.com/wp-content/uploads/2016/08/CHernaya-bakterialnaya-pyatnistost-na-listyah.jpg
+tomato_bacterial_leaf_spot_google_0319,test,Tomato,tomato bacterial leaf spot,320,640,0.6042333984375,CC-BY-NC,https://beyondpesticides.org/dailynewsblog/wp-content/uploads/2022/11/septoria-brown-spot-e1669059143234.jpg
+tomato_bacterial_leaf_spot_google_0405,test,Tomato,tomato bacterial leaf spot,480,640,0.03177083333333333,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/10.1079/pwkb.20177801260/asset/44cf8f68-0e6d-4ce5-b5de-68c6d415abe1/assets/graphic/bacterial-speck-of-tomatoes-kenya-3.jpg
+tomato_early_blight_10,test,Tomato,tomato early blight,334,640,0.05552020958083832,CC-BY-NC,http://mt.sohu.com/a/562027183_100084295
+tomato_early_blight_118,test,Tomato,tomato early blight,335,637,0.2514726211954357,CC-BY-NC,http://www.sohu.com/a/191852801_279663
+tomato_early_blight_136,test,Tomato,tomato early blight,450,640,0.03840277777777778,CC-BY-NC,http://baijiahao.baidu.com/s?id=1773992883172827156&wfr=spider&for=pc
+tomato_early_blight_14,test,Tomato,tomato early blight,480,640,0.03303385416666667,CC-BY-NC,http://baijiahao.baidu.com/s?id=1733230112892734896&wfr=spider&for=pc
+tomato_early_blight_155,test,Tomato,tomato early blight,380,600,0.12953070175438597,CC-BY-NC,https://www.sohu.com/a/270650816_100076790
+tomato_early_blight_159,test,Tomato,tomato early blight,449,600,0.08616184112843356,CC-BY-NC,http://www.sohu.com/a/274517876_761821
+tomato_early_blight_160,test,Tomato,tomato early blight,500,625,0.312688,CC-BY-NC,http://www.sohu.com/a/193567457_761858
+tomato_early_blight_172,test,Tomato,tomato early blight,310,640,0.10226310483870968,CC-BY-NC,http://society.sohu.com/a/592060443_120064990
+tomato_early_blight_173,test,Tomato,tomato early blight,398,640,0.07545147613065327,CC-BY-NC,http://www.xnz360.com/209-163956-1.html
+tomato_early_blight_191,test,Tomato,tomato early blight,297,497,0.047659695547019494,CC-BY-NC,http://www.sohu.com/a/256026990_99942979
+tomato_early_blight_202,test,Tomato,tomato early blight,410,620,0.17509441384736427,CC-BY-NC,http://m.so.com/jump?u=https%3A%2F%2Fbaijiahao.baidu.com%2Fs%3Fid%3D1597873549538211691&m=f942b1&from=m.so.com
+tomato_early_blight_321,test,Tomato,tomato early blight,300,400,0.011308333333333333,CC-BY-NC,http://www.sohu.com/a/759059744_121119259
+tomato_early_blight_4,test,Tomato,tomato early blight,364,500,0.06103296703296703,CC-BY-NC,http://baijiahao.baidu.com/s?id=1628123552392887658&wfr=spider&for=pc
+tomato_early_blight_62,test,Tomato,tomato early blight,353,492,0.1510513830350768,CC-BY-NC,http://www.zs-chem.cn/zbfaxq/1053007656990216192.html
+tomato_early_blight_671,test,Tomato,tomato early blight,187,243,0.10162628463282058,CC-BY-NC,http://www.360doc.cn/article/33797491_620306486.html
+tomato_early_blight_96,test,Tomato,tomato early blight,640,480,0.07815104166666667,CC-BY-NC,http://dy.163.com/article/GR3D65JK0511BUCR.html
+tomato_early_blight_google_0000,test,Tomato,tomato early blight,450,600,0.07414814814814814,CC-BY-NC,https://www.researchgate.net/figure/BacterialBlight-on-leaf_fig1_379095607
+tomato_early_blight_google_0041,test,Tomato,tomato early blight,427,640,0.12634660421545668,CC-BY-NC,https://www.nature-and-garden.com/wp-content/uploads/sites/4/2022/06/tomato-early-blight-alternaria.jpg
+tomato_early_blight_google_0056,test,Tomato,tomato early blight,450,600,0.04395555555555555,CC-BY-NC,https://i0.wp.com/durhammastergardeners.com/wp-content/uploads/2022/05/picture1-1.jpg
+tomato_early_blight_google_0059,test,Tomato,tomato early blight,640,480,0.21972005208333334,CC-BY-NC,https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=122173230290448897
+tomato_early_blight_google_0163,test,Tomato,tomato early blight,226,301,0.05908035163025902,CC-BY-NC,https://www.jimejinak.cz/wp-content/uploads/2022/07/padli_plisen.jpg
+tomato_early_blight_google_0177,test,Tomato,tomato early blight,440,640,0.12828125,CC-BY-NC,https://www.pennlive.com/resizer/awuRLQ-UVwCw1ipduoY40nOkwmg=/arc-anglerfish-arc2-prod-advancelocal/public/3JPLP4O2QNAVDER2M7SHUAK774.jpg
+tomato_early_blight_google_0188,test,Tomato,tomato early blight,640,416,0.10674579326923077,CC-BY-NC,https://www.blueridgenow.com/gcdn/authoring/2017/08/10/NHTN/ghows-NC-55e08aa9-5de3-594e-e053-0100007f5561-0c498562.jpeg?width=1200&disable=upscale&format=pjpg&auto=webp
+tomato_early_blight_google_0198,test,Tomato,tomato early blight,356,640,0.17976650280898876,CC-BY-NC,https://barsavasepehr.com/blog/wp-content/uploads/2025/07/Mistakes-in-fertilization56.jpg
+tomato_early_blight_google_0209,test,Tomato,tomato early blight,411,600,0.029878345498783456,CC-BY-NC,https://static01.nyt.com/images/2021/07/12/realestate/14garden4/oakImage-1626123556458-articleLarge.jpg?quality=75&auto=webp&disable=upscale
+tomato_early_blight_google_0247,test,Tomato,tomato early blight,427,640,0.10951771077283372,CC-BY-NC,https://static.themarthablog.com/2009/08/Rotten-Tomato-Blog-_O7J9958.JPG
+tomato_early_blight_google_0249,test,Tomato,tomato early blight,400,600,0.011733333333333333,CC-BY-NC,https://www.agroxxi.ru/images/alternarioz-tomatov(1).jpg
+tomato_early_blight_google_0267,test,Tomato,tomato early blight,640,631,0.1277659469096672,CC-BY-NC,https://apps.lucidcentral.org/ppp_v9/images/entities/tomato_early_blight_211/asolani_jkami.jpg
+tomato_early_blight_google_0273,test,Tomato,tomato early blight,225,300,0.13407407407407407,CC-BY-NC,https://giantveggiegardener.com/wp-content/uploads/2011/03/earlyblight.jpg?w=584
+tomato_early_blight_google_0291,test,Tomato,tomato early blight,193,275,0.13024964672633066,CC-BY-NC,https://sadovod.expert/wp-content/uploads/2019/07/bolezn_tomatov_2_11101025-400x267.jpg
+tomato_early_blight_google_0319,test,Tomato,tomato early blight,200,300,0.02925,CC-BY-NC,https://giah-pezeshki.ir/wp-content/uploads/2020/03/early-blight-2.jpg
+tomato_early_blight_google_0326,test,Tomato,tomato early blight,427,640,0.19945843091334894,CC-BY-NC,https://static.wikia.nocookie.net/gardener/images/4/46/Tomato_Early_Blight_Leaf.jpg/revision/latest/smart/width/386/height/259?cb=20100730215041
+tomato_early_blight_google_0355,test,Tomato,tomato early blight,320,640,0.1557470703125,CC-BY-NC,https://www.fruitionseeds.com/wp-content/uploads/gmha4obi.bmp
+tomato_early_blight_google_0427,test,Tomato,tomato early blight,426,640,0.7924515845070422,CC-BY-NC,https://gardenerspath.com/wp-content/uploads/2020/05/Early-Blight-Close-Up.jpg
+tomato_late_blight_10,test,Tomato,tomato late blight,640,480,0.016982421875,CC-BY-NC,http://www.meipian.cn/1kgq6ge5
+tomato_late_blight_182,test,Tomato,tomato late blight,640,640,0.060859375,CC-BY-NC,http://www.sohu.com/a/349516071_120043423
+tomato_late_blight_185,test,Tomato,tomato late blight,314,187,0.07513879900541572,CC-BY-NC,http://m.sohu.com/a/278030985_100112817
+tomato_late_blight_199,test,Tomato,tomato late blight,375,500,0.065824,CC-BY-NC,http://baijiahao.baidu.com/s?id=1584584406104153435&wfr=spider&for=pc
+tomato_late_blight_204,test,Tomato,tomato late blight,480,640,0.07313802083333333,CC-BY-NC,http://baijiahao.baidu.com/s?id=1821359801238895822&wfr=spider&for=pc
+tomato_late_blight_205,test,Tomato,tomato late blight,256,390,0.07553084935897436,CC-BY-NC,http://baijiahao.baidu.com/s?id=1669014058277961608&wfr=spider&for=pc
+tomato_late_blight_207,test,Tomato,tomato late blight,398,640,0.11690876256281407,CC-BY-NC,http://www.360doc.com/content/18/0404/19/52096809_742879535.shtml
+tomato_late_blight_209,test,Tomato,tomato late blight,372,504,0.20560249189281446,CC-BY-NC,http://www.molsjj.com/binghai/169.htm
+tomato_late_blight_233,test,Tomato,tomato late blight,380,600,0.38375877192982455,CC-BY-NC,http://m.my478.com/html/20201117/293358.html
+tomato_late_blight_61,test,Tomato,tomato late blight,423,501,0.40720922221750355,CC-BY-NC,http://www.sohu.com/a/295528596_120051687
+tomato_late_blight_99,test,Tomato,tomato late blight,640,480,0.06897786458333334,CC-BY-NC,http://www.meipian.cn/ev6ca92?um_tc=8174ae2b7910224c8bfa13c4b315dabe
+tomato_late_blight_google_0045,test,Tomato,tomato late blight,480,640,0.173017578125,CC-BY-NC,https://agro-sales.ru/images/wiki/orig/d6dc369855f8b6849f5cac39b3df5db9.webp
+tomato_late_blight_google_0067,test,Tomato,tomato late blight,427,640,0.1626610070257611,CC-BY-NC,https://kentuckypestnews.wordpress.com/2019/07/23/late-blight-in-tomato/
+tomato_late_blight_google_0080,test,Tomato,tomato late blight,427,640,0.19855459601873537,CC-BY-NC,https://cdn2.botanichka.ru/wp-content/uploads/2023/01/phytophthora-tomat.jpg
+tomato_late_blight_google_0084,test,Tomato,tomato late blight,427,640,0.11401858899297423,CC-BY-NC,https://plantura.garden/uk/wp-content/uploads/sites/2/2022/09/tomato-late-blight-fruit-1024x683.jpg?x54327
+tomato_late_blight_google_0118,test,Tomato,tomato late blight,640,480,0.033531901041666666,CC-BY-NC,https://www.123rf.com/photo_67178652_tomato-late-blight-disease.html
+tomato_late_blight_google_0137,test,Tomato,tomato late blight,226,524,0.16848780652570425,CC-BY-NC,https://www.wunc.org/health/2013-08-13/could-n-c-tomatoes-provide-the-key-to-stopping-salmonella
+tomato_late_blight_google_0217,test,Tomato,tomato late blight,426,640,0.07740243544600939,CC-BY-NC,https://www.mkds.lt/image/catalog/Ligos/pomidoru%20maras%202.jpg
+tomato_late_blight_google_0221,test,Tomato,tomato late blight,640,640,0.0601513671875,CC-BY-NC,https://intergarden.mx/wp-content/uploads/2020/12/fungal2.jpg
+tomato_leaf_mold_10,test,Tomato,tomato leaf mold,434,592,0.15085549258936357,CC-BY-NC,http://dedemu.cn/article/263.html
+tomato_leaf_mold_148,test,Tomato,tomato leaf mold,414,640,0.1822765700483092,CC-BY-NC,http://www.molsjj.com/binghai/114.htm
+tomato_leaf_mold_150,test,Tomato,tomato leaf mold,443,598,0.09487984779966328,CC-BY-NC,http://www.sohu.com/a/259083087_783899
+tomato_leaf_mold_151,test,Tomato,tomato leaf mold,410,620,0.12430763178599528,CC-BY-NC,http://m.sohu.com/a/259426503_656462/?pvid=000115_3w_a
+tomato_leaf_mold_163,test,Tomato,tomato leaf mold,225,382,0.08048865619546247,CC-BY-NC,http://www.360doc.cn/article/10240337_957130249.html
+tomato_leaf_mold_182,test,Tomato,tomato leaf mold,434,640,0.451832517281106,CC-BY-NC,http://www.163.com/dy/article/FMVATUNE05324F1J.html
+tomato_leaf_mold_202,test,Tomato,tomato leaf mold,427,640,0.28044496487119436,CC-BY-NC,http://baijiahao.baidu.com/s?id=1824719996029779764&wfr=spider&for=pc
+tomato_leaf_mold_203,test,Tomato,tomato leaf mold,575,500,0.45942608695652176,CC-BY-NC,http://tongliao.fanqie.ejinqiao.com/Shop/12-260196.htm
+tomato_leaf_mold_235,test,Tomato,tomato leaf mold,640,467,0.03525829764453962,CC-BY-NC,http://www.ganzhou.gov.cn/zfxxgk/c101017/202105/9cef1c173865491f8832dd0e599b1e09.shtml
+tomato_leaf_mold_25,test,Tomato,tomato leaf mold,495,640,0.19042297979797979,CC-BY-NC,http://www.sohu.com/a/318480487_120064990
+tomato_leaf_mold_259,test,Tomato,tomato leaf mold,345,620,0.10270687237026647,CC-BY-NC,http://baijiahao.baidu.com/s?id=1765294468247665139&wfr=spider&for=pc
+tomato_leaf_mold_265,test,Tomato,tomato leaf mold,331,573,0.20503208322129252,CC-BY-NC,http://m.sohu.com/a/447441251_121002257
+tomato_leaf_mold_277,test,Tomato,tomato leaf mold,315,490,0.05073534175574992,CC-BY-NC,http://www.360doc.com/content/15/1123/14/21199846_515237496.shtml
+tomato_leaf_mold_31,test,Tomato,tomato leaf mold,479,640,0.0695035229645094,CC-BY-NC,http://baijiahao.baidu.com/s?id=1676510301657897071&wfr=spider&for=pc
+tomato_leaf_mold_59,test,Tomato,tomato leaf mold,480,640,0.179873046875,CC-BY-NC,https://static.catalog.farmis.lt/problems/3/3f/3f2/3f256828-1145-4c0e-ba73-ec2467d3b6b5.jpg
+tomato_leaf_mold_google_0002,test,Tomato,tomato leaf mold,336,640,0.1557896205357143,CC-BY-NC,https://drecampbell.com/wp-content/uploads/2020/04/leaf-mold-1.jpg
+tomato_leaf_mold_google_0024,test,Tomato,tomato leaf mold,427,640,0.26804010538641687,CC-BY-NC,https://plantwiseplusknowledgebank.org/cms/10.1079/pwkb.species.24580/asset/985a038d-1873-456c-be56-35dc2aa743f9/assets/graphic/24580_03.jpg
+tomato_leaf_mold_google_0051,test,Tomato,tomato leaf mold,480,640,0.11110677083333333,CC-BY-NC,https://builderhub.techinfus.com/images/article/thumb/718-0/2020/11/bolezni-i-vrediteli-tomatov-v-otkrytom-grunte.jpeg
+tomato_mosaic_virus_143,test,Tomato,tomato mosaic virus,542,528,0.0714630157665213,CC-BY-NC,http://baike.baidu.com/item/%E7%95%AA%E8%8C%84%E9%BB%84%E5%8C%96%E6%9B%B2%E5%8F%B6%E7%97%85%E6%AF%92%E7%97%85/2674565
+tomato_mosaic_virus_15,test,Tomato,tomato mosaic virus,640,480,0.5381119791666666,CC-BY-NC,http://zhidao.baidu.com/question/2208000010960171268.html
+tomato_mosaic_virus_16,test,Tomato,tomato mosaic virus,426,640,0.20466916079812206,CC-BY-NC,http://k.sina.com.cn/article_6383642084_17c7ea5e4001006byt.html
+tomato_mosaic_virus_194,test,Tomato,tomato mosaic virus,183,268,0.22206590000815593,CC-BY-NC,http://baike.baidu.com/view/1476619.htm
+tomato_mosaic_virus_25,test,Tomato,tomato mosaic virus,530,640,0.1645931603773585,CC-BY-NC,http://www.ke82.com/view/605s276788u0.html
+tomato_mosaic_virus_33,test,Tomato,tomato mosaic virus,480,640,0.14349609375,CC-BY-NC,http://p.51vv.com/vp/7hrmuf41
+tomato_mosaic_virus_55,test,Tomato,tomato mosaic virus,552,640,0.4835541213768116,CC-BY-NC,http://www.360doc.com/content/21/0302/07/52796053_964680962.shtml
+tomato_mosaic_virus_google_0049,test,Tomato,tomato mosaic virus,300,400,0.6081083333333334,CC-BY-NC,https://www.reddit.com/r/HotPeppers/comments/142w0qq/kratky_habanero_plants_are_losing_leaves_whats/
+tomato_mosaic_virus_google_0140,test,Tomato,tomato mosaic virus,149,200,0.13248322147651007,CC-BY-NC,https://content.peat-cloud.com/w200/tobacco-mosaic-virus-tomato-1580133887.jpg
+tomato_septoria_leaf_spot_10,test,Tomato,tomato septoria leaf spot,310,500,0.04153548387096774,CC-BY-NC,http://m.my478.com/html/20201029/282956.html
+tomato_septoria_leaf_spot_18,test,Tomato,tomato septoria leaf spot,640,480,0.0191796875,CC-BY-NC,http://zhidao.baidu.com/question/1546063861370851907.html
+tomato_septoria_leaf_spot_20,test,Tomato,tomato septoria leaf spot,380,600,0.04692105263157895,CC-BY-NC,http://www.my478.com/question/20210405/91304.html
+tomato_septoria_leaf_spot_243,test,Tomato,tomato septoria leaf spot,413,602,0.0412949570841344,CC-BY-NC,http://www.sohu.com/a/256026990_99942979
+tomato_septoria_leaf_spot_61,test,Tomato,tomato septoria leaf spot,386,640,0.20977574481865285,CC-BY-NC,http://k.sina.com.cn/article_7454506220_1bc52bcec00100ujml.html
+tomato_septoria_leaf_spot_63,test,Tomato,tomato septoria leaf spot,415,553,0.3629272968909998,CC-BY-NC,http://www.lysnks.org/html/?2200.html
+tomato_septoria_leaf_spot_80,test,Tomato,tomato septoria leaf spot,380,600,0.7004824561403509,CC-BY-NC,http://www.my478.com/question/20210328/77960.html
+tomato_septoria_leaf_spot_google_0021,test,Tomato,tomato septoria leaf spot,332,590,0.11023075352256484,CC-BY-NC,https://d3qz1qhhp9wxfa.cloudfront.net/growingproduce/wp-content/uploads/2016/02/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg
+tomato_septoria_leaf_spot_google_0022,test,Tomato,tomato septoria leaf spot,360,640,0.21525173611111112,CC-BY-NC,https://www.daytondailynews.com/resizer/v2/4IVUEHYF6VBILHIMAHYWWY2C2U.JPG?auth=1f9d6ff62e0f1472c93bd9cb9e78a442d30de977e24da666774895962ea0e974&width=1200&height=630&smart=true
+tomato_septoria_leaf_spot_google_0023,test,Tomato,tomato septoria leaf spot,255,285,0.13272789817681457,CC-BY-NC,https://i0.wp.com/stutzmans.com/wp-content/uploads/2014/07/figure-1.gif
+tomato_septoria_leaf_spot_google_0027,test,Tomato,tomato septoria leaf spot,266,400,0.607171052631579,CC-BY-NC,https://content.peat-cloud.com/thumbnails/septoria-leaf-spot-tomato-2.jpg
+tomato_septoria_leaf_spot_google_0033,test,Tomato,tomato septoria leaf spot,450,600,0.391662962962963,CC-BY-NC,https://content.ces.ncsu.edu/media/images/IMG_1753.jpeg
+tomato_septoria_leaf_spot_google_0045,test,Tomato,tomato septoria leaf spot,360,640,0.3660199652777778,CC-BY-NC,https://www.epicgardening.com/wp-content/uploads/2023/07/septoria-leaf-spot-tomatoes-1200x667.jpeg
+tomato_septoria_leaf_spot_google_0051,test,Tomato,tomato septoria leaf spot,421,640,0.07379008313539193,CC-BY-NC,https://joegardener.com/wp-content/uploads/2019/07/Meg-McGrath-Septoria-Leaf-Spot-Tendrils-Visible_7-18-16_3323-708x466.jpg
+tomato_septoria_leaf_spot_google_0061,test,Tomato,tomato septoria leaf spot,430,640,0.27814316860465116,CC-BY-NC,https://www.manejebem.com.br/uploads/galerias/29/1492129675.jpg
+tomato_septoria_leaf_spot_google_0070,test,Tomato,tomato septoria leaf spot,500,375,0.331232,CC-BY-NC,https://th-test-11.slatic.net/p/8d1fa79a3611a89df7774a8e77c025f1.jpg
+tomato_septoria_leaf_spot_google_0081,test,Tomato,tomato septoria leaf spot,440,640,0.4240696022727273,CC-BY-NC,https://www.pennlive.com/resizer/awuRLQ-UVwCw1ipduoY40nOkwmg=/arc-anglerfish-arc2-prod-advancelocal/public/3JPLP4O2QNAVDER2M7SHUAK774.jpg
+tomato_septoria_leaf_spot_google_0128,test,Tomato,tomato septoria leaf spot,225,300,0.28025185185185186,CC-BY-NC,https://source.roboflow.com/Ly2DeBzbwsemGd2ReHk4BFxy8683/0DzXplhIGpRP7SbYEldE/thumb.jpg
+tomato_septoria_leaf_spot_google_0205,test,Tomato,tomato septoria leaf spot,265,600,0.20146540880503144,CC-BY-NC,https://www.edenkert.hu//upload/2/article/4096/korai-ragyasodas.jpg
+tomato_septoria_leaf_spot_google_0208,test,Tomato,tomato septoria leaf spot,320,480,0.20568359375,CC-BY-NC,https://cdn.shopify.com/s/files/1/2492/6212/files/tomato-septoria-leaf-spot.webp_PSU_480x480.webp?v=1690665174
+tomato_yellow_leaf_curl_virus_15,test,Tomato,tomato yellow leaf curl virus,370,551,0.27674007946240253,CC-BY-NC,http://www.360doc.com/content/20/0527/11/62103052_914815117.shtml
+tomato_yellow_leaf_curl_virus_17,test,Tomato,tomato yellow leaf curl virus,480,640,0.1683984375,CC-BY-NC,http://www.ixigua.com/6356103955462848770
+tomato_yellow_leaf_curl_virus_18,test,Tomato,tomato yellow leaf curl virus,375,500,0.24482666666666666,CC-BY-NC,http://baijiahao.baidu.com/s?id=1677589392455012042&wfr=spider&for=pc
+tomato_yellow_leaf_curl_virus_227,test,Tomato,tomato yellow leaf curl virus,340,512,0.30074678308823527,CC-BY-NC,http://www.360doc.com/content/12/0121/07/65431518_1040089739.shtml
+tomato_yellow_leaf_curl_virus_4,test,Tomato,tomato yellow leaf curl virus,480,640,0.2526139322916667,CC-BY-NC,http://baijiahao.baidu.com/s?id=1807157697057406721&wfr=spider&for=pc
+tomato_yellow_leaf_curl_virus_40,test,Tomato,tomato yellow leaf curl virus,542,528,0.11337428715196243,CC-BY-NC,http://baike.baidu.com/item/%E7%95%AA%E8%8C%84%E9%BB%84%E5%8C%96%E6%9B%B2%E5%8F%B6%E7%97%85%E6%AF%92%E7%97%85/2674565
+tomato_yellow_leaf_curl_virus_44,test,Tomato,tomato yellow leaf curl virus,375,501,0.2018735861610113,CC-BY-NC,http://www.360doc.com/content/19/0308/15/60776826_820099501.shtml
+tomato_yellow_leaf_curl_virus_62,test,Tomato,tomato yellow leaf curl virus,426,640,0.29331352699530516,CC-BY-NC,http://www.360doc.cn/article/52796053_757118475.html
+tomato_yellow_leaf_curl_virus_99,test,Tomato,tomato yellow leaf curl virus,380,600,0.1524561403508772,CC-BY-NC,http://www.my478.com/question/20210119/15168.html
+tomato_yellow_leaf_curl_virus_google_0010,test,Tomato,tomato yellow leaf curl virus,427,640,0.17127488290398127,CC-BY-NC,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQDSS3zs-S1ESj_gcuZafTp4Hud861-L-qpaHEndZYRqobtugSL28PlxvjGWgJq7UGpUMJBbWCzDG6mq12kTglo5FyG_uiHi0I23BYODDwAUg6Y60B8XdHS6CHUnobnQ9aiLcZZSSiz3c/s1600/tomato.jpg
+tomato_yellow_leaf_curl_virus_google_0021,test,Tomato,tomato yellow leaf curl virus,207,444,0.14464464464464463,CC-BY-NC,https://ars.els-cdn.com/content/image/3-s2.0-B9780123744104006506-gr3.jpg
+tomato_yellow_leaf_curl_virus_google_0032,test,Tomato,tomato yellow leaf curl virus,353,500,0.046985835694050994,CC-BY-NC,https://img.yumpu.com/20789887/1/500x640/tomato-yellow-leaf-curl-virus-pdf-78kb.jpg
+tomato_yellow_leaf_curl_virus_google_0037,test,Tomato,tomato yellow leaf curl virus,416,640,0.36880634014423075,CC-BY-NC,https://static.wikia.nocookie.net/gardener/images/7/7f/Tomato_Tomato_Yellow_Leaf_Curl_Virus.jpg/revision/latest/scale-to-width-down/250?cb=20100719124603
+tomato_yellow_leaf_curl_virus_google_0061,test,Tomato,tomato yellow leaf curl virus,429,640,0.11359629953379953,CC-BY-NC,https://agrostory.com/upload/medialibrary/766/7665da5c7e93c5accfe98386c415d99b.jpg
+tomato_yellow_leaf_curl_virus_google_0146,test,Tomato,tomato yellow leaf curl virus,640,452,0.0057245575221238935,CC-BY-NC,https://m.media-amazon.com/images/I/71LR7G3WF7L.jpg
+tomato_yellow_leaf_curl_virus_google_0162,test,Tomato,tomato yellow leaf curl virus,480,640,0.287119140625,CC-BY-NC,https://i.ytimg.com/vi/twM7QqEZ-2Q/hqdefault.jpg
