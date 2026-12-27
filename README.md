@@ -18,7 +18,7 @@ Hệ thống nhận một ảnh lá cây, **phân đoạn vết bệnh** bằng 
 
 | Yêu cầu | Vị trí |
 |---|---|
-| 1. Báo cáo tiểu luận | `bao_cao/BaoCao_TieuLuan_XLA.docx` (và bản `.pdf`); slide thuyết trình `bao_cao/Slide_ThuyetTrinh.pdf` |
+| 1. Báo cáo tiểu luận | `bao_cao/BaoCao_TieuLuan_XLA.docx` (và bản `.pdf`) |
 | 2. Mã nguồn + hướng dẫn cài đặt, thực thi | `src/`, `scripts/`, `app.py`, `notebooks/`, `tests/`; hướng dẫn ở các mục bên dưới |
 | 3. Bộ dữ liệu thực nghiệm | `data/processed/` (914 ảnh + mask nhãn thật); nguồn và cách sử dụng: `data/README.md` |
 | 4. Kết quả thực nghiệm | `results/` (bảng CSV, biểu đồ, ảnh minh họa); video demo `results/demo_video.mp4` |
