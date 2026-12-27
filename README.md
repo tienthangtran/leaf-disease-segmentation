@@ -25,7 +25,7 @@ Hệ thống nhận một ảnh lá cây, **phân đoạn vết bệnh** bằng 
 
 ## Cấu trúc thư mục
 ```
-bao_cao/            Báo cáo (.docx, .pdf), slide thuyết trình (.pdf)
+bao_cao/            Báo cáo (.docx, .pdf)
 src/                Mã nguồn hệ thống
 scripts/            Chuẩn bị dữ liệu, đánh giá, sinh hình
 notebooks/          Huấn luyện YOLOv8-seg trên Google Colab
